@@ -164,3 +164,16 @@
     .post-content {
         margin-bottom: $spacing-unit;
     }
+
+    /* scene breaks (`* * *` in post markdown) render as centered asterisks,
+       the way they looked in the original WordPress posts */
+    .post-body hr {
+        border: 0;
+        height: auto;
+        text-align: center;
+        margin: 0 0 $spacing-unit / 2;
+    }
+
+    .post-body hr::after {
+        content: "***";
+    }
