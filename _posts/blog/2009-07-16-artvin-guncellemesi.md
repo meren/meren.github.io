@@ -24,32 +24,14 @@ tags:
 
 Samceliyat yaylası (Satibe'nin altı).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Samceliyat" src="{{ site.baseurl }}/images/artvin-guncellemesi-samceliyat.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/artvin-guncellemesi-samceliyat.jpg "Samceliyat")
 
 Aho'dan Barhal ve Altıparmak Dağları:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Altıparmak Dağları" src="{{ site.baseurl }}/images/artvin-guncellemesi-altiparmaklar.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/artvin-guncellemesi-altiparmaklar.jpg "Altıparmak Dağları")
 
 Doleys'te büyükbabamın kendi elleri ile inşa ettiği, içinde babamın doğduğu evin kapısı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Doleys" src="{{ site.baseurl }}/images/artvin-guncellemesi-doleystekiev.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/artvin-guncellemesi-doleystekiev.jpg "Doleys")
 
 Şimdilik bu kadar, takip etmeye devam edin...

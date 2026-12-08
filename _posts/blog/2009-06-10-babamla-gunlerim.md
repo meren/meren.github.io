@@ -29,30 +29,15 @@ Bu gün sizi şu ana dek okuduğum en güçlü photo essay'lerden birisi ile tan
 
 Phillip Toledano'nun elinden çıkma bu çalışma kısa süreli hafızası olmayan dolayısıyla her 15-20 dakikada bir her şeye yeniden başlayan yaşlı babasının ölümünden önceki günlerinin küçük bir belgeseli. Çok kişisel bir çalışma, fakat Toledano'nun eseri herkesin içinden bir şeyler çıkarabileceği kadar herkese ait ayrıntılar ile dolu. Bir çoğunuzun hali hazırda okumuş olma ihtimali var, fakat eğer şu ana kadar rastlamadı ya da okumadıysanız okumanızı tavsiye ederim, 15-20 dakikanızı alacak.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/babamla-gunlerim-phillip_toledano_6.jpg" alt="" /><br /> <em><small>© Phillip Toledano, Days with my Father</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/babamla-gunlerim-phillip_toledano_6.jpg)
+_© Phillip Toledano, Days with my Father_
 
 Babasının yazdığı notlardan birisi (Phillip bu not için "Bu babamla ilgili her şeyi özetliyor" demiş fotoğrafın sol tarafında, not defterinde ise "hayatımın geri kalanı ile ne başarabileceğime dair ciddi şekilde düşünmek istiyorum" yazıyor):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/babamla-gunlerim-phillip_toledano_26.jpg" alt="" /><br /> <em><small>© Phillip Toledano, Days with my Father</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/babamla-gunlerim-phillip_toledano_26.jpg)
+_© Phillip Toledano, Days with my Father_
 
 Farklı şeyleri anlatıyor olsa da benzer bir fotoğrafımız da çıktı Phillip Toledano ile (benimki de [burada](http://www.meren.org/gallery/childhood%20memories/), üstten dördüncü):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/babamla-gunlerim-phillip_toledano_35.jpg" alt="" /><br /> <em><small>© Phillip Toledano, Days with my Father</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/babamla-gunlerim-phillip_toledano_35.jpg)
+_© Phillip Toledano, Days with my Father_

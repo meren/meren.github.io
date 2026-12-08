@@ -16,13 +16,7 @@ categories:
 ---
 Hangisinin iyi, hangisinin ise kötü haber olduğu kişiden kişiye değişecektir muhakkak fakat ben kendimce bir sırayı şu şekilde oluşturdum: iyi haber, Türkiye'de geçirdiğim kısa tatil sona erdi ve New Orleans'taki evime geri döndüm (yani yeniden günlüğümün başındayım), kötü haber, gelirken hasret kaldığım bass gitarımı da getirdim (yani muhtemelen fotoğrafa azıcık daha az zaman ayırabileceğim).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Cort Bass + Fender Amp" src="{{ site.baseurl }}/images/bir-iyi-bir-kotu-haber-bass-amp.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-iyi-bir-kotu-haber-bass-amp.jpg "Cort Bass + Fender Amp")
 
 10 yılı aşkın süredir çaldığım bas gitarımı yanımda getirmekle kalmadım, gelir gelmez fotoğrafta gördüğünüz 300 Watt'lık Fender BXR 300C bas gitar amfisini de çok uygun bir fiyata satın aldım (her ne kadar kısık sesle de çalıyor olsam ses kalitesinin ve performansının hastası oldum).
 

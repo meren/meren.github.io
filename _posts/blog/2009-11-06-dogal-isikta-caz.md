@@ -32,43 +32,13 @@ Kendime "_artık daha profesyonel ışık sistemleri ile çalışsam mı çalı�
 
 Az sonra izleyeceğiniz fotoğrafların hepsini bir metrekareden biraz büyük bir strafor üzerine alüminyum folyo geçirmek sureti ile elde ettiğim reflektör ile sayesinde çektim. Hepsi yüzde yüz doğal ışık:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dogal-isikta-caz-Matthew-5443.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dogal-isikta-caz-Matthew-5443.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/dogal-isikta-caz-Matthew-5458.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dogal-isikta-caz-Matthew-5458.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dogal-isikta-caz-Matthew-5538.jpg)
 
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dogal-isikta-caz-Matthew-5538.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dogal-isikta-caz-Matthew-5568.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dogal-isikta-caz-Matthew-5568.jpg)
 
 Nikon Nikkor 50mm f/1.8 lens, 100 dolar.
 

@@ -25,150 +25,32 @@ Bir takım işlerin sonunu getirebiliyor olmak bence yaşlılık alameti. Eskide
 
 Meraklısı için hikayesi ve başlangıcı [burada](http://meren.org/blog/2010/04/batakligin-gozune-bakip-hmm-demek/). Son gidişimde ayağıma toslayan Armadillo [burada](http://ff.im/nT7hB), bir ağaçtan öbür ağaca ağ germiş yüzsüz örümcekler [şurada](http://ff.im/nURu8), serinin tamamı ise aşağıda (büyük halleri için üstlerine tıklayabilir, sağ ve sol ok tuşları ile ilerleyebilirsiniz).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="01" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-01.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-01.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-01.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-01.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-02.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-02.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="02" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-02.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-02.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-03.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-03.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-04.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-04.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="03" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-03.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-03.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-05.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-05.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-06.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-06.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="04" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-04.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-04.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-07.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-07.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-08.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-08.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="05" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-05.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-05.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-09.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-09.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-10.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-10.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="06" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-06.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-06.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-11.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-11.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-12.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-12.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="07" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-07.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-07.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-13.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-13.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-14.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-14.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="08" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-08.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-08.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="09" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-09.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-09.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="10" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-10.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-10.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="11" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-11.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-11.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="12" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-12.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-12.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="13" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-13.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-13.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="14" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-14.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-14.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a class="lightbox-enabled" title="15" rel="lightbox-swamp" href="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-15.jpg"><img src="{{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-15.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-15.jpg)]({{ site.baseurl }}/images/bataklik-serisi-ellerinizden-oper-swamp-15.jpg)

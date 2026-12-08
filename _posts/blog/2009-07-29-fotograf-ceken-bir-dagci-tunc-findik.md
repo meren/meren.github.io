@@ -21,13 +21,7 @@ Artvin'den dönerken Uygar'ın verdiği dergileri karıştırıyordum. Dergiler 
 
 Dergiyi elime alır almaz sağ üst köşedeki "_Dhaulagiri'de ilk Türk_" haberi gözüme çarptı. Küçüklüğümden beri dağcılığa ve dağ sporlarına karşı ilgi duyan birisi olarak derginin notunu vermeye bu yazıdan başlamaya karar verdim. Çok zor beğenen bir insan olduğumdan sayfaları çevirirken yüzümde az önce ekşi bir şey yemiş bir ifade vardı. Dergi sayfalarını hep böyle çeviririm ben.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Geo, 43. sayı kapağı" src="{{ site.baseurl }}/images/fotograf-ceken-bir-dagci-tunc-findik-geo.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-ceken-bir-dagci-tunc-findik-geo.jpg "Geo, 43. sayı kapağı")
 
 Yazıyı açınca bunun aslında ufak bir haber yazısı olmadığını, dağcının ta kendisi olan Tunç Fındık'ın ağzından yazılmış bir yazı olduğunu gördüm. "_Eh, o kadar şeetmiş, okuyalım bari_" dedim.
 
@@ -45,13 +39,8 @@ Yazının ortalarına geldiğimde ise yelkenleri suya indirmiş, zevkle okuduğu
 
 Yazı alışageldiğimiz ve benim artık okumaktan hiç keyif almadığım klişe gezi yazılarından birisi değildi. Yazar müthiş bir iş yapmıştı, bunu da harika bir dille yazmıştı. Hepsinin ötesinde yanında götürdüğü fotoğraf makinesi ile çektiği fotoğraflar da ziyadesiyle kalbur üstü idi. Örneğin 7600 metre dolaylarında zirve yolunda kurdukları son kampın fotoğrafı içinde bulundukları koşulları çok güzel anlatıyor:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Tunç Fındık" src="{{ site.baseurl }}/images/fotograf-ceken-bir-dagci-tunc-findik-tunc-findik-01.jpg" alt="" /><br /> <small><em>© Tunç Fındık</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-ceken-bir-dagci-tunc-findik-tunc-findik-01.jpg "Tunç Fındık")
+_© Tunç Fındık_
 
 Özetle yazı harika idi. Dağcılık zaten çok etkileyici bir spor. Çok büyük bir keyifle okudum.
 
@@ -61,12 +50,7 @@ Bu kadar mütevazi insanların kendi kendilerini tanıtmak için çaba sarf etme
 
 [Geo](http://www.geodergi.com.tr/) dergisinin 43. sayısında yer alan yazısını muhakkak okumalısınız. Tunç Fındık'ın kişisel web sayfası da burada: <http://www.tuncfindik.com/>. Çektiği fotoğraflar, yazdığı kitaplarla ilgili bilgiler, hazırladığı posterler ve biyografisine web sayfasından ulaşabiliyorsunuz, gidip bir göz atmalısınız.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-ceken-bir-dagci-tunc-findik-tunc-findik-02.jpg" alt="" /><br /> <small><em>© Tunç Fındık</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-ceken-bir-dagci-tunc-findik-tunc-findik-02.jpg)
+_© Tunç Fındık_
 
 Geo dergisine ve Tunç Fındık'ın sponsorlarına sevgi ile doldum. Bundan sonra ekipmanlarımı [The North Face](http://www.thenorthface.com/)'ten alacağım mesela.

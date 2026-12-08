@@ -19,13 +19,7 @@ Bu arada aklınıza "_Chicago'ya gidince şu yapılmadan dönülmez_" kabilinden
 
 Fotoğrafsız olmaz. Bu yüzden geçenlerde özel bir partide çektiğim ve bana flaşların doğru kullanıldığında nelere kadir olduğunu göstermiş 3 adet fotoğraf ile bitireyim. Hem _resimlerine bakmaya gelmiş olanlar_ elleri boş dönmesinler ;)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicagoya-gittim-donecegim-24-70-example-03.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicagoya-gittim-donecegim-24-70-example-03.jpg)
 
 Benim jenerasyonumun belki bir noktaya kadar katlanabileceği, fakat bir önceki jenerasyonun kuvvetle muhtemel sıkıntıdan infilak edeceği türden bir eğlence olan bu partinin yapıldığı yerdeki ışıklar o kadar kısıktı ki flaşsız bir fotoğraf çekmek zaten pek mümkün değildi. Buradaki örnek fotoğrafların üçü de fotoğraf makinesi üzerindeki bir SB-900 ve ona ek olarak harici bir SB-600 flaş yardımı ile ışıklandırılmış fotoğraflar.
 
@@ -33,23 +27,11 @@ Bir kaç ay öncesine kadar flaştan nefret eden birisi olan ben kişisinin önc
 
 Aşağıdaki fotoğrafa bakarken partilerde/düğünlerde en çok ilgiyi önce gelin/damat vesairenin, onlardan sonra ise fotoğrafçının gördüğü geldi aklıma ve bu mevzuyu bir anlamda karara bağladım. İnsanları poz verirken çekmeyi pek tercih etmediğim için bu beni en çok zorlayan şeylerden birisi. Genç-yaşlı fark etmeksizin takip eden bakışların yanında, nispeten genç olanlardan "_ilgi göstermez ya da kötü davranırlarsak bu bizim burumuzu karıştırırken ya da gözlerimiz kapalı iken fotoğrafımızı çeker_" menşeli yapmacık saygı sinyalleri alıyor, nispeten yaşlı olan kimselerin ise fotoğrafçının kayıt altına alıcı kimliğine dair daha derin bir saygı ve sevgi duyduklarını hissediyorum. _Ve böyle buyurdu -elin partisinden bile hüzünlü bir deneyim çıkarmayı becermiş olan- Merenbey._..
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicagoya-gittim-donecegim-24-70-example-02.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicagoya-gittim-donecegim-24-70-example-02.jpg)
 
 Aşağıdaki fotoğraf ise daha sonradan çok hoşuma giden bir fotoğraf; [Jay-Ray & Gee A'Cappella Trio](http://cdbaby.com/cd/jayraygee) isimli bir gruba ait. Bağlantıya tıklayarak kendilerinden bir kaç parça dinleyebilirsiniz, fakat CD'lerine koydukları müziklerin ne yazık ki partide duyduğum müzik ile ilgisi yok, partide müthiş vokalleri ile harika caz şarkılar yorumladılar. Mest edici idi. Onların da bu fotoğrafa mest olduğunu öğrenince fotoğrafı tüm kullanım hakları ile beraber kendilerine armağan etmeye karar verdim, karşılıklı mutlu olduk (bu hak devri, kullanım sözleşmesi filan gibi kanuni belgeler de hakkında neredeyse hiç bir şey bilmediğim konularmış, son zamanlarda onu gördüm, neyse):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicagoya-gittim-donecegim-24-70-example-04.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicagoya-gittim-donecegim-24-70-example-04.jpg)
 
 Son bir not, fotoğraf ile ilgili deneyimlerini okumaktan keyif aldığım [Okan Akan](http://insanveimge.blogspot.com/)'ın İnsan ve İmge isimli günlüğüne bence bir göz atmanızı tavsiye ederim.
 

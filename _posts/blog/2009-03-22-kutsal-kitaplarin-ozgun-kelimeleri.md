@@ -28,22 +28,10 @@ Bu listeleri çizdirince aşağıdaki resimler çıktı ortaya. Tahmin edebilece
 
 Bu Kur'an:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Kur'an-ı Kerim" src="{{ site.baseurl }}/images/kutsal-kitaplarin-ozgun-kelimeleri-kuran.png" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kutsal-kitaplarin-ozgun-kelimeleri-kuran.png "Kur'an-ı Kerim")
 
 Bu da İncil:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="İncil" src="{{ site.baseurl }}/images/kutsal-kitaplarin-ozgun-kelimeleri-incil.png" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kutsal-kitaplarin-ozgun-kelimeleri-incil.png "İncil")
 
 Büyük hallerine buradan ulaşabilirsiniz: <http://ff.im/86oLH>

@@ -31,40 +31,16 @@ Dün renk sıcaklığının en tatlı olduğu saatlerde dışarıdaydım. Güne�
 
 Dünden bir kaç fotoğrafa yer vereyim de bu kadar yazı boşa gitmesin, "resimlerine bakıp" gitmek isteyenler eli boş dönmesin (bu arada [Barış Özyurt](http://www.tuxworkshop.com/blog/) bana Türkiye'den "[Uykusuz](http://www.uykusuzdergi.com/)" göndermiş, sayesinde [Uğur Gürsoy](http://www.uykusuzdergi.com/blog/ugur-gursoy) isimli dahinin "Fırat" isimli inanılmaz karakteri ile tanıştım, ikisine de teşekkür ediyorum buradan).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dogru-zamanda-disarida-olmak-araba-mini.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dogru-zamanda-disarida-olmak-araba-mini.jpg)
 
 ..
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dogru-zamanda-disarida-olmak-bina-mini.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dogru-zamanda-disarida-olmak-bina-mini.jpg)
 
 Bu arada aşağıdaki fotoğraf çok hoşuma gitti:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dogru-zamanda-disarida-olmak-teller-mini.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dogru-zamanda-disarida-olmak-teller-mini.jpg)
 
 Yukarıdaki kadar karakterli olmasa da, klişe ve sıradan görünse de aşağıdaki fotoğrafı da beğendim. Arada kaldım, bilemedim cidden.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dogru-zamanda-disarida-olmak-stlouis-mini.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dogru-zamanda-disarida-olmak-stlouis-mini.jpg)

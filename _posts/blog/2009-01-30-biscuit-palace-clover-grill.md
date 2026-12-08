@@ -26,23 +26,11 @@ Yarım saat sonra tekrar bardaydım. Oturdum. Şapkamı yanımdaki bar sandalyes
 
 Balkondan bu fotoğrafı çektim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/biscuit-palace-clover-grill-01_s.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/biscuit-palace-clover-grill-01_s.jpg)
 
 Daha sonra da "Clover Grill" görevi vardı. Bardan teşekkür edip çıktım ve karşıya geçip, 10 milimetre lensimi dayayıp güneşe, hastası olduğum şu fotoğrafı çektim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/biscuit-palace-clover-grill-02_s.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/biscuit-palace-clover-grill-02_s.jpg)
 
 Eve geldim, Texas'lı teyzeye bir mesaj atıp "bunları çektim" dedim. Gelen mesajının ilk paragrafında şunlar yazıyordu:
 

@@ -17,23 +17,11 @@ Science isimli meşhur bilim dergisinin 6 Şubat 2009 tarihli sayısını okuyor
 
 Makalenin tamamının alıntılandığı ya da makalede tartışılan düşünceleri tartışan bir yazıdan ziyade makalenin bana düşündürdükleri ile ilgili bir yazı bu. Arzu ederseniz özgün makaleye [buradan](http://www.sciencemag.org/cgi/content/full/323/5915/709) ulaşabilirsiniz.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sanatin-koklerine-dogru-cave-paintings-ng.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sanatin-koklerine-dogru-cave-paintings-ng.jpg)
 
 Üstteki fotoğraf girişte bahsettiğim mağaranın bir fotoğrafı. Araştırmacılarının bulduklarında büyüleyici güzelliği karşısında göz yaşlarını tutamadıkları bu eserin panaromik bir fotoğrafı ise şöyle:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sanatin-koklerine-dogru-chauvet-panorama.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sanatin-koklerine-dogru-chauvet-panorama.jpg)
 
 Açıkçası yukarıdaki imajın kaynağını bilmese idim ve birileri bana bunun ne olabileceğini sorsa idi muhtemelen ilk tahminim bu eserin 20. yüzyıl dolaylarında yaşamış bir sanatçının sürrealist bir eseri olduğu yönünde olurdu. Birbirine geçmiş bu aslanların, gergedanların, atların, bizonların bu mağaraya meşaleler ile giren birileri tarafından kömür ve kök boyası kullanarak 30.000 yıl önce çizildiğini bilmek hayret verici ve bence fena halde düşündürücü.
 
@@ -45,13 +33,8 @@ Zaman zaman bir şeylerin "_en eskisini_", "_ilk örneğini_" bulmaya çalışma
 
 Dolayısıyla bilinen en eski resim 30.000 yıl önceye uzanıyor olsa da "_sanat insan hayatına 30.000 yıl önce girmiştir_" demek mümkün değil. Örneğin aşağıdaki fotoğrafta gördüğünüz eser Afrika'daki bir mağarada bulunmuş ve 77.000 yaşında. Etrafındaki diğer buluntular ile arasında nasıl bir fark olduğunu görebildiğinizi tahmin ediyorum. Kimileri tarafından alışagelinen sanat anlayışından farklı görünüyor olabilir, fakat aklı başında birisinin kolaylıkla "_bu bir sanat eseri değildir_" ya da "_belli ki bunu yapan her kim ise amacı bir şey anlatmak değildi_" diyebileceğini zannetmiyorum.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sanatin-koklerine-dogru-bbc-artefacts.jpg" alt="" /><br /> <em><span style="color: #888888;"><small>Fotoğraf </small>Chris Henshilwood'a ait. Orijinal kaynağı ise</span></em><small><em><span style="color: #888888;"> <a href="{{ site.baseurl }}/images/sanatin-koklerine-dogru-index.php?title=Image%3ABBC-artefacts.jpg">burası</a>.</span></em><br /> </small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sanatin-koklerine-dogru-bbc-artefacts.jpg)
+_<span style="color: #888888;">Fotoğraf Chris Henshilwood'a ait. Orijinal kaynağı ise</span>_*<span style="color: #888888;"> [burası](<{{ site.baseurl }}/images/sanatin-koklerine-dogru-index.php?title=Image%3ABBC-artefacts.jpg>).</span>*
 
 Benzeri kimi örnekler çok yakın akrabalarımız olduğu düşünülen ve izlerine 1.400.000 ilâ 200.000 yıl öncesine kadar rastlanan _Homo heidelbergensis_'a, _Homo erectus_'a değin uzanıyor.
 

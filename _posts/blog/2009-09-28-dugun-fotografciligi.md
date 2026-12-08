@@ -50,43 +50,19 @@ Scott, gelin, damat ve ailesi birbirlerine ve sevdiklerine düğünde neler olup
 
 Gelin bir heyecan ile kiliseye girdi.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dugun-fotografciligi-w01.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dugun-fotografciligi-w01.jpg)
 
 Olan bitene tüm davetliler şahitti.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dugun-fotografciligi-w02.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dugun-fotografciligi-w02.jpg)
 
 İşler yolunda gitti, herkes "evet" dedi.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dugun-fotografciligi-w03.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dugun-fotografciligi-w03.jpg)
 
 Gelin, az önce rahibin huzurunda bekârlığı ile değiş tokuş ettiği beyefendiyle beraber kiliseyi terk etti.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dugun-fotografciligi-w04.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dugun-fotografciligi-w04.jpg)
 
 ...
 

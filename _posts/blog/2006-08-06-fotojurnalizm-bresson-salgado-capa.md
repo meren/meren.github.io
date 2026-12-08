@@ -21,17 +21,13 @@ categories:
   - Leziz Bağlantı İçerebilir
   - Öğreten Adam Modu
 ---
-<div class="tag_list">
-  "Fotoğraf" ile ilgili görüşlerim o kadar hızlı değişiyor ki.. Obsesif bir fotoğraf aşığı olarak olgunlaşma trendine girip girmediğimden dahi emin olamıyorum.
-</div>
+"Fotoğraf" ile ilgili görüşlerim o kadar hızlı değişiyor ki.. Obsesif bir fotoğraf aşığı olarak olgunlaşma trendine girip girmediğimden dahi emin olamıyorum.
 
 Bir yandan, sahip olduğu lensler dışında bir tane [Nikkor 50mm f/1.4D](http://nikonimaging.com/global/products/lens/af/normal/af_50mmf_14d/index.htm) bir tane de [Sigma 10-20mm F4-5.6](http://www.sigmaphoto.com/lenses/lenses_all_details.asp?id=3301&navigator=6) lens sahibi olmadan kafasındaki fotoğrafları asla çekemeyeceğini düşünen, bir yandan da [Leica](http://en.wikipedia.org/wiki/Leica) fotoğraf makinelerine baktıkça kuzuların yeşil vadilere bakıp meeledikleri gibi meeleyen bir fotoğraf insanı olarak zaten "olgunlaşmışlık" ve "anlamışlık" olarak isimlendirebileceğimiz bir seviyeden bir kaç yüz fersah ötede olduğum su götürmez bir gerçek sanırım.
 
 Asıl konuya girmeden önce size bir fotoğraf göstermek istiyorum, siz onu biraz izleyin, sonra devam edelim:
 
-<p align="center">
-  <a href="{{ site.baseurl }}/images/fotojurnalizm-bresson-salgado-capa-With_Bike___by_evreniz-710701.jpg"><img src="{{ site.baseurl }}/images/fotojurnalizm-bresson-salgado-capa-With_Bike___by_evreniz-791666.jpg" border="0" alt="" /></a>
-</p>
+[![]({{ site.baseurl }}/images/fotojurnalizm-bresson-salgado-capa-With_Bike___by_evreniz-791666.jpg)](<{{ site.baseurl }}/images/fotojurnalizm-bresson-salgado-capa-With_Bike___by_evreniz-710701.jpg>)
 
 Bu günkü konumuz fotojurnalizm (ve konumuzun yukardaki fotoğraf ile ilgisi yok).
 

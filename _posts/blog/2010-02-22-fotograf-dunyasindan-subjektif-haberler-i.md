@@ -26,119 +26,55 @@ Hatta bunu belki bir alışkanlık haline getirir, arada bir kısa kısa fotoğr
 
 WorldPress Photo her yıl düzenlediği Yılın Fotoğrafları ödüllerinin 53'üncüsü de açıklanmış. Sonuçlara göre yılın fotoğrafı ödülü İtalyan fotoğrafçı Pietro Masturzo'ya ait. Fotoğrafta 2009 yılında İran'daki seçimler ardından gerçekleşen gösteriler esnasında Tahran'da bir çatıdan bağırmakta olan birkaç protestocu görünüyor.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-i-wp_winner_pietro_masturzo.png" alt="" /></p> 
-      
-      <p>
-        <small><em>© Pietro Masturzo</em></small></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-i-wp_winner_pietro_masturzo.png)
+_© Pietro Masturzo_
 
-        <p>
-          Gidip tüm fotoğraflara tek tek bakmanızı, altlarında yazanları okumanızı salık veriyorum (bunu mu koysam yoksa Masturzo'nun fotoğrafını mı diye fena halde arada kaldığım bir fotoğraf vardı, hangisi olduğumu söylemiyorum ki gidin bakın (meğersem yine afacanlığım üstümdeymiş)).
-        </p>
+Gidip tüm fotoğraflara tek tek bakmanızı, altlarında yazanları okumanızı salık veriyorum (bunu mu koysam yoksa Masturzo'nun fotoğrafını mı diye fena halde arada kaldığım bir fotoğraf vardı, hangisi olduğumu söylemiyorum ki gidin bakın (meğersem yine afacanlığım üstümdeymiş)).
 
-        <p>
-          <a href="http://www.worldpressphoto.org/index.php?option=com_photogallery&task=blogsection&id=20&Itemid=257&bandwidth=high">Buradan</a>.
-        </p>
+[Buradan](http://www.worldpressphoto.org/index.php?option=com_photogallery&task=blogsection&id=20&Itemid=257&bandwidth=high).
 
-        <p style="text-align: center;">
-          ***
-        </p>
+* * *
 
-        <p>
-          İranlı bir fotoğrafçı olan Rena Effendi'nin "Tahran'da Gençler" isimli çalışmasına denk geldim. El ele tutuşanların sopalandığı, sokakta sigara içen kadınların hapse atıldığı İran'da nüfusun yüzde 40'ına tekabül eden 15-30 yaş arası genç kesimin "eğlenceyi regüle eden" bir toplum içerisinde, "umudu kontrol eden" bir yerde nasıl eğlenip sevdiklerini fotoğraflayarak İran hakkında bilinen onca şeyin yanında nispeten az bilinen bir şeye, gençlerin davranışlarına tanıklık etmiş (sağ olsun, genç kesimi 15-30 yaş arasına sığdırarak artık genç olmadığımızı bir kez daha hatırlatmış aynı zamanda :( Efendilik bu değil, kendisine laflar hazırladım).
-        </p>
+İranlı bir fotoğrafçı olan Rena Effendi'nin "Tahran'da Gençler" isimli çalışmasına denk geldim. El ele tutuşanların sopalandığı, sokakta sigara içen kadınların hapse atıldığı İran'da nüfusun yüzde 40'ına tekabül eden 15-30 yaş arası genç kesimin "eğlenceyi regüle eden" bir toplum içerisinde, "umudu kontrol eden" bir yerde nasıl eğlenip sevdiklerini fotoğraflayarak İran hakkında bilinen onca şeyin yanında nispeten az bilinen bir şeye, gençlerin davranışlarına tanıklık etmiş (sağ olsun, genç kesimi 15-30 yaş arasına sığdırarak artık genç olmadığımızı bir kez daha hatırlatmış aynı zamanda :( Efendilik bu değil, kendisine laflar hazırladım).
 
-        <table border="0" width="100%">
-          <tr>
-            <td align="center">
-              <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-i-youth_in_tehran_rena_effendi.jpg" alt="" />
-            </td>
-          </tr>
-        </table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-i-youth_in_tehran_rena_effendi.jpg)
 
-        <p>
-          <a href="http://blog.instituteartistmanagement.com/posts/2010/02/new-feature-youth-in-tehran-by-rena-effendi.html">Buradan</a>.
-        </p>
+[Buradan](http://blog.instituteartistmanagement.com/posts/2010/02/new-feature-youth-in-tehran-by-rena-effendi.html).
 
-        <p style="text-align: center;">
-          ***
-        </p>
+* * *
 
-        <p>
-          İlgi ve saygı ile okuduğum bir diğer photo-essay ise bir Washington Post muhabiri olan Andrea Bruce'tan. Olay Türkiye'de geçiyor. Aktörler ise İran'dan Türkiye'ye sığınmış olan ve Türkiye Cumhuriyeti Devleti tarafından sığınmacı olarak kabul edilerek Isparta'ya yerleştirilmiş olan eşcinseller ve muhalifler.
-        </p>
+İlgi ve saygı ile okuduğum bir diğer photo-essay ise bir Washington Post muhabiri olan Andrea Bruce'tan. Olay Türkiye'de geçiyor. Aktörler ise İran'dan Türkiye'ye sığınmış olan ve Türkiye Cumhuriyeti Devleti tarafından sığınmacı olarak kabul edilerek Isparta'ya yerleştirilmiş olan eşcinseller ve muhalifler.
 
-        <table border="0" width="100%">
-          <tr>
-            <td align="center">
-              <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-i-andrea_bruce.png" alt="" /></p> 
-              
-              <p>
-                <small><em>© Andrea Bruce</em></small></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-i-andrea_bruce.png)
+_© Andrea Bruce_
 
-                <p>
-                  Bir azınlık ne kadar küçük ise insan hakları ihlallerinden o kadar çok etkileniyor bence. Hatta bir ülkenin sınırları içerisindeki en küçük azınlığa karşı hem devlet politikası hem de sosyal eğilim bağlamında izlediği tutum ile o ülkenin aydınlığı arasında doğru bir orantı olabileceğine inanıyorum.
-                </p>
+Bir azınlık ne kadar küçük ise insan hakları ihlallerinden o kadar çok etkileniyor bence. Hatta bir ülkenin sınırları içerisindeki en küçük azınlığa karşı hem devlet politikası hem de sosyal eğilim bağlamında izlediği tutum ile o ülkenin aydınlığı arasında doğru bir orantı olabileceğine inanıyorum.
 
-                <p>
-                  (Dikkat ederseniz Andrea'nın ta Amerikalardan gelip böyle bir hikayeyi fotoğraflamış olmasından yola çıkarak kimseyi iğnelemiyorum (Galadriel'in yüzüğü geri çevirmesi gibi, sanırım Effendi haklı ve ben yaşlanıyorum ya da git gide effendi bir insan oluyorum (iki türlüsü de çok fena))).
-                </p>
+(Dikkat ederseniz Andrea'nın ta Amerikalardan gelip böyle bir hikayeyi fotoğraflamış olmasından yola çıkarak kimseyi iğnelemiyorum (Galadriel'in yüzüğü geri çevirmesi gibi, sanırım Effendi haklı ve ben yaşlanıyorum ya da git gide effendi bir insan oluyorum (iki türlüsü de çok fena))).
 
-                <p>
-                  <a href="http://www.washingtonpost.com/wp-dyn/content/gallery/2010/02/14/GA2010021403009.html?sid=ST2010021403400">Buradan</a>.
-                </p>
+[Buradan](http://www.washingtonpost.com/wp-dyn/content/gallery/2010/02/14/GA2010021403009.html?sid=ST2010021403400).
 
-                <p style="text-align: center;">
-                  ***
-                </p>
+* * *
 
-                <p>
-                  Aperture Foundation, çağdaş fotoğrafın nabzını tuttuğu ve yeni nesil fotoğrafçıların çalışmalarını daha geniş kitlelere ulaştırdığı yarışmasının sonuçlarını açıklamış. Portfolyo ödülünü Moskova'da kırsal ve kentsel yaşamın sınırlarında çektiği fotoğraflar ile Alexander Gronsky almış. Editöryel yorumlar harika gerçekten, fotoğraf değerlendirmelerini okumak çok keyifli (bizim, fotoğrafı ya ortaya bir 'teknik salatası' yapıp fotoğrafçının hatalarını kendilerini komik duruma düşürme pahasına bir bir yüzüne vurmaya çalışan ya da kimseyi ilgilendirmeyen duygusal detaylara girmek sureti ile fotoğrafçının motivasyonunu hiçe sayarak bağlamın dışından martavallar okuyan eleştirmenlerimiz okumak isteyebilirler belki (hay aksi, efendilik filan diyorduk, hikaye oldu (neyse, çalışmalarımız sürüyor))).
-                </p>
+Aperture Foundation, çağdaş fotoğrafın nabzını tuttuğu ve yeni nesil fotoğrafçıların çalışmalarını daha geniş kitlelere ulaştırdığı yarışmasının sonuçlarını açıklamış. Portfolyo ödülünü Moskova'da kırsal ve kentsel yaşamın sınırlarında çektiği fotoğraflar ile Alexander Gronsky almış. Editöryel yorumlar harika gerçekten, fotoğraf değerlendirmelerini okumak çok keyifli (bizim, fotoğrafı ya ortaya bir 'teknik salatası' yapıp fotoğrafçının hatalarını kendilerini komik duruma düşürme pahasına bir bir yüzüne vurmaya çalışan ya da kimseyi ilgilendirmeyen duygusal detaylara girmek sureti ile fotoğrafçının motivasyonunu hiçe sayarak bağlamın dışından martavallar okuyan eleştirmenlerimiz okumak isteyebilirler belki (hay aksi, efendilik filan diyorduk, hikaye oldu (neyse, çalışmalarımız sürüyor))).
 
-                <p>
-                  <a href="http://www.aperture.org/apertureprize/">Buradan</a>.
-                </p>
+[Buradan](http://www.aperture.org/apertureprize/).
 
-                <p style="text-align: center;">
-                  ***
-                </p>
+* * *
 
-                <p>
-                  Son fotoğraf ise The New York Times muhabiri olan Rina Castelnuovo'nun şans eseri çektiği çok çarpıcı bir fotoğraf. Kendisinin bu fotoğrafla ilgili bir röportajına denk geldim. Olay anını şöyle anlatmış:
-                </p>
+Son fotoğraf ise The New York Times muhabiri olan Rina Castelnuovo'nun şans eseri çektiği çok çarpıcı bir fotoğraf. Kendisinin bu fotoğrafla ilgili bir röportajına denk geldim. Olay anını şöyle anlatmış:
 
-                <blockquote>
-                  <p>
-                    Sokaklar boştu. <a href="http://en.wikipedia.org/wiki/Purim">Purim</a>'i kutlamakta olan Yahudi yerleşimcileri fotoğraflamak için durdum. Bir şişe şarabı döndürüyor, kadehlerini tokuşturarak kutlama yapıyorlardı. Filistinli bir kadının kapalı dükkanlar boyunca yürüdüğü çarptı gözüme. Bir grup yerleşimci sokağın ortasından aksi istikamete doğru yürüyordu. Yahudi yerleşimcilerden birisi durup kadına doğru yaklaştığında gayri ihtiyari bir şekilde fotoğraf makinemi doğrulttum.
-                  </p>
-                  
-                  <p>
-                    Kadın bağırmadı ya da durmadı. Adımlarını sıklaştırdı ve ilerideki köşeyi dönerek yok oldu. Sinirli ve üzgündüm — sanki şarap bana atılmıştı.
-                  </p>
-                </blockquote>
+> Sokaklar boştu. [Purim](http://en.wikipedia.org/wiki/Purim)'i kutlamakta olan Yahudi yerleşimcileri fotoğraflamak için durdum. Bir şişe şarabı döndürüyor, kadehlerini tokuşturarak kutlama yapıyorlardı. Filistinli bir kadının kapalı dükkanlar boyunca yürüdüğü çarptı gözüme. Bir grup yerleşimci sokağın ortasından aksi istikamete doğru yürüyordu. Yahudi yerleşimcilerden birisi durup kadına doğru yaklaştığında gayri ihtiyari bir şekilde fotoğraf makinemi doğrulttum.
+>
+> Kadın bağırmadı ya da durmadı. Adımlarını sıklaştırdı ve ilerideki köşeyi dönerek yok oldu. Sinirli ve üzgündüm — sanki şarap bana atılmıştı.
 
-                <table border="0" width="100%">
-                  <tr>
-                    <td align="center">
-                      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-i-rina_castelnuovo.png" alt="" /></p> 
-                      
-                      <p>
-                        <small><em>© Rina Castelnuovo</em></small></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-i-rina_castelnuovo.png)
+_© Rina Castelnuovo_
 
-                        <p>
-                          Çok çarpıcı bir fotoğraf. Şarabın bir kırbaç gibi şekil alması ise çok ironik.
-                        </p>
+Çok çarpıcı bir fotoğraf. Şarabın bir kırbaç gibi şekil alması ise çok ironik.
 
-                        <p>
-                          Fakat bu hikayeyi okuyup bu fotoğrafa baktığınız zaman Yahudilere saydırmaya başlamak yerine lütfen durun ve düşünün. Bu tip haksızlıkların aslında ne kadar yaygın olduğunu görecek ve şaşıracaksınız. Dediğim gibi kuru ve işe yaramaz bir sinire yenik düşüp Yahudilere saydırmaya başlamayın ve düşünün; belki bu sayede bu fotoğraf da, fotoğraftaki kadın da, ona şarabı atan delikanlı da menkıbelerini yerine getirmiş olurlar...
-                        </p>
+Fakat bu hikayeyi okuyup bu fotoğrafa baktığınız zaman Yahudilere saydırmaya başlamak yerine lütfen durun ve düşünün. Bu tip haksızlıkların aslında ne kadar yaygın olduğunu görecek ve şaşıracaksınız. Dediğim gibi kuru ve işe yaramaz bir sinire yenik düşüp Yahudilere saydırmaya başlamayın ve düşünün; belki bu sayede bu fotoğraf da, fotoğraftaki kadın da, ona şarabı atan delikanlı da menkıbelerini yerine getirmiş olurlar...
 
-                        <p style="text-align: center;">
-                          ***
-                        </p>
+* * *
 
-                        <p style="text-align: left;">
-                          <em><small>PS: Verdiğim bağlantıların neredeyse tümü tam olarak anlaşılmak için İngilizce bilgisi gerektiriyor. Bundan ötürü çok üzgünüm :(</em></small></p>
+_PS: Verdiğim bağlantıların neredeyse tümü tam olarak anlaşılmak için İngilizce bilgisi gerektiriyor. Bundan ötürü çok üzgünüm :(_

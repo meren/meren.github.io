@@ -19,9 +19,7 @@ categories:
   - Büyük Fotoğrafçılar
   - Leziz Bağlantı İçerebilir
 ---
-<div class="tag_list">
-  Evet.
-</div>
+Evet.
 
 Bundan 1 yıl kadar önce [World Press Photo](http://www.worldpressphoto.nl/) tarafından seçilen yılın fotoğraflarını inceliyordum. Spor kategorisinde 2004 olimpiyatlarına ait portfoliosu ile birinciliği kazanan fotoğrafçı en az benim kadar [Ali Işıngör](http://burkinafasafiso.com/) ve [Barış Metin](http://cekirdek.pardus.org.tr/~baris/blog/)'in de ilgisini çekmişti. Bu kişi [bu fotoğrafları](http://www.davidburnett.com/gallery.html?gallery=Olympics%20-%202004) ile [David Burnett](http://www.davidburnett.com/) idi.
 
@@ -35,7 +33,7 @@ Pek güzel.
 
 Sizinle son çektiğim fotoğrafı paylaşmak istiyorum.
 
-<img title="Sophistication" src="{{ site.baseurl }}/images/david-burnett-ile-tanisma-Sophistication_by_evreniz-732900.jpg" border="0" alt="" />
+![]({{ site.baseurl }}/images/david-burnett-ile-tanisma-Sophistication_by_evreniz-732900.jpg "Sophistication")
 
 Bu fotoğraf muhtemelen uzun bir süreliğine "çekip sizlerle paylaştığım" son fotoğraf olacak. Söz konusu "uzun bir süre" boyunca ben muhtemelen yukardaki gibi düşünüyor olacağım ve yeterince düşündükten sonra yine kuvvetle muhtemel daha önce çektiği fotoğrafları inkâr eden bir Meren göreceksiniz.
 

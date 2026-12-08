@@ -26,13 +26,7 @@ Oysa "_hayır, dijital müdahale fotoğrafı öldürmez, ve en iyi manzara foto�
 
 "_Tatlı yiyelim tatlı konuşalım_" konseptine hürmeten, yazı öncesi bir fotoğraf (sabredenler için yazı sonunda da bir tane olabilir):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dijital-mudahale-fotografi-oldurur-mu-chicago-1.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dijital-mudahale-fotografi-oldurur-mu-chicago-1.jpg)
 
 Dijital fotoğrafçılık ile ilgili eleştirilerin sahipleri ve eleştirileri bir kaç farklı grupta toplanabilir.
 
@@ -56,7 +50,7 @@ Bir çoğunuzun bu tanımların yetersizliğini görebildiğini tahmin ediyorum,
 
 Çünkü kavram olarak fotoğraf optik düzeneklerin, ışığa duyarlı kimyasal yüzeylerin ya da ışık sensörlerinin oluşturduğu düzeneklerin üzerinde bir şeydir ve tanımı ortaya çıkarılması esnasında kullanılan araçlar ile sınırlandırılamaz. _Ben tanımın kısa, öz ve kucaklayıcı olanını severim_.
 
-\***
+* * *
 
 Bu tanım ile beraber yukarıda bahsettiğim gruplardan ilkine verdiğim yanıt kendiliğinden ortaya çıkıyor zaten. Çünkü onlarla görüş ayrılığımız henüz tanım noktasında başlıyor. Dar bulduğum bir bakış açısı ile ışığın etkisinin ancak film üzerinde saklandığı koşulda o şeyin fotoğraf olacağını, sensör üzerine düşen fotonların oluşturduğu görüntünün fotoğraf olmayacağını iddia ediyorlar (bunu bu şekilde dillendirmiyorlar tabi, böyle deseler işin içindeki anlamsızlığı kendileri de tespit edebilir).
 
@@ -68,7 +62,7 @@ Ansel Adams'ın şöyle bir sözü var mesela:
 
 Ne kadar "abstract" bir yaklaşım. Zaten nedense büyük adamların böyle küçük detaylara takıldıklarını hiç görmezsiniz, takılsalar nasıl cevap verdiklerine bakıp onları taklit etmek ne kolay olurdu.
 
-\***
+* * *
 
 İlk grup böyleyken ikinci grup çok daha iyi bir noktada sayılmaz bence. Çünkü bu gruptaki insanlar dijital bir fotoğraf makinesi ile fotoğraf çekip, dijital müdahaleyi yanlış, fotoğrafın ruhuna aykırı buluyorlar.
 
@@ -80,7 +74,7 @@ Bir fotoğrafta dijital müdahale olduğu durumda onun değerinin düştüğüne
 
 Dijital müdahale mi demiştiniz?
 
-\***
+* * *
 
 Yukarıdaki eğreti açıklamadan çok daha ayrıntılı olan ve aslında kimsenin tüm ayrıntılarını bilmek zorunda olmadığı bu "_dijital fotoğrafın oluşum süreci_" sonunda ortaya çıkan şey, zaten fena halde dijital müdahaleye maruz kalmış bir fotoğraftır.
 
@@ -93,7 +87,7 @@ Bu noktada dijital fotoğraf makinesi ile fotoğraf çekip "_dijital müdahale f
 
 Dilerim bu yazı bu şekilde düşünen kişiler için bahsettiğim mevzu üzerine tekrar düşünmek için bir fırsat olur.
 
-\***
+* * *
 
 Bir ara Fotokritik'te "_bu fotoğrafı çekmek için 45 dakika doğru ışığı bekledim, ben sizler gibi Photoshop başında fotoğrafın orasını burasını değiştirmiyorum_" diyen birileri ve onları fena halde destekleyen mazoşist bir kitle vardı. Bu kişiler insanları paylayıp durulardı.
 
@@ -115,10 +109,4 @@ Bununla beraber gerçekten ortaya konulan bir eser kıymetsiz, basit, güçsüz 
 
 Son olarak öğrenilmesi ve üzerine düşünülmesi gereken şey çok nadiren fotoğraf ya da fotoğraf teknikleri ile ilgilidir, çünkü fotoğraf çekmek -gerçekten de- basit bir hadisedir.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dijital-mudahale-fotografi-oldurur-mu-chicago-23.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dijital-mudahale-fotografi-oldurur-mu-chicago-23.jpg)

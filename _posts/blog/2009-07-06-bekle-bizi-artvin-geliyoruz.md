@@ -24,13 +24,7 @@ Meğer 10 yıl sonra bu kadar özlediği bir yeri sadece bir günlüğüne görm
 
 Ben Barhal'ı bir çocukluk aşkı sanırdım aslında. Fakat yirminci yüzyılın süregelen dinamiklerini öğrendikçe daha da somut bir şekilde sever oldum. Bu açıdan benim Barhal sevgim, Turgut Özben'in Selim Işık sevgisi gibi bir şey. Nasıl ki Turgut, Selim dışında kalan her şeyi daha iyi anladıkça daha bir derinden hisseder bir şeylerin yokluğunu, benimki de sanki öyle bir şey işte.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Barhal'da gün batımı" src="{{ site.baseurl }}/images/bekle-bizi-artvin-geliyoruz-barhal.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bekle-bizi-artvin-geliyoruz-barhal.jpg "Barhal'da gün batımı")
 
 Eskiden Barhal'ı yakın arkadaşlarım dışında pek kimseye anlatmazdım. Birileri keşfeder filan diye korkardım. Ama şimdi bunları yazmaktan, sizlerin de Barhal'ı merak etmenizden, gidip görmeyi istemenizden, görüp bir daha dönmek istememenizden, sonra tutup oralara yerleşmenizden, sonra birilerinin sırf sizler artık burada değil de oradasınız diye orayı da buraya çevirmeye başlamasından korkmuyorum. Çünkü ne yazık ki zaten o birilerinin cebi biraz daha dolsun diye hayata geçirilen korkunç büyüklükteki baraj projeleri yüzünden, o yöre de insanoğlunun kavi imzası ile tanışmak üzere. Dolayısıyla çok üzülüyorum ama Barhal'ı ne kadar özlediğimi, ne kadar sevdiğimi yazmaktan korkmam için bir neden kalmamış durumda. Nasılsa çoğunuz gitmeyecek, gidenleriniz de pek uzun kalamayacak..
 

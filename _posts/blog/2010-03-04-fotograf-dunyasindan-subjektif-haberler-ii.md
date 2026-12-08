@@ -27,13 +27,8 @@ Yine böyle bir dönemin ardından son birkaç günde birikmiş gelişmelere bak
 
 Hastası olarak takip ettiğim kaynaklardan birisi olan "The Big Picture", Hindu'ların baharın gelişini kutladıkları ve Sankritçe'de "_Renklerin Festivali_" anlamına gelen Holi Festivalinin fotoğraflarından bir seçki hazırlamış (The Big Picture Internet'in insanların haber alma alışkanlıklarını ne kadar değiştirdiğine dair çok somut bir örnek. Gündemi meşgul eden mevzuların fotoğraflarını ajanslardan toplayıp küçük haber cümleleri ile yayınlıyor, hele fotoğraf sevenler için harika bir kaynak. Eğer bilmiyordu iseniz takip etmenizi tavsiye ederim).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-ii-holi.jpg" alt="" /><br /> <em><small>© Utpal Baruah</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-ii-holi.jpg)
+_© Utpal Baruah_
 
 Fotoğrafların tamamı [burada](http://www.boston.com/bigpicture/2010/03/holi_2010.html). Eski gönderilere bakmak isterseniz The Big Picture anasayfası ise [burada](http://www.boston.com/bigpicture/).
 
@@ -45,23 +40,13 @@ Hindistanın renkli yüzlerinden Demokratik Kongo Cumhuriyeti'nin siyah/beyaz ke
 
 İkinci Dünya Savaşı'ndan sonra yaşanan savaşların en çok can kaybına neden olanları hangisidir acaba diye sorulsa bir çoğumuzun aklına Irak'ta, Afganistan'da, Sudan'da, Rwanda'da, Vietnam'da yaşanan savaşların geleceğini tahmin ediyorum. Fakat Kongo, biraz da kimsenin stratejik planlarında önemli bir yer teşkil etmediği için gözlerden ırak olan bir savaşa, 1991 yılından beri 5.4 milyon kişinin hayatını kaybetmesine sebep olan bir savaşa ev sahipliği yapıyor.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-ii-marcus_bleasdale-01.png" alt="" /><br /> <em><small>© Marcus Bleasdale</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-ii-marcus_bleasdale-01.png)
+_© Marcus Bleasdale_
 
 Çocuk askerlerin, tecavüzü bir psikolojik harekat taktiği olarak kullanan ordu ve gerillanın, savaş sırasında iki tarafın askerlerince hayvan gibi avlanılarak yok edilen -Afrika'nın etnik gruplarından birisi- [Pigmeler](http://tr.wikipedia.org/wiki/Pigmeler)'in, savaş yüzünden yok olmakta olan vahşi hayatın ülkesi Kongo: bilsen elden bir şey gelmez, bilmemeye gönül razı olmaz. Karar sizin.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-ii-marcus_bleasdale-02.png" alt="" /><br /> <em><small>© Marcus Bleasdale</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-ii-marcus_bleasdale-02.png)
+_© Marcus Bleasdale_
 
 Marcus Bleasdale'nin belgeseli [burada](http://www.burnmagazine.org/essays/2010/02/marcus-bleasdale-the-rape-of-a-nation/).
 
@@ -75,13 +60,7 @@ Gönlümdeki fotoğrafçılar masasında James Nachtwey'e yakın bir sandalye ay
 
 Muazzam bir dergi projesi olan ve büyük bir ilgi ile takip ettiğim Visura sekizinci sayısını çıkarmış. Visura kişisel projelere yer veren, hangi projenin yer alacağını ise daha önce dergide yer almış katkıcıların belirlediği leziz bir çalışma. Kongo'nun can sıkıntısını hafifletmek için bire bir.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-ii-visura.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-ii-visura.png)
 
 Visura'nın sekizinci sayısı [burada](http://www.visuramagazine.com/issue-8.html).
 
@@ -89,13 +68,8 @@ Visura'nın sekizinci sayısı [burada](http://www.visuramagazine.com/issue-8.ht
 
 Magnum'un Jim Goldberg'i Avrupa'daki yasa dışı göçmenlere dair bir proje hazırlamış. Essay içerisindeki fotoğraflar Avrupa'nın çeşitli ülkelerindeki göçmenlerin Polaroid ile çekilmiş fotoğrafları. Göçmenler daha sonra fotoğrafların üzerine bir şeyler yazmış çizmişler. Visura'dan sonra ayaklar yeniden yere bassın diye.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-ii-Jim_Goldberg.jpg" alt="" /><br /> <em><small>© Jim Goldberg</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-ii-Jim_Goldberg.jpg)
+_© Jim Goldberg_
 
 Jim Goldberg'in News Week'te rastladığım serisi [burada](http://photo.newsweek.com/2010/2/goldberg-immigrants.html).
 
@@ -109,6 +83,4 @@ Siz evinizde oturmuş bilgisayarın monitörüne bakarken bu canlılar orada, ve
 
 Çok değişik bir gezegen burası.
 
-<br class="blank" /><br class="blank" /><br class="blank" />
-
-<small>*: eğer videoyu göremiyorsanız bunun nedeni Türkiye'deki anlamsız YouTube yasağını aşmak için bir şey yapmamış olmanız olabilir, bu konuda bir şey yapmayı dilerseniz Hüseyin Berberoğlu'nun [günlük yazısı](http://www.birazkisisel.com/youtube-2-kez-yasaklanmis/)ndan faydalanabilirsiniz) (bu arada videonun orijinalı da [burada](http://www.youtube.com/watch?v=HG17TsgV_qI)).</small>
+*: eğer videoyu göremiyorsanız bunun nedeni Türkiye'deki anlamsız YouTube yasağını aşmak için bir şey yapmamış olmanız olabilir, bu konuda bir şey yapmayı dilerseniz Hüseyin Berberoğlu'nun [günlük yazısı](http://www.birazkisisel.com/youtube-2-kez-yasaklanmis/)ndan faydalanabilirsiniz) (bu arada videonun orijinalı da [burada](http://www.youtube.com/watch?v=HG17TsgV_qI)).

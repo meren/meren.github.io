@@ -31,9 +31,7 @@ Geçen hafta New York'ta idim. Sebeb-i ziyaretimin bir nedeni, [Aslı](https://t
 
 Bugün itibarı ile "_Nedir bu Occupy Wall Street?_" sorusuna yaklaşık olarak şöyle bir cevap verebilirim sanırım:
 
-<p style="padding-left: 30px;">
-  Occupy Wall Street, 17 Eylül'de başlamış olan, ABD'de baskıdan, faşizmden, polisin halk karşısındaki üstünlüğünden, kronik kapitalizm ve şirket menfaatleri ile şekillenen ulusal ve uluslararası politikalarından, 135 ülkedeki 700'den fazla askeri üsten, Irak ve Afganistan'daki ölümlerden, dünyanın çeşitli yerlerindeki diktatörler için harcanan milyarlarca dolardan, yetersiz ve pahalı eğitimden, gelir dağılımındaki adaletsizlikten, politik oligarşiden, sosyal eşitsizliklerden, çalışmayan sağlık sisteminden ve halkın menfaatlerine hizmet etme gayesini yitirmiş adalet sisteminden artık bıkmış olan, iktidar için halkı sömüren fakat gerçek problemlere kalıcı çözüm sunmaktan aciz siyasi hareketlere bir mesaj vermek isteyen, demokrasi denen uyku halini git gide daha çok kanıksayan halkı silkelemek, git gide kısılan sesini yeniden yükseltmek, olan bitene dair rahatsızlıklarını dile getirmek isteyenlerin yürüttüğü, İspanya, Yunanistan, Mısır, Tunus ve Libya'da başlayan ayaklanmalardan cesaret aldığını inkar etmeyen, devlete ve statükoya karşı bu ülkelerdeki gibi bir halk organizasyonunu ABD'de tesis etmeyi hedefleyen bağımsız bir hareket.
-</p>
+> Occupy Wall Street, 17 Eylül'de başlamış olan, ABD'de baskıdan, faşizmden, polisin halk karşısındaki üstünlüğünden, kronik kapitalizm ve şirket menfaatleri ile şekillenen ulusal ve uluslararası politikalarından, 135 ülkedeki 700'den fazla askeri üsten, Irak ve Afganistan'daki ölümlerden, dünyanın çeşitli yerlerindeki diktatörler için harcanan milyarlarca dolardan, yetersiz ve pahalı eğitimden, gelir dağılımındaki adaletsizlikten, politik oligarşiden, sosyal eşitsizliklerden, çalışmayan sağlık sisteminden ve halkın menfaatlerine hizmet etme gayesini yitirmiş adalet sisteminden artık bıkmış olan, iktidar için halkı sömüren fakat gerçek problemlere kalıcı çözüm sunmaktan aciz siyasi hareketlere bir mesaj vermek isteyen, demokrasi denen uyku halini git gide daha çok kanıksayan halkı silkelemek, git gide kısılan sesini yeniden yükseltmek, olan bitene dair rahatsızlıklarını dile getirmek isteyenlerin yürüttüğü, İspanya, Yunanistan, Mısır, Tunus ve Libya'da başlayan ayaklanmalardan cesaret aldığını inkar etmeyen, devlete ve statükoya karşı bu ülkelerdeki gibi bir halk organizasyonunu ABD'de tesis etmeyi hedefleyen bağımsız bir hareket.
 
 Kendi adıma bu hareketin çok önemli olduğunu, ABD'de cereyan ediyor olmasının özellikle ümit verici olduğunu, hatta ABD'nin geçmişindeki iki büyük sosyal haraketin (1930'lardaki işçi hareketi, ve 1960'lardaki insan hakları hareketi) yanında yerini alacak kadar büyük hale gelme potansiyeli olduğunu düşünüyorum.
 
@@ -43,13 +41,7 @@ Yazının ilerleyen kısımlarında bu düşüncelerimin altında yatan nedenler
 
 Benim New York'ta olduğum gün hareketin 16. günü idi. Sadece ABD değil, tüm dünyadaki ana akım medya kuruluşlarının 16 gündür tamamen görmezden geldiği ya da bir şekilde küçümsediği, polis şiddetine maruz kalmasına uzun süre göz yumduğu Occupy Wall Street hareketinin izlerine şehrin iş merkezleri dışında kalan bölgelerinde rastlamanın da mümkün olduğunu görünce epey sevindim. Aşağıdaki kişi bir çiftçi marketinde, elinde "The Wall Street Journal" isimli meşhur gazetenin isminden esinlenerek hazırlanmış, manşetinde "_DEVRİM EVDE BAŞLIYOR_" diyen, alt başlığında ise Wall Street protestolarının üçüncü haftasına girdiğini müjdeleyen "The _Occupied_ Wall Street Journal" gazetesini dağıtıyordu:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-01.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-01.jpg)
 
 Wall Street'e gitmek için metro beklerken istasyonda üç boynuzlu eski şapkası, kamuflajı, megafonu ile bekleyen birisini görünce "_bu kesin Wall Street'e gidiyor_" diye düşünmüştüm.
 
@@ -59,37 +51,19 @@ Sohbetimiz esnasında serbest piyasa ekonomisinin ve anayasal özgürlüklerin �
 
 Gabriel bana ABD'de olan biteni kendi perspektifinden anlatınca, tabağı boş göndermek ayıp olur diyerek ben de ona Türkiye'deki durumdan bahsettim. Statükodan beslenen ve grup menfaati odaklı siyasetin, halkın üstüne basan, militarist ve baskıcı devlet anlayışının, toplumu her geçen gün biraz daha aptal ve şovenist hale getiren medyanın sansasyon odaklı yayın anlayışının ortak problemlerimiz olduğunu, fakat Türkiye'nin ABD gibi bireysel özgürlükleri garanti altına alan bir anayasası olmadığı için Türkiye'deki insanların işinin aslında çok daha zor olduğunu filan söyledim. Üzüldük tabi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-02.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-02.jpg)
 
 Amacı bireyin özgürlüklerini devletten korumak, bireyi özgürleştirirken devletin birey üzerindeki gücünü kısıtlamak olması gereken anayasanın nasıl olup da devleti bireye karşı koruyan bir şeye dönüştüğünü ve Türkiye'nin nasıl olup da bu anayasa ile barışık olduğunu zaman zaman düşünen ve kuruntulara gark olan birisi olarak Gabriel'i daha fazla üzmek istemedim. Zaten onun da derdi başından aşkındı.
 
 Aşağıdaki fotoğraf Gabriel'in de aralarında olduğu ve devletin 11 Eylül saldırılarındaki rolünün aydınlanmasını isteyen grubun İkiz Kuleler'in yıkıntılarının hemen yanındaki eylem alanlarından bir fotoğraf.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-03.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-03.jpg)
 
 * * *
 
 Bir sonraki durak Wall Street idi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-04.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-04.jpg)
 
 Wall Street, ABD'nin finans sektörünün bel kemiğini teşkil eden kurumlara ev sahipliği yapıyor olması açısından gelir adaletsizliği ile ilgili protestolar için sembolik bir mekan.
 
@@ -101,23 +75,11 @@ Polis barikatı dünyanın her yerinde halkın iradesinin devletin öngördüğ�
 
 Hiçbir siyasi analistin öngöremediği Arap Devrimleri, küçük gibi görünen toplum hareketlerine karşı büyük önlemler alma konusunda devletler arasında bir korku yaratmışa benziyor. Bu tedirginliğe birçok ülkede farklı seviyelerde rastlamak mümkün.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-05.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-05.jpg)
 
 Wall Street'ten sonraki durak eylemin ilk gününden itibaren eylemcilerin kamp alanı haline gelmiş olan, İkiz Kuleler ile Wall Street arasında bir yerde kalan Zuccotti Park idi (haritada [şurada](http://tinyurl.com/3j6a38m)). Yerlerdeki flamaları izlemek -artık eylemciler arasında Özgürlük Parkı olarak anılan- Zuccotti Park'ı bulmak için yeterli olabilirdi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-06.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-06.jpg)
 
 * * *
 
@@ -125,13 +87,7 @@ Occupy Wall Street hareketinin ikamet ettiği park alanı ve çevresi çadırlar
 
 Parka varır varmaz karşılaştığım ilk pankart burada her telden çalan insana rastlayacağıma dair görüşlerimi doğrular nitelikte idi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-07.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-07.jpg)
 
 Parkta o gün tanık olduğum ortamı tarif etmek güç.
 
@@ -141,13 +97,7 @@ Aşağıdaki amcanın gururla taşıdığı pankartta şöyle diyor:
 
 > Serbest piyasa sistemi bir köle piyasa sistemi. Açgözlülük oyunun kuralı olduğunda -açgözlülüğü şirketler milyonlara ya da milyarlara ihtiyaç duyduğunda kiranızı, okul harcınızı, giysi ücretlerini, sağlık sigortasını, ulaşım masraflarını, benzin fiyatlarını, vergileri artırıyor, bütçe kesintileri yapıyor ve işçileri işten çıkarıyorlar. Biz paraya ihtiyaç duyduğumuzda ne yapıyoruz? Açgözlülük toplumun kumaşını harap ediyor. Tanrı onların açgözlü ruhlarına merhamet etsin.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-08.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-08.jpg)
 
 Occupy Wall Street hareketinde hayata geçirilmeye çalışlışan şey toplu bir uyanış, toplu bir silkeleniş.
 
@@ -161,19 +111,11 @@ Elbette Türkiye'de 2010 yılındaki referandum'u [boykot edenlerin](http://mere
 
 Aşağıdaki fotoğrafta halkın medyadan alıştığı kulp takma ve kategorize etme alışkanlığı ile aktif mücadele edilmesi gerektiğini düşünen birisi ve pankartını görüyorsunuz. Pankartta "_Occupy Wall Street hiçbir politikacıyı desteklememektedir_" diyor.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-09.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-09.jpg)
 
 Ana akım medyanın temsilcileri kendi Théoden'lerinin kulaklarına yıllardır fısıldadıkları saçmalıkları fısıldamak için olay yerine gittiğinde, şu videoda denk geldikleri gibi insanlarla karşılaşıp iyice ne yapacaklarını bilemiyorlar (Olay mahallindeki göstericilerden birisi olan Richard isimli bu kardeşimizin ABD'nin muhafazakar haber kanalı Fox TV muhabirine verdiği bu yanıt ne yazık ki İngilizce):
 
-<p style="padding-left: 30px;">
-  <a href="http://www.youtube.com/watch?v=6yrT-0Xbrn4">http://www.youtube.com/watch?v=6yrT-0Xbrn4</a>
-</p>
+> <http://www.youtube.com/watch?v=6yrT-0Xbrn4>
 
 Bu hareketi anlamak için en kötü kaynak ana akım medyanın konuşan kafaları, kameraları ve kalemleri olduğunu düşünüyorum. Bu hareketi en iyi anlayan 'toplum', ve 'toplum' bu hareketi en iyi kendisinin anladığını iddia etme cür'eti göstermek zorunda; zira bu toplumun ona verdiği anlamla şekillenen bir hareket.
 
@@ -183,57 +125,27 @@ Detayları ise [Twitter'dan](https://twitter.com/search?q=%23occupywallstreet) 
 
 Parkın girişini yıldızları şirket logolarına dönüştürülmüş, üzerinde kocaman "SAVAŞ" yazan ve dünyanın hatırı sayılır bir kısmı için gerçekten de savaşı ve şirketleri ile empoze ettiği kültürü temsil eden bir ABD bayrağı süslüyor. Hiçbir "_vatansever_" grubun gelip bu tahrip edilmiş ABD bayrağını bu hale getirenleri pataklamaya çalışmıyor oluşu, benim gibi sırf bayrak direğine tırmanıyor diye kafasından vurularak öldürülen ve o dönem arkasından sık sık "_hak etti köpek_" yorumları yapılan Solomos Spyrou Solomou'nın akıbetine şahit olan gillerden gelen birisinin hem tedirginlik, hem kıskançlık hem de saygı ile dolmasına yetiyor. Bu bayrağın karşısında bir süre oturdum. Halkın kendi temsil ettiği değerleri protesto edişine müsamaha gösteren bu pis bayrak şanlı değilse nedir, bilemiyorum.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-10.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-10.jpg)
 
 * * *
 
 Occupy Wall Street hareketi hiçbir siyasi hareketi ya da siyasetçiyi temsil etmiyor, fakat siyasi hareketleri temsil eden bireylere rastlamak mümkün. Örneğin aşağıdaki pankart "_Afganistan — Zengin için bir diğer savaş_" diyor.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-11.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-11.jpg)
 
 Fakat Sosyalizm ve Özgürlük Partisi'nin Afganistan'daki savaşa karşı duruşunu dile getiren yukarıdaki pankart Occupy Wall Street hareketindeki renklerden sadece birisi. Gabriel gibi muhafazakarlara ya da aşağıdaki gibi tecavüz mağdurlarının zaman zaman maruz kaldığı "_kaltak gibi giyinmezseniz kimse size tecavüz etmez_" anlayışını protesto eden grupların bireylerine rastlamak mümkün (fotoğraftaki kadının sırtında "_kaltak_" yazıyor).
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-12.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-12.jpg)
 
 * * *
 
 Orada geçirdiğim süre içerisinde beni en çok etkileyen olaylardan birisi şu oldu:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-13.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-13.jpg)
 
 Yukarıdaki kişi tam bu fotoğrafı çektiğim esnada Brooklyn Köprüsü'nde sürmekte olan protestoya dair haberleri canlı olarak insanlarla paylaşan protestoculardan birisi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-14.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-14.jpg)
 
 Telefonun diğer ucunda Brooklyn Köprüsü'ndeki göstericilerden birisi var. Telefonda gösterinin gidişatından ve polis müdahalesinden bahsediyor. Yukarıdaki arkadaş ise telefondaki kişinin söylediği her şeyi cümle cümle tekrar ediyor. Söylediği her cümle, kendisine fiziksel olarak tam olarak ne dediğini duyabilecek kadar yakın olan 40-50 kişilik grup tarafından hep bir ağızdan tekrar ediliyor. Böylece telefonun diğer tarafındaki kişinin söyledikleri tüm parkta yankılanıyor ve herkese ulaşıyor.
 
@@ -253,13 +165,7 @@ Ve benim için Occupy Wall Street hareketini önemli ve kayda değer kılan en 
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-15.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-15.jpg)
 
 Occupy Wall Street hareketinin bir başı yok. Bu harekete dair ilk çağrı Adbusters isimli derginin Temmuz ortasında yaptığı -ve şimdilerde son derece estetik bulduğum bir [afiş]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-swA0M.jpg) ile resmedilen- [çağrı](http://www.adbusters.org/blogs/adbusters-blog/occupywallstreet.html)ya uzanıyor. Son zamanlarda İnernet örgütlenmesi ile sık sık gündeme gelen (ve bu durumdan son derece rahatsız olmalarına rağmen Guy Fawkes maskesi ile bağdaşmış olan) [Anonymous](https://twitter.com/anonops) isimli grubun da bu çağrıyı Ağustos ayının sonlarına doğru gündemine alması, İnternet'teki aktivistlerin insiyatif almaları ve bu hareketin bir parçası haline gelmelerinde önemli dönüm noktalarından birisi.
 
@@ -267,33 +173,15 @@ Pratikte bilfiil bir karar mekanizması olmasına rağmen en azından bugüne ka
 
 Eğer anarşist literatüre dair bir malumatınız yok ve ne olup bittiğini bir bağlama oturtmakta güçlük çekiyorsanız, onun da çaresi bu parkta:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-16.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-16.jpg)
 
 "_Bekliyorlar_" derken ciddiyim. Yazının ilk fotoğrafında gördüğünüz gazete işte buradan geliyor. Gazetelerden 'sorumlu' arkadaş kimseye iş dağıtma derdinde değil. Bacak bacak üstüne atmış, birilerinin inisiyatif alıp yanına giderek "_gazete dağıtmak istiyorum, 100 tane ver_" demesini bekliyor:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-17.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-17.jpg)
 
 Bir diğer grup buldukları kartonların üzerine akıllarına gelen sloganları yazıp bir kenara koyuyor. Birisi inisiyatif alıp bu kartonlardan birisini taşımak isterse gelip alsın diye. Aşağıdaki kartonun üzerine "_Değişim olun! Wall Street'i İşgal Edin_" diye yazan kadın bir öğretmen. Fotoğrafın sol alt köşesinde kafası görünen kadın da onun öğrencisi. Ta ki bir sarhoş gelip önümüzde devrilene kadar neden burada olduklarından, motivasyonlarını nereden aldıklarından konuşuyorduk.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-18.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halkin-kendine-yakisani-giymesi-occupy-wall-street-ny-18.jpg)
 
 * * *
 

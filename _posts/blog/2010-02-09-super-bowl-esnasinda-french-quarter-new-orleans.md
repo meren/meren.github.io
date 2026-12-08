@@ -38,176 +38,74 @@ Neyse. Arabaya atlayıp eve gittim. Yol boyunca sokakların bomboş olduğunu, m
 
 Duygu'yu da kandırdım ve beraber dışarı çıktık. Hedefimiz French Quarter idi. Fakat giderken arabayı durdurup bomboş Canal Street'in bir fotoğrafını çektim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-01.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-01.jpg)
 
 Canal Street hadi neyse, [Cafe du Monde](http://en.wikipedia.org/wiki/Cafe_du_monde)'a ne demeli:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-03.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-03.jpg)
 
 Bu arada Cafe du Monde'ın çalışanları mekânın tam karşısındaki bir lokantanın camından maçı izlemeye çalışıyorlardı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-04.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-04.jpg)
 
 "_Vay anasını_" diyerek [French Quarter](http://en.wikipedia.org/wiki/French_Quarter)'ın içlerine doğru gitmeye başladık. [Bourbon Street](http://www.youtube.com/watch?v=5yO_P0ZmuBc)'e, çığlıklara ve ışıklara doğru ilerliyorduk. Yol üzerinde rastladığımız barlar hiçbir yerde olmayan insanların aslında nerede olduklarına dair fikir veriyordu:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-06.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-06.jpg)
 
 Bourbon Street ise her zamanki havasında idi. Hatta yol boyunca edindiğim izlenimin bende yarattığı beklentinin aksine, normal kalabalıklığında bulduğumu söylemeliyim. Her zamanki gibi rengârenk, her zamanki gibi sarhoştu kendisi.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-09.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-09.jpg)
 
 Sokak üzerindeki kalabalığa, içine adım atılamayacak kadar dolmuş olan barların pencerelerinden bakarak maç izlemeye çalışan güruhun da payı vardı muhakkak.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-10.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-10.jpg)
 
 Bu arada ben de bir yandan fotoğraf çekiyor bir yandan da maçtan geri kalmıyordum (bu şüphesiz benim maçı hiç izlemeyip sırf fotoğraf çektiğimi [düşünecek olan](http://twitter.com/erkantekman/status/8795678280) Erkan Tekman'ı ziyadesiyle utandıracaktı :p).
 
 Başlarda geride başlayan Saints arayı kapatmakla kalmamış, neredeyse şampiyonluğunu garantiler şekilde öne geçmeyi başarmıştı. Maçın bitmesine sadece dakikalar vardı.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-12.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-12.jpg)
 
 İnsanlar hafiften kutlama havasına girmeye başlamışlardı. Fakat ortama garip bir sükûnet hakimdi; dersiniz ki insanların üzerine "_44 yıl sabrettik, maçın sonuna kadar da bekleriz_" türünden bir sabır hasıl olmuştu. Herkes birbirine tebessüm ediyordu, fakat bağırıp çağırmacılık, puroları yakmacılık henüz yok, at hırsızı gibi dolanmak vardı.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-13.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-13.jpg)
 
 Bu arada yoldan şu tişörtün geçtiğini gördüm (birileri, "_birileri bu tişörtü kesin alır_" diyerek girişimciliğin gözüne vurmuştu) (daha çekerken bu fotoğrafı çok beğendim ve içimden kendimi -şımartmadan- aferinledim):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-14.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-14.jpg)
 
 Duygu bir ara içecek bir şeyler almak için yanımdan ayrılınca fırsat bu fırsat diyerek tavus kuşlarının dişileri etkilemek için tüylerini kabartması gibi [24-70mm f/2.8](http://meren.org/blog/2010/01/nikon-24-70mm-f2-8-lens/) lensimi havalarda sallamaya başladım. Tam ümidimi kesmek üzereydim ki bir dişi çağrılarıma kulak verdi. Fakat belli ki daha iyilerini de görmüştü.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-15.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-15.jpg)
 
 Ona kıvrak bir hareketle boyun askımda yazan Nikon yazısını gösterince işler değişti (muhtemelen beni Canon'cu sanmıştı).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-16.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-16.jpg)
 
 Tam kendisinde çektiğim fotoğrafları gösterecektim ki Duygu geri geldi. Belki bir kavgaya tutuşurlar diye umdum, lakin birlik ve beraberlik havası bir tavus kuşu yüzünden bozulamayacak kadar sağlamdı (belli ki kızların benim için kavga ettiği günler çook geride kalmıştı, eh, ne yapaydım, sağlık olsundu).
 
 O sırada maç resmi olarak sona erdi. Bourbon Street'ten çığlıklar yükselmeye başladı. Ama öyle böyle değil. İnsanlar bir anda çılgına döndüler.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-18.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-18.jpg)
 
 Barlardaki insanlar dışarıya çıkmaya başladılar.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-23.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-23.jpg)
 
 Bir dakika sonra ise ortalık mahşer yerine dönmüştü. Adım atacak yer yoktu, zaten adım atmaya gerek de yoktu. Herkes olduğu yerde tuttuğuna sarılıyor, beraber bağırıp çağırıyordu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-24.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-24.jpg)
 
 Açıkçası dün gece Saints'in [birincilik telini](http://sozluk.sourtimes.org/show.asp?t=birincilik+teli) kazanması dışında başka bir takım "ilk"lere de tanık oldum. Arabaların önünü kesip "_WHO DAT?! [WHO DAT](http://en.wikipedia.org/wiki/Who_Dat%3F)?! çak bi beş, çak çak çak wohoooooo yeaaaaah_" diyen siyahlar, direklere çıkıp oralarda ağlayarak sevinen ablalar, vapurlar filan...
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-25.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-25.jpg)
 
 Bu arada bu ülkede en çok saygı duyduğum şeylerden birisi yaşlıların da en az gençler kadar eğlenceye kıymet vermeleri. Bir sürü yaşlı başlı insan dışarılarda deliler gibi eğleniyordu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-29.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-29.jpg)
 
 Dönüş yoluna koyulduğumuzda trafiğin tam anlamı ile felç olmasına sadece 5 dakika filan kalmıştı. Çünkü biz French Quarter'dan ayrılırken şehrin -içinde muhtemelen bir gün sonra katılacakları seminerde '_o son birayı içmeyecektik yav_' diyeceklerin de bulunduğu- geri kalanı, French Quarter'a doğru geliyordu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-31.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/super-bowl-esnasinda-french-quarter-new-orleans-superbowl-neworleans-31.jpg)
 
 Bu hadiseye dair asıl seçkim ise burada: <http://meren.org/2010/02/super-bowl-night-french-quarter/>

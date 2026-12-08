@@ -26,18 +26,14 @@ Türkiye'de olma fırsatını değerlendirip annemin yanında, çocukluğumun uz
 
 Evde geçirdiğim süre boyunca o ev ile ilgili hatırladığım en kuvvetli ayrıntıların -kalanlarının- fotoğrafını çekmeye çalıştım. Hem de Türkiye'den çok ucuza aldığım ikinci el Nikkor-P lensim, D200 kameram ve bu ikisini birleştirip yaptığım tilt-shift düzeneği ile. İşte bir kaç tanesi:
 
-<p align="center">
-  <img src="{{ site.baseurl }}/images/izmirdeki-ev-01-ev.jpg" alt="" /><br /> <span style="font-style: italic;">Pencereden görünen</span>
-</p>
+![]({{ site.baseurl }}/images/izmirdeki-ev-01-ev.jpg)\\
+_Pencereden görünen_
 
-<p align="center">
-  <img src="{{ site.baseurl }}/images/izmirdeki-ev-DSC_2102.JPG" alt="" /><br /> <span style="font-style: italic;">Oyun Parkı</span>
-</p>
+![]({{ site.baseurl }}/images/izmirdeki-ev-DSC_2102.JPG)\\
+_Oyun Parkı_
 
-<p align="center">
-  <img src="{{ site.baseurl }}/images/izmirdeki-ev-03-cocuk-hafizasi-baba.jpg" alt="" /><br /> <span style="font-style: italic;">Baba</span>
-</p>
+![]({{ site.baseurl }}/images/izmirdeki-ev-03-cocuk-hafizasi-baba.jpg)\\
+_Baba_
 
-<p align="center">
-  <img src="{{ site.baseurl }}/images/izmirdeki-ev-DSC_2070.JPG" alt="" /><br /> <span style="font-style: italic;">Giriş</span>
-</p>
+![]({{ site.baseurl }}/images/izmirdeki-ev-DSC_2070.JPG)\\
+_Giriş_

@@ -29,13 +29,7 @@ Onun burada geçirdiğim zaman zarfında neden bu güne kadar couch surfing üze
 
 Bu arada Katalin'in portresini koyabilirim ama:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/katalin-oc-kati-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/katalin-oc-kati-small.jpg)
 
 Bu arada Katalin gelirken bize bir çıkartma getirmiş. Hani şu üzerinde ülke kodları olan ve arabalara yapıştırılan çıkartmalardan. Öğrendik üzerinde OC yazan bı çıkartma Budapeşte'deki sanatçı bir arkadaşı olan Sári'nin devam eden bir sanat projesinin parçasıymış ve OC "_Other Country_" ("diğer ülke") anlamına geliyormuş.
 
@@ -43,23 +37,11 @@ Bu arada Katalin gelirken bize bir çıkartma getirmiş. Hani şu üzerinde ülk
 
 Bir lab dönüşü de aşağıdaki iki fotoğrafı çektim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/katalin-oc-oc-1-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/katalin-oc-oc-1-small.jpg)
 
 İkisini de beğendim, fakat bu daha çok hoşuma gitti sanırım:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/katalin-oc-oc-2-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/katalin-oc-oc-2-small.jpg)
 
 Kati fotoğrafları görünce çok beğendi ve hemen Sári'ye gönderdik.
 

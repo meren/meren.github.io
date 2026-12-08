@@ -16,13 +16,7 @@ categories:
 ---
 Çok sevdiğim bir hocam anlatmıştı: Einstein üniversitede profesör iken kendisine gelip referans mektubu isteyen hiçbir öğrenciyi geri çevirmezmiş. Kendisine ulaşmayı beceren her öğrenci bir referans mektubu alırmış kendisinden. Bunu bilmeyen üniversiteler bir süre elinde Einstein referansı ile gelen her öğrenciyi hemen kabul etmişler, sonra Einstein'in her gelene referans verdiği ortaya çıkmış, olaylar gelişmiş.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Arpat ile Meren French Quarter'da tartışırken, 85mm panorama" src="{{ site.baseurl }}/images/meren-abla-ile-hangi-fotorgaf-makinesini-alayim-kusagi-arpat-meren.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/meren-abla-ile-hangi-fotorgaf-makinesini-alayim-kusagi-arpat-meren.jpg "Arpat ile Meren French Quarter'da tartışırken, 85mm panorama")
 
 Giderek artan bir sıklıkta  "_hangi fotoğraf makinesini tavsiye edersin?_" soruları ile karşılaşıyorum. Bence bir insana yapabileceğiniz en büyük iyiliklerden birisi ona bir konuda ne düşündüğünü sormaktır. Ben de bir istisna değilim, fakat yardımcı olamayacağım bir konuda gelen bu sorulara beklenen yanıtları veremiyorum. Her seferinde neden veremediğimi anlatmak da güç oluyor. Ben de en sonunda günlük üzerinden genel bir cevap vermeye, soranları da nazikçe bu yazıya yönlendirmeye karar verdim. Bu yazıya harcadığım vakti önümüzdeki 8 "_hangi fotoğraf makinesi?_" sorusunu bu yazıya yönlendirerek amorti edeceğimi düşünüyorum.
 
@@ -66,6 +60,4 @@ Peki. Yazar bu kompozisyonda ne anlatmak istemiş, lütfen yanıtlayınız*:
 
 Evet. Özetle, ne kadar harcamak istediğinize karar verin, o fiyata ne alınabildiğini araştırın, eğer iterseniz belki sonra bana "_şu kadar paraya şu fotoğraf makinesini almaya karar verdim, yapmak istediklerim de şunlar şunlar, sence iyi midir?_" diye sorun. Ben de birileri size $500 dolara su geçirmez bir kullan at fotoğraf makinesi satmaya çalışıyorsa araya girip "_onu alma bence_" diyerek yardımcı olmaya çalışayım.
 
-<p style="text-align: right;">
-  <em><strong>*</strong>: doğru cevap "b" olacaktı.</em>
-</p>
+_**\***: doğru cevap "b" olacaktı._

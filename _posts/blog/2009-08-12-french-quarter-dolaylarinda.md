@@ -26,30 +26,12 @@ Daha başlangıç aşamasında olduğumdan konsept henüz tam olarak aşikar de�
 
 Bu [Barış Özyurt](http://www.tuxworkshop.com/blog/) için gelsin.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-dolaylarinda-7.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-dolaylarinda-7.jpg)
 
 Bu [baratrion](http://baratrion.org) efendi için gelsin.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-dolaylarinda-8.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-dolaylarinda-8.jpg)
 
 Bu da yarışmaya İstanbul'dan katılan [Elif Üzer](http://nuzerel.blogspot.com/) için gelsin.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-dolaylarinda-9.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-dolaylarinda-9.jpg)

@@ -12,7 +12,7 @@ categories:
   - blogpost
   - Düşünce / Yorum
 ---
-Bu seferki ayıbın <del datetime="2009-10-05T21:55:49+00:00"><span title="her olumsuz fiilin yanına 'mimarı' kelimesini koymaktan vazgeçelim artık">mimarı</span></del> mesulü, [Fotografevi](http://fotografevi.com/)... Olan bitenden [Sina Demiral](http://sinademiral.deviantart.com/)'dan aldığım e-postaya kadar haberim yoktu. Fotoğrafların ve fotoğrafçıların yarıştırılmasının temelinde yatan motivasyondan felsefi nedenlerle pek hazzetmiyor olsam da bu ayıbı gündeme getirmem gerektiğini düşündüm; çünkü bazen sesimizi çıkarmadığımızda, yapılan ayıptan bizim payımıza da bir şeyler düşüyor.
+Bu seferki ayıbın <del><span title="her olumsuz fiilin yanına 'mimarı' kelimesini koymaktan vazgeçelim artık">mimarı</span></del> mesulü, [Fotografevi](http://fotografevi.com/)... Olan bitenden [Sina Demiral](http://sinademiral.deviantart.com/)'dan aldığım e-postaya kadar haberim yoktu. Fotoğrafların ve fotoğrafçıların yarıştırılmasının temelinde yatan motivasyondan felsefi nedenlerle pek hazzetmiyor olsam da bu ayıbı gündeme getirmem gerektiğini düşündüm; çünkü bazen sesimizi çıkarmadığımızda, yapılan ayıptan bizim payımıza da bir şeyler düşüyor.
 
 Fotoğrafevi, kendi cümleleri ile, _Türkiye'de fotografın gelişmesi ve yaygınlaşması için hiç durmadan üretirken, fotografın sınır tanımayan yolculuğuna çıkan herkese kapısını açıp, rehberlik etmeyi, Türkiye'nin sanat ve kültür ortamına fotograf merceğinden katkıda bulunmayı amaçlıyor_. Bu amacına da organize ettiği sergiler, gösterileri, söyleşiler, seminerler, fotoworkshoplar, projeler ve çeşitli yayınlarla gerçekleştirdiğini iddia ediyor.
 
@@ -20,13 +20,7 @@ Yukarıdaki amaçlara ne kadar yaklaşabildiklerinin taktirini olayın kısa ve 
 
 190 fotoğrafçının katıldığı yarışmanın sonuçları ve ilk ona kalan katılımcıların ismi Fotografevi'nin web sayfasından yayınlanır. Buraya kadar her şey normal:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-diger-fotograf-yarismasi-ayibi-sonuclar.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-diger-fotograf-yarismasi-ayibi-sonuclar.png)
 
 (Neden Internet'te yayınlanan bir haberin kaynağına link vermeyip ekran görüntüsünü koyduğumu az sonra anlayacaksınız (ekran görüntüsünü bana ulaştıran [Özgür Çakır](http://oscarsnapshotter.deviantart.com/)'a da ayrıca teşekkür ederim)).
 
@@ -56,33 +50,15 @@ Fakat sayfanın eski hali Google'ın ön belleğinde durmaktadır (belli ki Foto
 
 Bu apar topar değiştirdikleri sayfanın 7 Eylül 2009 tarihindeki hali (kazanan listesi ile aşağıdaki isimleri kıyaslayın):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-diger-fotograf-yarismasi-ayibi-sept-7.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-diger-fotograf-yarismasi-ayibi-sept-7.png)
 
 Bu da aynı sayfanın bu günkü hali:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-diger-fotograf-yarismasi-ayibi-oct-2.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-diger-fotograf-yarismasi-ayibi-oct-2.png)
 
 Ardından şikayet ve protestolara yanıt vermekte ikinci aşamaya geçer ve bu sefer kazananlar listesini değiştirirler:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-diger-fotograf-yarismasi-ayibi-sonuclar-yeni.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-diger-fotograf-yarismasi-ayibi-sonuclar-yeni.png)
 
 Geriye kalan isimler şu hale gelir (önceki listede yer alan koyu isimler gitmiştir), mevzu kendilerince kapanır:
 
@@ -140,13 +116,7 @@ Fotografevi 05/10/09 itibarı ile,
 
 Daha önce finalist olduğu ilan edilip şimdi "jüriyi yeniden toplamak zorunda kaldık, herkesi yeniden değelendirecekler" denilen kişilerin yaşadığı psikolojik çalkantıyı da kimsenin umursadığını sanmıyorum. Bence tutarlılık ve kalite bu organizasyonun jürisinde daha fazla "yer almamayı" gerektirir...
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-diger-fotograf-yarismasi-ayibi-sept-10.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-diger-fotograf-yarismasi-ayibi-sept-10.png)
 
 ([Recep Güleç](http://recepgulec.com)'e değişikliği haber verdiği için teşekkürler).
 
@@ -164,17 +134,14 @@ Yarısı Fotografevi propagandası ve boş laf olan açıklamalarının dikkate 
 
   * Jüri'nin yeniden toplanıp, yeniden değerlendirme yaparak seçtiği son finalistler şunlar:
 
-    <br class="blank" /></p> 
     > – Savaş Boyraz (iki porftolyosu ile)
 
     > – Şinasi Göktürkler
 
     > – Ebru Çınar
 
-    > – Ali Fuat Altın 
+    > – Ali Fuat Altın
 
-    <br class="blank" />
+    dikkat ederseniz açıkladıkları ikinci liste ile aynı. Yani Fotografevi diyor ki, "jüri bir daha bir araya geldi, herkesi yeniden değerlendirdi, 10 kişilik kontenjan için aynı 4 kişiyi bir daha seçti". Bu Hamaney'in "_oyları bir daha saydık_" demesi kadar inandırıcı, fakat spekülasyon yapmanın alemi yok. Eğer bir günah varsa bu jürinin boynunda.
 
-    dikkat ederseniz açıkladıkları ikinci liste ile aynı. Yani Fotografevi diyor ki, "jüri bir daha bir araya geldi, herkesi yeniden değerlendirdi, 10 kişilik kontenjan için aynı 4 kişiyi bir daha seçti". Bu Hamaney'in "_oyları bir daha saydık_" demesi kadar inandırıcı, fakat spekülasyon yapmanın alemi yok. Eğer bir günah varsa bu jürinin boynunda.</li> 
-
-      * Açıklamaya göre "_internet ortamında yapılan spekülasyonlar üzerine_", "_Fotografevi ile ilgileri olduğu düşünülen katılımcıların daha fazla yıpranmaması amacı ile spekülasyonlara neden olan isimlere ilişkin sonuçlar_" iptal edilmiş. Yani aslında yarışmadan diskalifiye edilen isimlerin Fotografevi ile hiç bir ilgileri yokmuş, yarışmanın hiç bir kuralı çiğnenmemiş, herkes sütten çıkmış kaşıkmış, fakat "_İNTERNET ORTAMINDA YAPILAN SPEKÜLASYONLAR ÜZERİNE_" bu katılımcıların _"DAHA FAZLA YIPRANMAMASI"_ için bu kişiler yarışmadan diskalifiye edilmiş. Yani aslında bu arkadaşlar ve Fotografevi'nin aslında hiç bir suçu yokmuş. İlk şikayetin ardından apar topar değiştirilen web sayfasında aslında isimleri yokmuş. Bu arkadaşlar o kadar sütten çıkmış kaşık imiş ki, SIRF SİZLER SPEKÜLASYON YAPTIĞINIZ İÇİN yarışmadan diskalifiye edilmişler (suç sizin yani aslında)... Ben size bu insanlar nasıl daha fazla yıpranmazdı söyleyeyim: **DİSKALİFİYE EDİLMEYEREK**. İnsanların tamamının aptal olduğu bir dünyada yaşıyor olsa idik "_kurallar çiğnenmemişti ama onlar yıpranmasın diye diskalifiye ettik_" fena olmayan bir açıklama olabilirdi gerçekten... Fakat insanların tamamının aptal olmadığı bir dünyada kişilerin aklına şöyle basit bir soru takılabilir: "_Madem her şey kurallara uygundu, madem bu kişilerin bir günahı yoktu, neden onları savunmak yerine yarışmadan diskalifiye ettiniz? Yarışmacılarınıza bu kadar mı değer veriyorsunuz?_"... Hatta kimileri şunu bile düşünebilir: "_Böyle utanç verici bir özür ile örtülmeye çalışılan kabahat, acaba bu özürden ne kadar daha utanç verici olabilir_"...</ul>
+      * Açıklamaya göre "_internet ortamında yapılan spekülasyonlar üzerine_", "_Fotografevi ile ilgileri olduğu düşünülen katılımcıların daha fazla yıpranmaması amacı ile spekülasyonlara neden olan isimlere ilişkin sonuçlar_" iptal edilmiş. Yani aslında yarışmadan diskalifiye edilen isimlerin Fotografevi ile hiç bir ilgileri yokmuş, yarışmanın hiç bir kuralı çiğnenmemiş, herkes sütten çıkmış kaşıkmış, fakat "_İNTERNET ORTAMINDA YAPILAN SPEKÜLASYONLAR ÜZERİNE_" bu katılımcıların _"DAHA FAZLA YIPRANMAMASI"_ için bu kişiler yarışmadan diskalifiye edilmiş. Yani aslında bu arkadaşlar ve Fotografevi'nin aslında hiç bir suçu yokmuş. İlk şikayetin ardından apar topar değiştirilen web sayfasında aslında isimleri yokmuş. Bu arkadaşlar o kadar sütten çıkmış kaşık imiş ki, SIRF SİZLER SPEKÜLASYON YAPTIĞINIZ İÇİN yarışmadan diskalifiye edilmişler (suç sizin yani aslında)... Ben size bu insanlar nasıl daha fazla yıpranmazdı söyleyeyim: **DİSKALİFİYE EDİLMEYEREK**. İnsanların tamamının aptal olduğu bir dünyada yaşıyor olsa idik "_kurallar çiğnenmemişti ama onlar yıpranmasın diye diskalifiye ettik_" fena olmayan bir açıklama olabilirdi gerçekten... Fakat insanların tamamının aptal olmadığı bir dünyada kişilerin aklına şöyle basit bir soru takılabilir: "_Madem her şey kurallara uygundu, madem bu kişilerin bir günahı yoktu, neden onları savunmak yerine yarışmadan diskalifiye ettiniz? Yarışmacılarınıza bu kadar mı değer veriyorsunuz?_"... Hatta kimileri şunu bile düşünebilir: "_Böyle utanç verici bir özür ile örtülmeye çalışılan kabahat, acaba bu özürden ne kadar daha utanç verici olabilir_"...

@@ -40,16 +40,14 @@ Kimilerinizin "_bu yazının amacı kitabın reklamını mı yapmak yoksa şu la
 
 Örneğin aşağıdaki fotoğrafı inceleyeip, altında yazan görüşleri ortaya çıkarmak Studium'a doğru bir örnek olabilirdi (Fotoğraf Erdal Kınacı'ya, yorum bendenize ait, yorumu fazla ciddiye almayın, sadece bir örnek olarak değerlendirin):
 
-<p style="text-align: center;">
-  <img class="aligncenter" title="'Kedi Fotoğrafı'" src="{{ site.baseurl }}/images/roland-barthes-punctum-studium-erdal-kinaci-kedi-fotografi.jpg" border="0" alt="" />
-</p>
+![]({{ site.baseurl }}/images/roland-barthes-punctum-studium-erdal-kinaci-kedi-fotografi.jpg "'Kedi Fotoğrafı'")
 
 > "Fotoğrafın başköşesinde oturan çocuğun, Rönesans dönemi sanat eserleri içerisinde -Hristiyan'lar için ayrı bir önemi bulunan şarabın özü olması nedeni ile de- kendine sıkça yer bulan üzüm meyvesini tutuyor oluşu ve bir heykeli andıran aristokrat estetiği ile, mütevazi üst başı ve sakinlerinden birisi olduğu, samimiyet ve misafirperverliğin simgesi Anadolu evi arasında etkileyici bir kontrast söz konusu. Bize "Sanat için sanat" anlayışını anımsatan bu dönemin değer gören simgelerinden birisi olan üzümün yenmiş ve çöplerinin beyhude şekilde ortalığa saçılmış olması da ayrı bir espiri.
-> 
+>
 > Ayrıca bu ironiye dayalı çocuk karakterinin, Mısır tanrıçalarınca güzelliğin, asaletin ve özgürlüğün simgesi haline getirilmiş ve uzun yıllar boyu saygı görmüş olan, Hristiyanlığın yayılmaya başlaması ile beraber ise uğursuz olduğu ortaya atılan kara kedilerden birisine sahip olması ve onunla aynı evi paylaşması da ayrıca dikkat edilmesi gereken bir ayrıntı"
 
 Öte yandan aşağıdaki fotoğrafta _benim için_ Punctum sol üst köşedeki ağaç idi (Bu güzel Haydarpaşa Tren Garı fotoğrafı [A. Selman Nur](http://www.flickr.com/photos/selman/)'a ait). Elbette Barthes'in Camera Lucida'da bir hata olduğunu itiraf etmesine rağmen yapmaya çalıştığı gibi bu ağacın benim üzerimdeki Punctum etkisinin nedenlerini irdelemeye çalışmayacağım :)
 
-<img style="margin: 0px auto 10px; display: block; text-align: center;" title="Haydarpaşa Garı" src="{{ site.baseurl }}/images/roland-barthes-punctum-studium-selman-haydarpasa-gari-700058.jpg" border="0" alt="" />
+![]({{ site.baseurl }}/images/roland-barthes-punctum-studium-selman-haydarpasa-gari-700058.jpg "Haydarpaşa Garı")
 
 Söylenecek pek çok şey olmasına rağmen yazıyı daha fazla uzatmamak adına burada kesiyorum. Yoksa beni bıraksanız yazar dururum :(

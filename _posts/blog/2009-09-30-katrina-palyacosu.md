@@ -32,52 +32,14 @@ Birkaç gün önce bir arkadaşım vasıtası ile bu ayki sayılarında yayınla
 
 Çok keyifli bir proje idi, hepimiz çok eğlendik. Hemen çekimlerden bir kaç fotoğrafı sizinle de paylaşayım istedim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/katrina-palyacosu-02-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/katrina-palyacosu-02-small.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/katrina-palyacosu-03-small.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/katrina-palyacosu-03-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/katrina-palyacosu-06-small.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/katrina-palyacosu-18-small.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/katrina-palyacosu-06-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/katrina-palyacosu-18-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/katrina-palyacosu-19-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/katrina-palyacosu-19-small.jpg)
 
 Bu da böyle bir anımdır.

@@ -20,13 +20,8 @@ Yukarıdaki cümle, fotoğrafın çeşitli çevrelerce sanat olarak kabul edilme
 
 Düşünsel anlamda kökleri Plato'ya kadar uzanan ve modern sanatı özellikle 1800'lü yılların sonundan 1960'lara kadar yoğun etkisi altına almış olan formalizm akımı, sanat teorisinde bir çalışmanın artistik değerinin, çalışmanın ortaya çıkarılış yolu (teknik), görselliği ve sunulduğu ortam ile ilintili olduğunu öğretir. Dolayısıyla formalizm, anlatım, bağlam ya da içerikten ziyade renk, şekil, doku gibi kompozisyonel öğeler üzerinde durur. Ayrıca formalizm, bir sanat eseri için gerekli olan her şeyin zaten eserin içerisinde olduğu düşüncesini ön plana çıkarmaktadır; eserin bağlamı, ardındaki hikaye ve tarihi gerçekler, ortaya çıkarılmasındaki gerekçe, ortaya koyan sanatçının hayatı ve düşünceleri gibi nitelikleri değerilmesi esnasında önem derecesi olarak sonraki sıralarda yer alan, 'ayrıntılardır'. Bu bağlamda örneğin aşağıdaki fotoğraf formalizm bakış açısından çok uzaktadır:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Çocuk Hafızası, Baba" src="{{ site.baseurl }}/images/pictorialism-formalism-modernism-03-cocuk-hafizasi-baba.jpg" alt="Çocuk Hafızası, Baba" /><br /> <em>Çocuk Hafızası, Baba</em>
-    </td>
-  </tr>
-</table>
+![Çocuk Hafızası, Baba]({{ site.baseurl }}/images/pictorialism-formalism-modernism-03-cocuk-hafizasi-baba.jpg "Çocuk Hafızası, Baba")
+_Çocuk Hafızası, Baba_
 
 Formalizm etkisindeki fotoğraf da, fotoğrafın asıl değerini kompozisyon, renk, kontrast, keskinlik, teknik gibi biçimsel özelliklerinin belirlediği görüşü üzerine temellenmişti. Dolayısıyla formalist fotoğraf sanatçılarının, eserleri izleyenleri ile sosyal ya da kültürel bir iletişim kurmak ya da ışığın bir obje üzerine nasıl düştüğü dışında herhangi bir hikayeyi taşımak gibi bir kaygıları yoktu.
 

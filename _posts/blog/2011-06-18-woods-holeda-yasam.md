@@ -27,13 +27,7 @@ Artvin bir istisna. İnanmazsınız, her gün en az bir kez hatırlayıp özleml
 
 Bu bu günden 2 ay öncesi, bavulumu arabaya atıp Kuzey'e doğru 2500 kilometrelik bir yolculuğa çıkmadan dakikalar önce New Orleans'taki evim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-1.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-1.jpg)
 
 Fotoğraftaki aslında benim değil _babamın bavulu_. Babam bundan 25 yıl önce uzak bir yerlerden geri döndüğünde elinde bu bavul vardı. Hiç unutmam, içinden bana hediye olarak bir adet Casio hesap makinesi çıkmıştı. Şimdi nereye gitsem yanımda götürüyorum. 25 yıl çeyrek asır bu arada. O kadar olmuş yani. Peh.
 
@@ -51,45 +45,21 @@ Evde benim dışımda 6 insan ve 3 köpek yaşıyor. Evin sahibi ve aynı zamand
 
 Bu iki egzantrik kişilik dışında dört tane de genç var ortamda (bir ekolog, bir psikiyatrist, bir yunus/balina doktoru, bir tane de ne yaptığını henüz çözemediğim şeker bir abla). Herkesin kendi odası var, ve üç katlı evin çeşitli yaşam alanları ortak. Çok eski olan ve her tarafı dökülmekte olan ev bana eski Türk filmlerindeki aile evlerini hatırlatıyor.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-33.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-33.jpg)
 
 İçi bile eski Türk fimi evleri gibi. Aşağıdaki fotoğraf evde kimsenin kullanmadığı bir salon mesela. İçi oradan buradan toplanıp bir araya getirilmiş, birbiri ile uyumsuz, ve istisnasız bir şekilde hepsi dökülmekte olan mobilyalarla dolu (tam bir [Wabi-Sabi](http://www.meren.org/blog/2009/02/wabi-sabi-ve-fotograf-uzerine) odası). Hiçbir zaman ne maddi ne de manevi olarak bir parçası olmadığım zengin zümrenin çoğunluğunu teşkil ettiği bir beldenin en fakir evinde, ve birisi tonton, diğeri sosyopat bir ton insanla beraber yaşadığım için çok mutluyum açıkçası.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-31.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-31.jpg)
 
 Evin çok büyük bir arka bahçesi var. Hatta bahçenin bir kısmı evin sakinlerinin bir şeyler ekip biçmek için hazırladıkları bir tarlaya da ev sahipliği yapıyor.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-37.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-37.jpg)
 
 Tarlanın en büyük problemlerden birisi ise, son yıllarda kümes hayvanlarına merak salan bölge halkının yörenin doğal sakinlerinden olan tilkileri bir tehdit olarak görüp öldürmeye başlamasının arından sayılarında büyük bir patlama yaşanmakta olan tavşan heyvanlarının buldukları her bitkiyi talan ediyor olmaları. Tarlanın etrafını koruyan tellerin altını üstünü eşeleyip giriyorlar içeriye. Ortamda o kadar çok tavşan var ki, bisiklet sürerken filan bir tavşanı ezme riskinin varlığını sadece birkaç gün içinde keşfettim. iPhone kullanmayı beceren 2000li yılların insanların kafalarının ekolojiye bir türlü basmıyor olması gerçekten çok enteresan.
 
 Bu arada evin bahçesinin sonunda şöyle bir kapı var:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-40.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-40.jpg)
 
 Yüzüklerin efendisinde Shire'ın dışına çıkmamış hobitler gibi önüne kadar gidip gidip geri dönüyorum.
 
@@ -97,35 +67,17 @@ Yüzüklerin efendisinde Shire'ın dışına çıkmamış hobitler gibi önüne 
 
 80'li yılların çocuklarının küçüklük yıllarını arkadaşlarının bisikletlerine bakıp iç geçiren gillerinden olduğumdan olsa gerek, bisikletlere dair acayip bir zaafım var benim. Kaldığım evin çalıştığım enstitüye olan uzaklığı tam böyle bisiklet sürmelik bir mesafe. Çok güzel bisiklet yolları filan da var. Bu yüzden gelir gelmez hiç düşünmeden bir bisiklet almaya karar verdim. Hiç düşünmeden karar verdim, fakat son derece obsesif bir insan olduğum sonrasında "_hangi bisikleti alsam acep_" diye çok düşündüm... Günlerce eleştiri yazısı okuduktan sonra bir tur / yol bisikleti kırması olan Novara – Safari'de karar kıldım:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-4.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-4.jpg)
 
 Yaklaşık 20 dakika süren bisiklet yolculuğum epey manzaralı.
 
 Evden çıktıktan 2 dakika sonra şuradayım:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-7.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-7.jpg)
 
 Gitmeye çalıştığım yer ise aşağıdaki fotoğrafta sahil şeridinin görünen en son kısmı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-8.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-8.jpg)
 
 Bu bölgenin Güney'den gelmiş sıcakkanlı birisi için yılın sadece iki-üç ayı paltosuz dayanılabilecek kadar ısınıyor olması, bu manzaralı yolların çok yakında beni acımasız rüzgarların tokatladığı birer korku filmi setine dönüşeceği gerçeğine gebe. Bu günlerde "_şu güzel ortamı bozmayalım panpacığım_" refleksi ile bu gerçeği görmezden geliyor olsam da, içten içe epey endişeliyim açıkçası. Yıl boyunca bisiklet sürmek gibi bir planım var ve okurlar arasındaki usta bisikletçilerin soğuk havalarda ne tür giysiler giydiklerine dair önerilerini beklerim.
 
@@ -133,75 +85,33 @@ Bu bölgenin Güney'den gelmiş sıcakkanlı birisi için yılın sadece iki-ü�
 
 Sahil yolu aşağıdaki gibi evlerle dolu. Bu evlere baktığımda garip bir şekilde sinirleniyorum. Bence kimse bu tür bir eve hayatı boyunca sahip olma lüksüne sahip olmamalı. Bu dünya benim olsa idi bu evler dünyanın yaşlılarına ait olurdu. Devremülk usulü.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-12.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-12.jpg)
 
 Woods Hole epey bisiklet dostu bir yer. Bisiklet yolunda neredeyse hiçbir zaman yalnız değilim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-14.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-14.jpg)
 
 Aşağıdaki fotoğraf da ellerini bırakabilecek kadar iyi bir bisikletçi, o halde fotoğraf çekebilecek kadar iyi bir fotoğrafçı olduğumu göstermek için (şu gezegende çeyrek asırı devireli 0.06 asır oluyor, hayatım hala böyle eften püften hadiselerin peşinden koşmakla geçiyor):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-17.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-17.jpg)
 
 * * *
 
 Woods Hole'un hemen girişinde, uzun vadede favori mekanlarımdan birisi olacağını tahmin ettiğim bir kahvehane var (bu fotoğrafı da vizörden bakmadan çekmiştim, dikkatinizi çekerim (ufuk çizgisi birazcık eğri olmuş, ama ufuk görünmediği için ispatlayamazsınız diye göndermekte sakınca görmedim, saygılar)):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-19.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-19.jpg)
 
 Yukarıdaki fotoğraftan bir dakika sonra ise nihayet [123 yaşındaki](http://en.wikipedia.org/wiki/Marine_Biological_Laboratory) küçük ve mütevazı enstitümün girişindeyim (nedense bu gün ters ışık tarafımdan kalkmışım):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-25.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-25.jpg)
 
 Üçüncü kattaki Karşılaştırmalı Moleküler Biyoloji ve Evrim Merkezi'nin Biyoçeşitlilik Grubu'na ait olan ofisindeki masam [New Orleans'taki çalışma ortamım](http://ff.im/zEa0v)a kıyasla epey sakin:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-23.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-23.jpg)
 
 Lakin ayağa kalkınca ofisi penceresinden güzeller güzeli Yılan Balığı Göleti'ni görmek de bir ihtimal:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Eel Pond" src="{{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-28.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/woods-holeda-yasam-woods-hole-28.jpg "Eel Pond")
 
 Kendimi yanında küçücük hissettiğim insanlarla çalışıyorum. Ne kadar uyum sağlayabileceğim konusunda henüz bir fikrim yok. Birbirimizden sıkılmadığımız taktirde önümüzdeki birkaç yılı geçireceğim yer burası olacak gibi görünüyor. _Bol şans Meren._ Çok teşekkür ederim. Olmaz ya, yolunuz düşerse haber edin, süper bir kahveci biliyorum. _Peki_.
 

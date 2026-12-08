@@ -20,96 +20,22 @@ Eli boş gitmeyeyim, son zamanlarda çektiğim ve hiç bir yerde paylaşmadığ�
 
 Bir kısmınızın [bildiği gibi](http://meren.org/blog/2009/09/dugun-fotografciligi/) bir süre önce New Orleans'ta düğün fotoğrafçılığı yapan [Scott Myers](http://www.scottmyersphotography.com/) isimli bir fotoğrafçıya yardım etmeye başlamıştım. Aşağıdaki fotoğraflar da o zamandan bu zamana geçen süre zarfında çektiğim fotoğraflardan bir kaçı (bir düğün esnasında çekilmiş olması gereken asıl fotoğrafları Scott çektiği için benim canımın istediğini çekme lüksüm oluyor böyle).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-28.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-28.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-8.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-8.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-3.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-23.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-3.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-7.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-19.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-23.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-12.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-16.jpg) ![]({{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-25.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-7.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-19.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-12.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="right">
-      <img src="{{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-16.jpg" alt="" />
-    </td>
-    
-    <td align="left">
-      <img src="{{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-25.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-27.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kucuk-bir-ara-wedding-stuff-27.jpg)
 
 Esen kalın.

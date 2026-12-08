@@ -45,7 +45,7 @@ Yarışmaya çok uzaklardan katılıyorum. Hobilerim arasında kitap okumak, res
 
 Cumartesi günü haftalardır görmezden geldiğim çamaşır sepetimin huzuruna işte bu hislerle vardım. Kurtuluş savaşındaki bir Seyit Onbaşı misali sırtladığım çamaşır sepetimi çamaşırhaneye taşııyıp herkese bir şans daha verecektim. Kuğulu Park bir yere kaçmıyordu nasılsa. Bu saatten sonra Ankara'ya gelmek zordu belki, ama Woods Hole'un da kuğuları vardı.
 
-[<img class="aligncenter size-full wp-image-3200" alt="foggy-4" src="{{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-4.jpg" width="900" srcset="{{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-4.jpg 1280w, {{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-4-900x383.jpg 900w" sizes="(max-width: 1280px) 100vw, 1280px" />]({{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-4.jpg)
+[![foggy-4]({{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-4.jpg)]({{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-4.jpg)
 
 Evden çıkmadan hemen önce banyodaki aynanın karşısına geçip şöyle bir baktım kendime. _Çok yanlış hareketler bunlar_. Satın alınırken katiyen birlikte giyilmesi planlanmamış ve uzun zamandır giyilmediği de ortada olan kıyafetler, kirli bir sakal, ve bütün geceyi  "_yarın mücadelemizin ilk günü, ayaklanıyor, ve sonuna kadar direniyoruz yoldaşlar_" türünden devrimci konuşmalarının yapıldığı bir mecliste geçirdiği aşikâr, yatağından bağımsızlık türküleri söyleyerek kalkmış bir tutam ayrılıkçı saç. _Perişanlık_. Merhaba. Ben Meren. _Bizi bu hallere düşürenler utansın mı Meren?_ Utanmasınlar. Utançlarımız değil, mücadelelerimiz hatırlansın. _Zeynep de mi utanmasın?_ Zeynep biraz utanabilir. Ama utanacaksa aynadaki bana olan katkısından ötürü değil,  "_benim hayatımda kimseye yer yok_" dedikten iki gün sonra en iyi arkadaşım olacak serseriyle karşımda öpüştüğü için utansın. Doruk! Facebook'tan buldum oğlum seni. O dolma kalemin ucunu gevşetip sınıfın öbür ucundan sana atmak sureti ile babanın gömleğinin canına okuduğum için bir mesaj atıp özür dilemek istedim, elim gitmedi. _Meren yıka şu çamaşırları!_ Evet ya. Çamaşırları bi' yıkasak sorunlarımızın %60'ı çözülecek.
 
@@ -73,9 +73,7 @@ Sepeti fabrika boy bir makinenin önüne bırakıp içindekileri bir heyecanla m
 
 Karşındakinin de seninle benzer bir dertten muzdarip olduğunu anladığın an hastanede yakınlarını ziyarete gelmiş iki kişinin koridorda karşılaştığı an gibi. _Biliyorum_ anlamına gelen bitkin bir selam için başlar dostane bir ciddiyet ile öne eğilir ve herkes yoluna devam eder.
 
-<p style="text-align: center;">
-  <a href="{{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-08.jpg"><img class="aligncenter  wp-image-3206" alt="foggy-08" src="{{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-08.jpg" width="900" srcset="{{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-08.jpg 1280w, {{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-08-900x383.jpg 900w" sizes="(max-width: 1280px) 100vw, 1280px" /></a>
-</p>
+[![foggy-08]({{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-08.jpg)](<{{ site.baseurl }}/images/insan-durumunun-bimodal-dagilimi-foggy-08.jpg>)
 
 Yalnız insanların yalnız olmayanlara ihtiyacı var. Yalnız olmayanlar ise hep başkaları ile meşgul. İnsan durumunun sergilediği bu bimodal dağılımın ortasında kalan buluşmalar ise bir takım kuantum değişkenlerinin esrarengiz etkileşimlerinin merhametine kalmış nadir hadiseler. Olduğu zaman kaçırmamak, beklerken ise sepeti taşırmamak gerek.
 

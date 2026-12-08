@@ -34,13 +34,7 @@ _Kaptanın seyir defteri, 10 Kasım 2012: _Geçen günlerde şiddeti iyiden iyi
 
 _Kaptanın seyir defteri, 11 Kasım 2012: _Gurur yapacak lüksüm yok, evin geri kalanı da artık umurumda değil. Bugün elimde kalan son materyalleri ve enerji kırıntılarını kullanarak savunma odaklı hazin bir bariyer inşa ettim. Elbette düşmanın durumu fark etmesi hiç zaman almadı. Artık gözlerinin içine bakmaktan korkmuyorum._
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-1.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-1.jpg)
 
 _Acınası bariyerim beni ne kadar koruyabilir bilemiyorum. Fakat düşmanın son zamanlarda sık sık başvurduğu "gece saat 4'te odaya girip bardakta ıslattığı patilerini Meren'in yüzüne koyma" saldırısı kadar yaratıcı yeni bir şeyler bulup bariyerimi alt edeceğinden hiç şüphem yok. B_ariyerin arkası şimdilik sakin. Bununla beraber galibi belli olan bir mücadele içinde çaresizce çırpınıyor olduğumun, günlerimin sayılı olduğunun da farkındayım. _Pozitif düşüncelere yoğunlaşmaya çalışıyorum. _Eğer bir daha yazma şansım olmazsa şunu hatırlayın ne olur: ben de sizleri çok sevdim. Dilerseniz benim için Pink Floyd'dan "[Hey You](http://www.youtube.com/watch?v=QuR5KukeCus)" çalıp, mezar taşıma da şöyle yazın:_
 
@@ -58,13 +52,8 @@ Oda savaşlarının devam ettiği bir esnada tamamen raslantı eseri karşıma �
 
 Mikrobiyoloji, ekoloji, biyoenformatik, ya da mikrobiyal ekoloji alanları ile ilgili kişiler için bir ara bu konularda daha fazla yazmayı planlıyorum. Ama şimdi Milwaukee'ye nasıl gittiğimden bahsedeyim.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-2.jpg" alt="" border="0" /><br class="blank" />Sandra'nın geçen yıl içinde yayınladığı makalelerin 'bir kısmı'.
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-2.jpg)
+Sandra'nın geçen yıl içinde yayınladığı makalelerin 'bir kısmı'.
 
 Bundan bir ay kadar önce çalıştığım ensitü olan MBL'de oligotyping üzerine bir [seminer vermiştim](https://twitter.com/merenbey/status/254193962779283457).
 
@@ -73,40 +62,22 @@ O sıralar hasbelkader MBL'i ziyaret ediyor olduğu için seminerin dinleyiciler
 Sandra Milwaukee'ye geri döndükten sonra kendisinden şu tatta bir e-posta aldım:
 
 > Meren, bir seminer vermen için seni Milwaukee'ye davet ediyorum.
-> 
+>
 > Kabul edersen '1 haftalık' (smiley) ziyaretin için otelini ve uçak biletlerini hemen ayarlayacağım.
 
 Sandranın bu inanılmaz jestini kabul edip Milwaukee'ye gittim (zaten evde kedi kuvvetleri ile giriştiğim harp yüzünden bitap düşmüştüm). Seminerimden sonraki bir haftanın çok büyük bir kısmını göle nazır otel odamda yeni metodumu geliştirmek için harcadım ve iskeletini [bitirdim](https://github.com/meren/oligotyping/blob/master/Oligotyping/lib/decomposer.py). Aldığım ilk sonuçlar ziyadsiyle tatmin edici idi (ve her geçen gün daha iyi sonuçlar alıyorum).
 
 MBL'e döndüğümde yeni metottan ve oligotyping'in pabucunun dama atılmak üzere olduğundan bahsettim. Epey karışık tepkiler aldım:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-oligo-1.png" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-oligo-1.png)
 
 Sonra geçen gün konferans salonunda bir sunum dinliyordum, konuşmacı sunumun perdesini yukarı kaldırınca ortaya çıkan beyaz tahtanın üzerinde şu yazıyordu (mevzuyu bilen birkaç kişi oturduğu yerde inflak etti):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-oligo-2.png" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-oligo-2.png)
 
 Sonra MBL'deki çalışma arkadaşlarımdan olan Sharon, bana gönderdiği e-posta ile duygularını şöyle ifade ediyordu (önce çok güldüm, sonra "_acaba ciddi mi lan_" diye düşündüm):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-oligo-3.png" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-oligo-3.png)
 
 En çok da Arpat'ın zorlaması ile hem yeni metodun hem de oligotyping'in makalesini yazmaya çalışıyorum. Yayınladıktan sonra daha ikisi hakkında da daha çok atıp tutmayı, bir yandan mikrobiyal dünyadaki çeşitlilik ve bakteriyel topluluk dinamiklerine dair ortaya çıkardıkları enteresan hikayelerden örnekler verirken bir yandan da ikisini birden yerin dibine sokmayı ümit ediyorum. Çünkü atom fiziği de profesörlük de yerin dibine batsın.
 
@@ -114,23 +85,12 @@ En çok da Arpat'ın zorlaması ile hem yeni metodun hem de oligotyping'in makal
 
 Milwaukee'de geçirdiğim süreç içinde her sabah Sandra ile bir kafede buluşup hem benim geliştirdiğim metot hem de onun verilerini nasıl analiz edebileceğimiz üzerine tartışıyorduk.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-3.jpg" alt="" border="0" /><br class="blank" />Elde ettikleri sonuçlara son derece kuşku ile yaklaşan Sandra ve Meren.
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-3.jpg)
+Elde ettikleri sonuçlara son derece kuşku ile yaklaşan Sandra ve Meren.
 
 Sandra ile çalışmak büyük bir keyif idi gerçekten. Ben genellikle derdini peçete ile anlatangillerden geliyorum. Arşimed'in kaldıracı, Meren'in peçetesi. Bana yeterince peçete verin, bildiğim en karışık şeyleri masal anlatır gibi anlatayım.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-4.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-4.jpg)
 
 * * *
 
@@ -138,35 +98,17 @@ Seminerimin olduğu gün Sandra'nın lab'ında çalışan doktora öğrencileri 
 
 Milwaukee şehri birası ve peyniri ile meşhur Wisconsin eyaletinde olduğu için, şehir içinde irili ufaklı bira fabrikalarına raslamak mümkün. Beni oraya götürenlerin bilmediği şey ise bir bira ile sarhoş olan Meren kişisini seminerinden 4 saat önce bira fabrikasına götürmenin aslında ne kadar riskli olduğu idi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-5.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-5.jpg)
 
 Bira fabrikasındaki tur esnasında o ale senin bu lager benim biraları tadarken, nasıl olduğunu şu anda tam olarak hatırlayamadığım bir şekilde turdaki diğer 15 kişi tarafından "Bung King" seçildim.
 
 "Bung" dediğimiz şey bira fıçısının tıpası oluyor. Aşağıdaki fotoğrafta kral ilan edilerek teslim aldığım ve bira fabrikasının demokratik ortamının bir anda bendenizin egemenliği altındaki bir teokrasiye dönüşmüş olmasının nişanı olan tacımı görüyorsunuz (hâlâ saklıyorum, günün birinde çok enteresan bir şekilde hayatınıza girebilir, hazır olun):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-7.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-7.jpg)
 
 İnsanların beni kral seçerek aslında çok büyük bir yanlış yaptıklarına dair hisleri, kendilerini karşıma alıp dünyayı nasıl ele geçireceğime dair planlarımı anlatırken epey kuvvetlenmiş olmalı:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-6.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-6.jpg)
 
 Fakat artık çok geç idi elbette.
 
@@ -186,13 +128,7 @@ Seminer alanına vardığımda beni büyük bir sürpriz bekliyordu.
 
 Belki de günlüğümde [Moose Drool'dan bahsettiğim yazı](http://meren.org/blog/2010/09/montana/)yı okumuş olan birileri kendilerine kalbimi nasıl ebediyen kazanabileceklerine dair bir ipucu vermişti:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-8.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-8.jpg)
 
 Hepsinin üstüne sevinç sarhoşluğu da eklendi.
 
@@ -204,10 +140,5 @@ Bilim ile haşır neşir olan birisi olarak en büyük tatminimi araştırmalar�
 
 Yavaş yavaş iyileşiyorum. Hepimiz yavaş yavaş iyileşiyoruz. Bariyer de %100 çalışıyor.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-9.jpg" alt="" border="0" /><br class="blank" />Bana yalanlar söyle. Tatlı yalanlar.
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-9.jpg)
+Bana yalanlar söyle. Tatlı yalanlar.

@@ -27,84 +27,29 @@ Nedense Florida'ya giderken her tarafın bikinili kızlar, yağız delikanlılar
 
 Mesela Gainesville'de geçirdiğimiz günlerden birisinde, çok sevdiğim doğa fotoğrafçılarından John Moran'ın en bilinen eserlerinden birisi olan "[The Night has a Thousand Eyes](http://johnmoranphoto.com/fauna_001.html)" isimli fotoğrafı çektiği yerin de içinde olduğu [Paynes Prairie](http://www.floridaadventuring.com/paynes-prairie.html) isimli milli parka gittik. Burası bildiğiniz bataklık; fakat harika bir yer. İçine girdiğinizde çok fazla bozulmamış bir doğanın içerisinde olduğunuzu hissediyorsunuz (onlarca timsah, envayı çeşit kuş, uzaktan da olsa birkaç yaban atı, bir adet tavşan ve bir de yılan gördük mesela). Ben o gün pek fazla bir şey çekemedim. Fakat Arpat şuraya çıkıp:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/gainesville-florida-gainseville-35.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/gainesville-florida-gainseville-35.jpg)
 
 Bataklığın genel görünümü hakkında size fikir vereceğini tahmin ettiğim aşağıdaki leziz panoramayı çekti (kendisi 26 fotoğraftan birleştirmiş bunu):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/gainesville-florida-dugong-39.jpg" alt="" /></p> 
-      
-      <p>
-        <small><em>© <a href="http://www.arpat.net/">Arpat Özgül</a></em></small></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/gainesville-florida-dugong-39.jpg)
+_© [Arpat Özgül](http://www.arpat.net/)_
 
-        <p>
-          Yukarıdaki fotoğrafta Duygu'nun olduğu yolda yürürken sağınızda solunuzda timsahlar görüyorsunuz. Bir ara, sahip olduğum en uzun odak uzaklığı 70mm olduğu için timsaha -timsahın kendisini de dahil olmak üzere- herkesi korkutacak kadar yaklaşmak zorunda kalarak şu fotoğrafı da çektim ama (<em>çok aferim Meren</em>. teşekkür ederim. hepsi sizler için):
-        </p>
+Yukarıdaki fotoğrafta Duygu'nun olduğu yolda yürürken sağınızda solunuzda timsahlar görüyorsunuz. Bir ara, sahip olduğum en uzun odak uzaklığı 70mm olduğu için timsaha -timsahın kendisini de dahil olmak üzere- herkesi korkutacak kadar yaklaşmak zorunda kalarak şu fotoğrafı da çektim ama (_çok aferim Meren_. teşekkür ederim. hepsi sizler için):
 
-        <table border="0" width="100%">
-          <tr>
-            <td align="center">
-              <img src="{{ site.baseurl }}/images/gainesville-florida-gainseville-22.jpg" alt="" />
-            </td>
-          </tr>
-        </table>
+![]({{ site.baseurl }}/images/gainesville-florida-gainseville-22.jpg)
 
-        <p>
-          Bir diğer gün ise bataklık ziyaretini kano ile yapacağımız küçük bir dereye gittik. Orada çok çok güzel ve çok çok inanılmaz bir şey oldu ve suda bir Manati gördük. Fakat yanımda sadece 50mm lensim olduğu için fotoğrafını çekemedim. Fakat <a href="http://www.biyolokum.com/2010/02/bir-manati-gordum-sanki/">Duygu'nun Manati ile ilgili yazdığı yazı</a>yı okursanız hem fotoğraflarını görebilir hem de Arpat'ın çektiği kısa videodan ne süper bir hayvan olduğunu hissedebilirsiniz.
-        </p>
+Bir diğer gün ise bataklık ziyaretini kano ile yapacağımız küçük bir dereye gittik. Orada çok çok güzel ve çok çok inanılmaz bir şey oldu ve suda bir Manati gördük. Fakat yanımda sadece 50mm lensim olduğu için fotoğrafını çekemedim. Fakat [Duygu'nun Manati ile ilgili yazdığı yazı](http://www.biyolokum.com/2010/02/bir-manati-gordum-sanki/)yı okursanız hem fotoğraflarını görebilir hem de Arpat'ın çektiği kısa videodan ne süper bir hayvan olduğunu hissedebilirsiniz.
 
-        <table border="0" width="100%">
-          <tr>
-            <td align="center">
-              <img src="{{ site.baseurl }}/images/gainesville-florida-gainseville-54.jpg" alt="" />
-            </td>
-          </tr>
-        </table>
+![]({{ site.baseurl }}/images/gainesville-florida-gainseville-54.jpg)
 
-        <p>
-          İlk kez bu kadar yoğun bir bataklık deneyimi yaşamış olduğum için seviniyorum. Bu yöreleri şu arkada görünen ağaçlardan sarkan bitkileri çekmeden terk edeceğim diye çok korkuyordum, bu gezide o korku tarihe karıştı:
-        </p>
+İlk kez bu kadar yoğun bir bataklık deneyimi yaşamış olduğum için seviniyorum. Bu yöreleri şu arkada görünen ağaçlardan sarkan bitkileri çekmeden terk edeceğim diye çok korkuyordum, bu gezide o korku tarihe karıştı:
 
-        <table border="0" width="100%">
-          <tr>
-            <td align="center">
-              <img src="{{ site.baseurl }}/images/gainesville-florida-gainseville-58.jpg" alt="" />
-            </td>
-          </tr>
-        </table>
+![]({{ site.baseurl }}/images/gainesville-florida-gainseville-58.jpg)
 
-        <p>
-          Bu arada bazen fotoğrafı daha çekmeden önce görüyor ya hani insan, çok seviyorum o hissi. Özellikle prime (sabit odak uzunluklu) lenslerde daha sık oluyor bu bana. Prime lensler ile nispeten daha az parametre olduğu için fotoğraf makinesinin görüşü ile insanın görüşü daha hızlı senkronize olabiliyor filan olacak ki prime lensler ile çalışmanın sunduğu rahatlıklardan bahseden bir çok fotoğrafçı görmek mümkün (ben de onlardan birisiyim).
-        </p>
+Bu arada bazen fotoğrafı daha çekmeden önce görüyor ya hani insan, çok seviyorum o hissi. Özellikle prime (sabit odak uzunluklu) lenslerde daha sık oluyor bu bana. Prime lensler ile nispeten daha az parametre olduğu için fotoğraf makinesinin görüşü ile insanın görüşü daha hızlı senkronize olabiliyor filan olacak ki prime lensler ile çalışmanın sunduğu rahatlıklardan bahseden bir çok fotoğrafçı görmek mümkün (ben de onlardan birisiyim).
 
-        <p>
-          Mesela aşağıdaki fotoğrafa daha vizörden baktığım, ışık ölçümünü yapıp deklanşöre basmaya hazırlandığım sırada onu çok seveceğimi biliyordum. O anlık duygu, fotoğrafın insana yaşattığı türlü heyecanlardan bir diğeri... Bununla beraber o anda ortama benim heyecanıma tezat bir huzur ve sükunet hakimdi:
-        </p>
+Mesela aşağıdaki fotoğrafa daha vizörden baktığım, ışık ölçümünü yapıp deklanşöre basmaya hazırlandığım sırada onu çok seveceğimi biliyordum. O anlık duygu, fotoğrafın insana yaşattığı türlü heyecanlardan bir diğeri... Bununla beraber o anda ortama benim heyecanıma tezat bir huzur ve sükunet hakimdi:
 
-        <table border="0" width="100%">
-          <tr>
-            <td align="center">
-              <img src="{{ site.baseurl }}/images/gainesville-florida-gainseville-59.jpg" alt="" />
-            </td>
-          </tr>
-        </table>
+![]({{ site.baseurl }}/images/gainesville-florida-gainseville-59.jpg)
 
-        <p>
-          <br class="blank" />
-        </p>
-
-        <table border="0" width="100%">
-          <tr>
-            <td align="center">
-              <img src="{{ site.baseurl }}/images/gainesville-florida-gainseville-62.jpg" alt="" />
-            </td>
-          </tr>
-        </table>
+![]({{ site.baseurl }}/images/gainesville-florida-gainseville-62.jpg)

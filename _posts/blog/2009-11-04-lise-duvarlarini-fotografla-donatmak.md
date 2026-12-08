@@ -21,13 +21,8 @@ BURFOT, Mart 2008 yılında Bursa'da gerçekleştirilen bir tanışma görüşme
 
 Bir fotoğrafçının deklanşöre bastığı andan o fotoğrafın bir lise duvarında yer almasına değin geçen sürede ortaya konan çabayı bir düşünmenizi istiyorum. Kendilerini ve bu kampanyaya destek veren fotoğrafçıları tebrik etmeli.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lise-duvarlarini-fotografla-donatmak-davetiye-bakl.jpg" alt="" /><br /> <em>Eski davetiyelerden..</em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lise-duvarlarini-fotografla-donatmak-davetiye-bakl.jpg)
+_Eski davetiyelerden.._
 
 BURFOT, [web sayfasında](http://www.burfot.com/) hedefini şu sözlerle dile getirmiş:
 
@@ -37,13 +32,7 @@ Yapmaya çalıştıkları şeyin kendi koydukları hedeften çok daha derin bir 
 
 Fakat birilerine kızmak yerine o gri ve boş duvarlara bir resim, bir fotoğraf asmak ne kadar anlamlı bir harekettir; o binaları kullanan insanların yaşadıkları deneyimi değiştirebilecek kadar güçlü, bir o kadar da mümkün..
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lise-duvarlarini-fotografla-donatmak-olay_cekirge.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lise-duvarlarini-fotografla-donatmak-olay_cekirge.jpg)
 
 BURFOT fotoğrafçılardan yardım istiyor (daha fazla bilgiyi ve nasıl fotoğraf gönderebileceğinizi [web sayfalarından](http://www.burfot.com/) ya da [facebook gruplarından](http://www.facebook.com/group.php?gid=163850366545) alabilirsiniz), son sergilerine gönderilen fotoğraf miktarı öncekilere göre bayağı azalmış:
 

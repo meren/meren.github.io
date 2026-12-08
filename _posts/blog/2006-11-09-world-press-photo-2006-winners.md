@@ -17,15 +17,15 @@ categories:
   - Büyük Fotoğrafçılar
   - Leziz Bağlantı İçerebilir
 ---
-<div class="tag_list">
-  <a rel="tag" href="http://del.icio.us/meren/contest">contest</a>
-</div>
+[contest](http://del.icio.us/meren/contest)
 
-<img style="border: 1px solid #000000; margin: 0pt 10px 10px 0pt; float: left;" src="http://www.worldpressphoto.nl/templates/World_Press_Photo/images/WPP_logo.gif" border="0" alt="" />[World Press Photo](http://www.worldpressphoto.nl)'yu muhtemelen bilmeyen yoktur (birinci çoğul şahıs öznesi üzerine inşa edilmiş bu klişe girişten ötürü özür dilerim). [50 yılın en iyi haber fotoğrafları](http://tinyurl.com/6g652) seçkisi ile gönüllerimizde taht kurmuş olan WPP, 1955 yılından bu yana varlık gösteren, gördüğüm kadarı ile haber fotoğrafçılığı camiasında çok ciddi bir yeri olan ve kâr amacı gütmeyen Hollanda merkezli bir organizasyon. Yaptıkları ile fotojurnalizmin gündem oluşturmadaki gücü ve bilgi akışının önemini perçinliyorlar.
+![](http://www.worldpressphoto.nl/templates/World_Press_Photo/images/WPP_logo.gif)
+
+[World Press Photo](http://www.worldpressphoto.nl)'yu muhtemelen bilmeyen yoktur (birinci çoğul şahıs öznesi üzerine inşa edilmiş bu klişe girişten ötürü özür dilerim). [50 yılın en iyi haber fotoğrafları](http://tinyurl.com/6g652) seçkisi ile gönüllerimizde taht kurmuş olan WPP, 1955 yılından bu yana varlık gösteren, gördüğüm kadarı ile haber fotoğrafçılığı camiasında çok ciddi bir yeri olan ve kâr amacı gütmeyen Hollanda merkezli bir organizasyon. Yaptıkları ile fotojurnalizmin gündem oluşturmadaki gücü ve bilgi akışının önemini perçinliyorlar.
 
 Kendileri, 2006 yılı ödüllerini duyurmuş durumda. Uzun zamandır varlığını tahmin ettiğim ödül sahiplerinin fotoğraflarını ancak bu gece inceleme fırsatı buldum. Çok etkileyici galeriler mevcut kesinlikle. Beni en çok etkileyen ise aşağıdaki fotoğrafın da içerisinde olduğu ve Todd Heisler'a ait olan galeri oldu. Bu galerinin tüm fotoğraflarına [buradan](http://tinyurl.com/y3e8ou) ulaşabilirsiniz.
 
-<img style="display: block; border: 1px solid #000000; margin: 0pt 10px 10px 0pt; text-align: center;" title="Copyright Todd Heisler, World Press Photo" src="{{ site.baseurl }}/images/world-press-photo-2006-winners-PNS1-JK-1555_520x345x90.jpg" border="0" alt="miiv" />
+![miiv]({{ site.baseurl }}/images/world-press-photo-2006-winners-PNS1-JK-1555_520x345x90.jpg "Copyright Todd Heisler, World Press Photo")
 
 Galeriyi altında yazan açıklamaları da okuyarak izlemenizi tavsiye ederim. Elbette bu noktada beni etkileyenin haberin içeriğinden ziyade Heisler'ın konuyu ele almadaki başarısı olduğunu itiraf etmeliyim. Zira kendisi arkadaşım olsa, "gidip bir de diğer taraftakilerin ailelerine soraydın bakalım, sevdiklerinin parçalarını toplayabilmişler mi" demekten geri kalmazdım. Her neyse.
 

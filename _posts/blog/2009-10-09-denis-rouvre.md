@@ -26,50 +26,22 @@ Hele hele **Addict** ("Bağımlı") isimli bir fotoğraf serisi var Rouvre'nin. 
 
 Seriden bir kaç fotoğrafı buraya koyuyorum. Sizin de bana hak vereceğinizden zerre kadar şüphem yok.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/denis-rouvre-addict%2012.png" alt="" /><br class="blank" /></p> 
-      
-      <p>
-        <em><small>Addict 12, © Denis Rouvre</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/denis-rouvre-addict%2012.png)
+_Addict 12, © Denis Rouvre_
 
-        <p>
-          (sizin de hemen fark edebileceğiniz gibi ufuk çizgisi eğri, fotoğraf simetrik değil, ayrıca masanın üzerindeki paralar hiç görünmüyor, izleyicinin aklına gelen "kaç para için vuruyoruz kendimizi?" sorusu yanıtsız kalıyor, ben olsam paralara makro yapardım, olmamış Rouvre, olmamış, yaratıclık: 1, kompozisyon: -1, estetik: 2 (bayan güzel), teknik: -2 (fotokritik'te yayınlanmamalı))
-        </p>
+(sizin de hemen fark edebileceğiniz gibi ufuk çizgisi eğri, fotoğraf simetrik değil, ayrıca masanın üzerindeki paralar hiç görünmüyor, izleyicinin aklına gelen "kaç para için vuruyoruz kendimizi?" sorusu yanıtsız kalıyor, ben olsam paralara makro yapardım, olmamış Rouvre, olmamış, yaratıclık: 1, kompozisyon: -1, estetik: 2 (bayan güzel), teknik: -2 (fotokritik'te yayınlanmamalı))
 
-        <table border="0" width="100%">
-          <tr>
-            <td align="center">
-              <img src="{{ site.baseurl }}/images/denis-rouvre-addict%2001.png" alt="" /><br class="blank" /></p> 
-              
-              <p>
-                <em><small>Addict 01, © Denis Rouvre</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/denis-rouvre-addict%2001.png)
+_Addict 01, © Denis Rouvre_
 
-                <p>
-                  (Rouvre yine simetrik olmayan bir fotoğrafı ile karşımızda, ufuk çizgisi eğri, ayakkabılar gelişi güzel dizilmiş, hatta en soldaki iki çift yan yana sığmadığı için arka arkaya koyulmuş, birisi beyaz ayakkabıların bir tanesinin üzerine basmış, ben olsam bu fotoğraf yerine sağ duvara asılı olan fotoğrafı koyardım, olmamış Rouvre, yaratıclık: -2 (fotokritik'te yayınlanmamalı), kompozisyon: -1, estetik: 1, teknik: 2 (sağ tarafta asılı olan fotoğraftan kazandı))
-                </p>
+(Rouvre yine simetrik olmayan bir fotoğrafı ile karşımızda, ufuk çizgisi eğri, ayakkabılar gelişi güzel dizilmiş, hatta en soldaki iki çift yan yana sığmadığı için arka arkaya koyulmuş, birisi beyaz ayakkabıların bir tanesinin üzerine basmış, ben olsam bu fotoğraf yerine sağ duvara asılı olan fotoğrafı koyardım, olmamış Rouvre, yaratıclık: -2 (fotokritik'te yayınlanmamalı), kompozisyon: -1, estetik: 1, teknik: 2 (sağ tarafta asılı olan fotoğraftan kazandı))
 
-                <table border="0" width="100%">
-                  <tr>
-                    <td align="center">
-                      <img src="{{ site.baseurl }}/images/denis-rouvre-addict%208.png" alt="" /><br class="blank" /></p> 
-                      
-                      <p>
-                        <em><small>Addict 08, © Denis Rouvre</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/denis-rouvre-addict%208.png)
+_Addict 08, © Denis Rouvre_
 
-                        <p>
-                          (Rouve burada bizi Batı medyasının yeni oyuncağı olan sağlıklı beslenme endüstrisi ile insanların sağlıklı beslenme konusunda nasıl da bilinçsiz ve obsesif bir bağımlılığa itildiğini ima etmeye çalışıyor, fakat bir insan nasıl 5 bezelye ve 1 mısır tanesi ile doyabilir bunu anlatmıyor, söylenmek kolay, gelecek sefere bir de çözüm üretmeyi dene Denisçiğim diyor ve kendisine 10 üzerinden 3 puan veriyoruz (adam da biraz rüküş zaten))
-                        </p>
+(Rouve burada bizi Batı medyasının yeni oyuncağı olan sağlıklı beslenme endüstrisi ile insanların sağlıklı beslenme konusunda nasıl da bilinçsiz ve obsesif bir bağımlılığa itildiğini ima etmeye çalışıyor, fakat bir insan nasıl 5 bezelye ve 1 mısır tanesi ile doyabilir bunu anlatmıyor, söylenmek kolay, gelecek sefere bir de çözüm üretmeyi dene Denisçiğim diyor ve kendisine 10 üzerinden 3 puan veriyoruz (adam da biraz rüküş zaten))
 
-                        <table border="0" width="100%">
-                          <tr>
-                            <td align="center">
-                              <img src="{{ site.baseurl }}/images/denis-rouvre-addict%204.png" alt="" /><br class="blank" /></p> 
-                              
-                              <p>
-                                <em><small>Addict 04, © Denis Rouvre</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/denis-rouvre-addict%204.png)
+_Addict 04, © Denis Rouvre_
 
-                                <p>
-                                  (burada ne anlatmaya çalıştığını pek anlamadım ama adam çıplak, -2/-2/-2/-2 fotokritik'te yayınlanmamalı, hiç bir yerde yayınlanmamalı, zaten çıplak insan çekmeyi seven bu Denis kişisinin sitesi de kapanmalı, "bu da insandır" demeden tekme ile <a href="http://www.ntvmsnbc.com/id/25008085/">kafa kıran</a> şanlı polisimizi, anayasamızdan aldıkları güçle dur durak bilmeksizin <a href="http://www.haberx.com/Gundem-Haberleri/Eylul-2009/Yasakli-site-sayisi-6-bini-gecti.aspx">site kapatan</a> savcılarımızı ve hatta Türk Telekom'u acilen göreve davet ediyor bu vesileyle hepsine 4/4/4/4 veriyorum (uygun şekilde pay edin, ısrar ederse polise fazla verin ki kafanızı filan kırmasın)).
-                                </p>
+(burada ne anlatmaya çalıştığını pek anlamadım ama adam çıplak, -2/-2/-2/-2 fotokritik'te yayınlanmamalı, hiç bir yerde yayınlanmamalı, zaten çıplak insan çekmeyi seven bu Denis kişisinin sitesi de kapanmalı, "bu da insandır" demeden tekme ile [kafa kıran](http://www.ntvmsnbc.com/id/25008085/) şanlı polisimizi, anayasamızdan aldıkları güçle dur durak bilmeksizin [site kapatan](http://www.haberx.com/Gundem-Haberleri/Eylul-2009/Yasakli-site-sayisi-6-bini-gecti.aspx) savcılarımızı ve hatta Türk Telekom'u acilen göreve davet ediyor bu vesileyle hepsine 4/4/4/4 veriyorum (uygun şekilde pay edin, ısrar ederse polise fazla verin ki kafanızı filan kırmasın)).

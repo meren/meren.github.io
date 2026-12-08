@@ -17,13 +17,8 @@ categories:
 ---
 Karşıma birini alsam, ona saatlerce insan ve doğa arasındaki tatsız ilişkiden bahsedebilir, sebep olduğumuz kirliliğin doğal yaşam üzerindeki etkilerinden bahsedip, nasıl çözüleceğini bilmesem de her şeyin "_nasıl olmaması_" gerektiğini filan tasvir etmeye çalışabilirim. Fakat kelime çoğunlukla güçsüz, taşıması zor. Üstüne üstlük de yavan. Öte yandan Chris Jordan'ın aşağıdaki fotoğrafı tek bir başına, benim 'insan ve çevre ilişkisi'ne dair aktarmak istediğim düşüncelerin hangisini anlatmaktan aciz olabilir:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotografcilara-tavsiyeler-chrisjordan.jpg" alt="" /><br /> <em>© Chris Jordan</em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotografcilara-tavsiyeler-chrisjordan.jpg)
+_© Chris Jordan_
 
 Fotoğrafta cansız yatan bir albatros yavrusu.
 
@@ -52,22 +47,14 @@ Tavsiye vermekten ziyade tavsiye alması gereken bir noktada olduğumu hissetti�
   * Kendi yolculuğunuzu hiçbir zaman bir başkasınınki ile mukayese etmeyin. Bu bitiş çizgisi olmayan bir maraton. Birisi sizden daha hızlı başlayabilir, sizden daha hızlı gelişiyormuş gibi görünebilir, fakat her koşucunun kendi temposu vardır. Sizin yolculuğunuz, sizin yolculuğunuzdur, müsabakanız değil. Hiçbir zaman "varmayacaksınız". Kimse varmıyor.
   * Kendinizle ilgili hayal kırıklığı ve hüsranınıza sarılın. Bu sizi öğrenmeye ve büyümeye iter, ufkunuzu genişletir ve işleriniz sıradanlaşmaya başladığı zaman eteklerinizi tutuşturur. Bir sanatçı için memnuniyetten daha tehlikeli hiçbir şey yoktur.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotografcilara-tavsiyeler-chrisjordan2.jpg" alt="" /><br /> <em>© Chris Jordan</em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotografcilara-tavsiyeler-chrisjordan2.jpg)
+_© Chris Jordan_
 
 Kısa ömrünün sonuna gelmiş bir Albatros doğanın döngüsü içinde parça parça olurken, misafirleri sapasağlam.
 
 Chris Jordan'ın tüm Albatros fotoğrafları [burada](http://www.chrisjordan.com/current_set2.php?id=11). Kendisini daha önceki işlerinden tanıyor olmanız çok muhtemel, eğer tanımıyorsanız [ana sayfası](http://www.chrisjordan.com/)nı da ziyaret etmelisiniz.
 
-<div class="yorumlardan">
-  Yorumlardan:
-</div>
+Yorumlardan:
 
-<div class="yildizliyorum">
-  <a href="http://okunak.blogspot.com/">Sinan AYHAN</a><br /> October 31st, 2009Ben yalnızca bir amatörüm. Teknik terimleri ve bunların uygulamalarına aşina olsam, hatta bir kısmını uygulayabilsem bile ömür boyu amatör olarak kalacağım. Zaten fotoğraf çekerken de bu heyecanı seviyorum. Makineyi, objeyi ve kendimi keşfetmeyi.Verilen tavsiyerin birçoğuna katılıyorum özellikle de "tarz" konusunda yazılanlara. Her şeyde olduğu gibi yazınında özü olmuş zaten insan içine bakmayı öğrendiği zaman da hemen hemen diğer tüm tavsiyelere kendi kendine ulaşabiliyor.Lakin bundan önce de hemen her şeyi fotoğraflamayı denemek istiyor insan. Sonra yavaş yavaş her şeyi çekmeyi vazgeçiyor. Yaşadıklarının kabuğunu soyup çekirdeğinin fotoğrafını nasıl çekeceğini öğreniyor.</p>
-</div>
+> [Sinan AYHAN](http://okunak.blogspot.com/)\\
+> October 31st, 2009Ben yalnızca bir amatörüm. Teknik terimleri ve bunların uygulamalarına aşina olsam, hatta bir kısmını uygulayabilsem bile ömür boyu amatör olarak kalacağım. Zaten fotoğraf çekerken de bu heyecanı seviyorum. Makineyi, objeyi ve kendimi keşfetmeyi.Verilen tavsiyerin birçoğuna katılıyorum özellikle de "tarz" konusunda yazılanlara. Her şeyde olduğu gibi yazınında özü olmuş zaten insan içine bakmayı öğrendiği zaman da hemen hemen diğer tüm tavsiyelere kendi kendine ulaşabiliyor.Lakin bundan önce de hemen her şeyi fotoğraflamayı denemek istiyor insan. Sonra yavaş yavaş her şeyi çekmeyi vazgeçiyor. Yaşadıklarının kabuğunu soyup çekirdeğinin fotoğrafını nasıl çekeceğini öğreniyor.

@@ -23,23 +23,11 @@ Bizim muhitte yaşayan ve arabası olmayan kişilerin French Quarter'a gitmek i�
 
 Kabul etmek gerekir ki bu tramvayların içleri, insanların uzay mekikleri ile zırt pırt "o uydu tamiratı senin", "bu uzay istasyonu onarımı benim" şeklinde oradan oraya gittikleri bir dönemin standartları için ziyadesiyle eski.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-bugun-11-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-bugun-11-small.jpg)
 
 Yine de buralarda ülkemizi ve şanlı Türk gençliğini temsil eden bir birey olarak bu ironik durumun bende yarattığı gülme isteğini bastırmam gerektiğinin farkındaydım. Ciddiyetimi takındım ve gün boyunca ciddiyet konusunda hiç ödün vermedim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-bugun-13-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-bugun-13-small.jpg)
 
 Bir saat gibi bir süre sonra French Quarter'a vardım. Hızlıca bir şeyler atıştırdım.
 
@@ -49,70 +37,28 @@ Benim de Ne zamandır aklımda New Orleans'ın sokak müzisyenlerini fotoğrafla
 
 Hemen St. Louis katedralinin önüne gittim. Günlerden Cuma olmasına rağmen müzisyenlerin döktürme yeri olan bu mekân yine kalabalıkidi ve şansıma da Dirty Dozen isimli bir jazz grubu düşmüştü.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-bugun-08-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-bugun-08-small.jpg)
 
 Vokal işlerinden tromboncu abimiz mesul idi. İkisini de pek iyi beceriyordu açıkçası. Fotoğrafları çekmeye başlamadan önce bir yarım saat filan oturup kendilerini dinledim. Kâh emprovize, kâh jazz standartlarını yorumlamak sureti ile döktürüyorlardı.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-bugun-06-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-bugun-06-small.jpg)
 
 Kendisi üstüne bir de yakışıklıca bir eleman olunca genç kızların ilgisi bir türlü dinmedi. Bizimki de her sokak müzisyeninin sevecenliği ile ilgi alaka göstermekte cimri davranmıyordu elbette..
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-bugun-03-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-bugun-03-small.jpg)
 
-Klarnet'in <span style="text-decoration: line-through;">Tuba</span> Sousaphone ile uyumu ise büyüleyici idi (bu arada bir bilen lütfen beni aydınlatsın, o arkadaş ne Tuba ne French Horn ne de Trombon, Trombon ailesinden geliyor gibi görünüyor ama bilemedim) (_Güncelleme: ülkemizin aynı zamanda [evrim çalışkanı](http://evrimcaliskanlari.org/blog/) olan en önemli yan flüt isimlerinden birisi olan [riemann bey](http://nodrylight.wordpress.com/) beni aydınlatmış ve bu aletin trombon ailesinden gelen [sousaphone](http://en.wikipedia.org/wiki/Sousaphone) olduğunu söylemiş yorumlar kısmında. Sousaphone, 1890 yılında icat edilmiş ve pratik sebeplerle bandolarda Tuba'nın yerine geçmiş. Ben de önce Tuba olduğunu sanıp sonra da Trombon ailesinden geldiği konusundaki şüphelerim ile sonuca epey yaklaşmışım aslında. Meren Bey, sonuca o kadar güzel yaklaşmışsınız ki üflemeli çalgılar konusundaki cehaletinizi unuttuk bile. Çok teşekkür ederim, çok naziksiniz, yüreğime su serptiniz. Rica ederiz, o sizin nezaketiniz, o ciddi görünüşünüzün altında altın bir kalp yatıyor. Ahah. Kikirt. Yazıya dönelim mi? Elbette, muhakkak)_.
+Klarnet'in <del>Tuba</del> Sousaphone ile uyumu ise büyüleyici idi (bu arada bir bilen lütfen beni aydınlatsın, o arkadaş ne Tuba ne French Horn ne de Trombon, Trombon ailesinden geliyor gibi görünüyor ama bilemedim) (_Güncelleme: ülkemizin aynı zamanda [evrim çalışkanı](http://evrimcaliskanlari.org/blog/) olan en önemli yan flüt isimlerinden birisi olan [riemann bey](http://nodrylight.wordpress.com/) beni aydınlatmış ve bu aletin trombon ailesinden gelen [sousaphone](http://en.wikipedia.org/wiki/Sousaphone) olduğunu söylemiş yorumlar kısmında. Sousaphone, 1890 yılında icat edilmiş ve pratik sebeplerle bandolarda Tuba'nın yerine geçmiş. Ben de önce Tuba olduğunu sanıp sonra da Trombon ailesinden geldiği konusundaki şüphelerim ile sonuca epey yaklaşmışım aslında. Meren Bey, sonuca o kadar güzel yaklaşmışsınız ki üflemeli çalgılar konusundaki cehaletinizi unuttuk bile. Çok teşekkür ederim, çok naziksiniz, yüreğime su serptiniz. Rica ederiz, o sizin nezaketiniz, o ciddi görünüşünüzün altında altın bir kalp yatıyor. Ahah. Kikirt. Yazıya dönelim mi? Elbette, muhakkak)_.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-bugun-07-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-bugun-07-small.jpg)
 
 Böyle bir grubu canlı canlı dinlememiş birisine nasıl şahane bir müzik yaptıklarını anlatmak güç. Fakat bir video kamera almaya karar verdik geçenlerde Duygu ile, belki New Orleans müzisyenlerini duyabilmeniz için bir kaç klip de eklerim ilerleyen zamanlarda. Bu arada o klarnet ağladı orada, etraftaki yaşlıları da ağlattı..
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-bugun-05-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-bugun-05-small.jpg)
 
 Sonra yavaş yavaş eve döndüm.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-bugun-04-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-bugun-04-small.jpg)
 
 Abstract görünce dayanamıyorum, ne olacak benim bu halim...
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/french-quarter-bugun-12-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/french-quarter-bugun-12-small.jpg)

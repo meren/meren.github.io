@@ -22,15 +22,15 @@ categories:
 
 Sizlere bu muhteşem serisinden bir iki fotoğrafının bağlantısını vermek üzere [Zalmai'nin web sitesi](http://www.zalmai.com/index.html)ne koştum, mamafih bulamadım. Muhtemelen fotoğrafların yayınlandığı dergi halâ yayında olduğu için web sayfasında bahsettiğim seriye fotoğrafları koymamış; yine o seriden olan ve açıkçası diğerlerinin yanında bir miktar sönük kalan şu fotoğarf dışında:
 
-<img style="display:block; margin:0px auto 5px; text-align:center;" src="{{ site.baseurl }}/images/afganistana-donen-birisi-zalmai-zalmai-aow-726825.jpg" border="0" alt="" />
+![]({{ site.baseurl }}/images/afganistana-donen-birisi-zalmai-zalmai-aow-726825.jpg)
 
 Zalmai 1965 Kâbil doğumlu ve 15 yaşında iken Sovyet kuşatması altında olan Afganistan'dan sürülmüş ve gençlik yıllarını İsveç'de bir fotoğrafçılık öğrencisi olarak geçirmiş. Zalmai aslında siyah/beyaz çalışan bir fotoğrafçı, ülkesinin fotoğraflarını renkli filme çekmesi bir istisna.
 
-<img style="display:block; margin:0px auto 5px; text-align:center;" src="{{ site.baseurl }}/images/afganistana-donen-birisi-zalmai-zalmai-53-749985.jpg" border="0" alt="" />
+![]({{ site.baseurl }}/images/afganistana-donen-birisi-zalmai-zalmai-53-749985.jpg)
 
 Yukardaki ve aşağıdaki fotoğraflar da "Return, Afghanistan" isimli kitabından. Kitaptan bir kaç tane daha fotoğraf görmek isterseniz bağlantı [burada](http://www.zalmai.com/gallery%20photos/Return%20Afghanistan/index.html).
 
-<img style="display:block; margin:0px auto 10px; text-align:center;" src="{{ site.baseurl }}/images/afganistana-donen-birisi-zalmai-zalmai-25-722333.jpg" border="0" alt="" />
+![]({{ site.baseurl }}/images/afganistana-donen-birisi-zalmai-zalmai-25-722333.jpg)
 
 Fakat bu kitabı edinmeyeceğim. Zalmai her ne kadar yıllardır savaşlar içinde perişanlık çekmiş Afganistan için _halâ_ bir umut olduğunu ifade etmek için renkli fotoğraf çekiyorsa da benim sahip olmak istediğim kitabı [Eclipse](http://www.zalmai.com/book%20preview%20Eclipse.html) ;)
 

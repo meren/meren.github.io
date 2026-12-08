@@ -27,13 +27,7 @@ Neyse.
 
 Benim anladığım kadarı ile yıl boyunca cüzi bir ücret karşılığında bale derslerine katılmış olan çocuklar mezuniyetleri şerefine bale yapacak, aileleri de izleyip kâh alkışlayacak, kâh gurur göz yaşlarına gark olacaktı. Anladım ki derneğin gerçekleştirdiği bu etkinlik bizim küçükken mikrofon başına geçip ne anlattığı hakkında hiçbir fikrimizin olmadığı şiirleri ve marşları bağıra bağıra okuduğumuz, Avrupa'nın bağrından kopup gelmiş tiyatro oyunlarını sergilemeye çalıştığımız "Okuma Bayramı" gibi bir şey idi.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-34.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-34.jpg)
 
 Fotoğrafları çekerken aklıma ilkokuldaki okuma bayramında diğer 3 talihsiz arkadaşım ile sahnelediğimiz o korkunç tiyatro oyunu geldi: [Bremen Mızıkacıları](http://en.wikipedia.org/wiki/The_Bremen_Town_Musicians)...
 
@@ -69,13 +63,7 @@ Sahneye çıktığım zaman "şaşırmış gibi yapmak" kısmında çok zorland�
 
 Onların sahneye girişi ile beraber rol yapma olayı sona erdi, gaz moleküllerine taş çıkaracak bir rastgelelikte sahne içerisinde oradan oraya kaos içerisinde gidip geldik, bir ara sahneye birileri geldi (meğer oyunda hırsızlar da vardı, ama bize kimse söylememişti (böyle detaylar önemli değildi ama Meren'in sahnede şaşırmış gibi yapması çok önemliydi (kaltak örtmen))), o sırada hırsız olduğunu bilmediğimiz o çocuklar o eve girdi, içeride -her hırsızın bir eve girdiğinde yapacağı gibi- şarkılar filan söylediler, biz ise tamamen içgüdüsel bir şekilde evin penceresinin önünde yerlerde filan yuvarlandık, köpek bir ara azıttı, mikrofona yaklaşıp bir şeyler söyledi, o sırada eşek heyecanlandı, çişini altına kaçırdı, veliler coştu, bir alkış, bir kıyamet derken oyun bitti, eğilip kalktık (onu bile senkron yapamadık). Sonrası, 4 yıllık bir utanç (hehe). Beşinci sınıfta bir gün eşeğin gelip "_okuma bayramında ben altıma çiş yapmıştım, sen görmüş müydün?_" demesi, ona "_hayır? görmedim ki ben_" demek. Herkes birbirinden utanmak, okuma bayramında sahnede neler döndüğünü mümkünse hiç anmamak.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-44.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-44.jpg)
 
 Bu anlattığım hadisenin üstünden geçen 23 yılın ardından ben yeniden benzeri bir etkinlikte, ama bu sefer fotoğraf çekmek için sahnede idim. Tüm bunları hatırladıktan sonra sahnedeki çocukları ve velileri gözlemlemek daha da farklı bir deneyime dönüştü benim için.
 
@@ -83,40 +71,12 @@ Bir ara bir kız çarptı gözüme. Belli ki birisi bu kızcağıza da "_prensin
 
 Sahnedeki kızın yanına giderek "_sakin ol, bunu gerçekten yapmak zorunda değilsin, annen anlayış gösterecektir, korkma_" diyeyim istedim, fakat bunlar için vakit çok erkendi.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-36.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-36.jpg)
 
 Belki yıllar sonra dönüp bu fotoğraflara baktıklarında gösterinin aslında o kadar da kötü olmadığını filan düşünüp rahatlarlar, belki de böyle bir katkım olur bu çocukların bir kısmına (yukarıdaki kızın ve çorapla sahnede gezen askerlerin hiç şansı yok, diğerleri için konuşuyorum :p).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-56.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-56.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-78.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-78.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-79.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bale-dusmani-bremen-mizikacilari-noba-nutcracker-79.jpg)

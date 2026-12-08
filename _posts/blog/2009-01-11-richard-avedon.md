@@ -19,13 +19,8 @@ Richard Avedon 60 yıllık fotoğraf kariyerini hayatının son günlerine kadar
 
 En meşhur fotoğrafı hangisi karar vermek zor. Fakat üzerinde en çok tartışılmış fotoğraflarından birisi olan "_Dovima with Elephants_" belki de en etkileyici fotoğraflarından birisi. Dovima denen ablamız zamanının en meşhur modellerinden birisi imiş bu arada. Avedon fotoğrafını çekerken ne kadar meşhurdu bilmiyorum ama herhalde şöyle bir portre fotoğrafının ardından meşhur olmamak gibi bir alternatifi kalmamıştır (bu fotoğrafın 1955 yılında çekildiğini de hatırlatmak isterim):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/richard-avedon-avedon-3.jpg" alt="" /><br /> <em><small>Dovima with Elephants</small></em><span class="gphoto-photocaption-caption">©</span><em><small> Richard Avedon</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/richard-avedon-avedon-3.jpg)
+_Dovima with Elephants_© _Richard Avedon_
 
 Gidip [web sayfası](http://www.richardavedon.com/)ndan fotoğrafladığı müzisyenlere, aktörlere, politik figürlere bir bakmanızı rica ediyorum. Dehasını ortaya koymak için beyaz bir fondan fazlasına ihtiyacı olmayan bu adamın eserlerini izlememiş olmak bence bir kayıp olurdu. Gitmişken kalp yetmezliğinden ölmezden önce üzerinde çalıştığı "_Democracy_" isimli seçkisine de göz atmak isteyebilirsiniz (adam 2004'te Obama'nın fotoğrafını çekmiş yahu). Avedon'un fotoğraflarındaki minimalizm ile ilgili kendi düşüncelerini alıntılamak istiyorum (alıntı Tutunamayanlar.net sitesinde rastladığım, Avedon ile ilgili [bir yazı](http://www.tutunamayanlar.net/detail.php?id=117)dan):
 
@@ -39,30 +34,14 @@ Bendeniz için ise Richard Avedon'un en kıymetli eserleri "_In the American Wes
 
 "[In the American West](http://www.richardavedon.com/#s=0&a=0&mi=2&pt=1&pi=10000&p=7&at=0)", içerisinde Amerikalıların portrelerinin yer aldığı bir çalışma. Her bir portre o kadar güçlü ki hayatınız boyunca karşılaşmayacağınız insanları ebediyen hafızanıza kazıyor neredeyse. Mesela, benim menkıbem de aynını Anadolu için yapmak olsa, bitirdiğimde bu ömrü boşa geçmiş saymam.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/richard-avedon-avedon-1.jpg" alt="" /><br /> <span class="gphoto-photocaption-caption">©</span><em><small> Richard Avedon</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/richard-avedon-avedon-1.jpg)
+© _Richard Avedon_
 
 "[Jacob İsrael Avedon](http://richardavedon.com/#s=0&a=0&mi=2&pt=1&pi=10000&p=8&at=0)" isimli çalışması da babasının son 7 yılında çektiği fotoğraflardan bir derleme. Hastası, hastası, hastası olmak durumu. Babayı fotoğraflamak, hem de bu kadar derinden, ne müthiş bir şeydir. [Nuri Bilge Ceylan](http://www.meren.org/blog/2008/05/nuri-bilge-ceylan-sinematografi-fotograf/)'ın da [babasına dair bir seçki](http://www.nuribilgeceylan.com/photography/formyfather1.php?sid=1)si var, belki biliyorsunuz (muhtemelen bilmediğiniz ise Ceylan'ın fotoğrafçılıkla ilgilenen ablasının da [benzer bir çalışma](http://www.emineceylan.com/default.asp?node=Node_Images&mnu_id=2&frm_CatId=57)sı olduğu :)). Bununla beraber Avedon, bambaşka.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/richard-avedon-avedon-2.jpg" alt="" /><br /> <span class="gphoto-photocaption-caption">©</span><em><small> Richard Avedon</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/richard-avedon-avedon-2.jpg)
+© _Richard Avedon_
 
 Aile fertlerinin fotoğraflanması, bunun özellikle anı fotoğrafçılığı ile ilgisi olmayan ciddi fotoğrafçılar tarafından yapılması, sonuçları çok etkileyici çalışmalar çıkartıyor bence ortaya. Karışık mevzular, ama anladınız muhtemelen. Madem mevzu buraya kadar geldi ben de kapanışı -burasının benim çöplüğüm olduğu gerçeğinden güç bularak- yukarıdaki isimlerle aynı sayfada kendi çalışmama yer verme yüzsüzlüğü yaparak gerçekleştireyim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/richard-avedon-anne.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/richard-avedon-anne.jpg)

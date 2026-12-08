@@ -37,11 +37,11 @@ Amerika'da dünyaya geldiği ve İngilizce yazdığı için Oğuz Atay gibi sess
 Dün gece Vonnegut'ın _Slaughterhouse Five_ isimli romanını okuyordum. Bir yerinde şuna rastladım:
 
 > (...)
-> 
+>
 > Yıllar boyunca tanıştığım insanlar bana sık sık ne üzerine çalıştığımı sordular ve ben de çoğunlukla Dresden ile ilgili bir kitap üzerine çalıştığımı söyledim.
-> 
+>
 > Bir keresinde bunu film yapımcısı olan Harrison Starr'a söyeldiğimde, kaşlarını kaldırıp sordu: "bu savaş karşıtı bir kitap mı?"
-> 
+>
 > "Evet", dedim, "sanırım".
 
 > "İnsanların savaş karşıtı kitaplar yazdıklarını duyunca onlara ne diyorum biliyor musun?"
@@ -49,9 +49,9 @@ Dün gece Vonnegut'ın _Slaughterhouse Five_ isimli romanını okuyordum. Bir ye
 > "Bilmiyorum. Ne diyorsun Harrison Starr?"
 
 > "Diyorum ki, 'neden bunun yerine tektonik hareket* karşıtı bir kitap yazmıyorsun?'".
-> 
+>
 > Elbette kast ettiği şey savaşların her zaman olacağı, onları durdurmanın olsa olsa tektonik hareketi durdurmak kadar kolay olduğu idi. Buna ben de inanıyorum.
-> 
+>
 > Hem ayrıca savaşlar buzullar gibi gelmeye devam etmeselerdi dahi, bizim yaşlı ölüm orada olmaya devam edecekti.
 
 Bunu söylemiş olan birisinin bile ölüyor olduğunu bilmek insanın kalbini kırıyor.
@@ -72,64 +72,31 @@ Elbette kast ettiği şey saçmalığın her daim hem de herkes için olacağı 
 
 Bir cenazenin kavgası, sinemalarda.
 
-<p style="text-align: center;">
-  YETMEZ AMA EVET.
-</p>
+YETMEZ AMA EVET.
 
-<p style="text-align: center;">
-  vs.
-</p>
+vs.
 
-<p style="text-align: center;">
-  HAYIRDA HAYIR VAR.
-</p>
+HAYIRDA HAYIR VAR.
 
 _Adam çirkef analojiler ile şu güzel ortamı bozuyor beyler_. Bozmuyorum. Tamam. Ama bir şey var yani söylemezsem patlayacağım: Taraf olmak problemin gerçek kaynağına gözlerini kapatıp, naylon torba yerine kese kağıdı ile marketten çıkan kadının yüzündeki eşsiz gurur ifadesi gibi. Eline tutuşturulan seçim ile sorumluluk bilinci ayağına yatıp üç kuruşluk tatmin satın almak yerine markete gitmeyi reddedecksin teyzeciğim, baş parmağını işaret ve orta parmağının arasından geçirip yüzlerine yüzlerine sallayacaksın! Sallayacaksın ki herkes bilecek sende bunlarla yetinecek göz olmadığını. Kurt Vonnegut: "Meren!!!". Teyze: "Haydaa". Harrison Starr: "Teyze hanım, ben dedim buna, ama söz dinlemiyor (gençlik işte)". Meren: "ağzımdan kaçtı, tek isteğim sükûnet idi :(". Teyze: "Ama laylonlar binlerce yıl doğayı kirletiyorlar, madem sükünet bu da kayıtlara geçsin". Feynman: "cevaplarınız içerisinde Pi'yi üç alabilirsiniz arkadaşlar". Oğuz Atay: "ben cevap vermek istiyorum". Kurt Vonnegut: "Herkes sussun Oğuz bir cevap verecek!!". Oğuz Atay: "NE EVET NE HAYIR!". Meren: "ahaha çok güzel dedin ama o cevap olmuyormuş işte". Kurt Vonnegut: "@Oğuz, +1". Harrison Starr: "@Oğuz dede cCc".
 
 Geçen yıllar bana yanılıyor olma olasılığımın haklı olduğuma inandığım oranda arttığını öğretti (eğitilemeyen, ahmak bir doğaya sahip olduğum için "geçen yıllar" epey zorlandılar). Fakat şu anda bir kısmınızın kanının nasıl kaynadığını, "_abi ne diyorsun sen, bunun cevabı elbette X, var mı bunun ötesi_" dediğinizi tahmin ediyorum (bu halinize sempati de duyuyorum). Bir diğer kısmınız da artık etliye sütlüye karışmak, siyaset uykusundan referandum ile uyanmak, ülkenin talihsizliklerine "bi' dur" demek istiyor; onu da hissediyor ve anlıyorum. İşte bu yüzden (yani kötü bir insan olmadığım için) Evet ya da Hayır'da ısrarcı kardeşlerimi eli boş göndermek işime gelmiyor. Sizleri bir referandum ameliyatı daha geçirecek olan ülkem anayasasının operasyon sonrasındaki muhtemel durumunu inceleyen fotoğrafçı dostum [Ufuk Kıray](http://ufukcry.deviantart.com)'ın fotoğrafı ile uğurlamak istiyorum. Tavsiye edilen kullanım şekli şöyle: YETMEZ AMA EVET ise Evet'in üzerini, HAYIRDA HAYIR VAR ise Hayır'ın üzerini karalayarak Facebook'a, Twitter'a filan gönderebilir, çevrenize Evet ya da Hayır dedikleri durumda başımıza ne geleceğini gösterebilirsiniz. Dilerim bir cenaze üzerinden yürüttüğünüz konvansiyonel tartışmalarınızda bu çalışma size ışık tutar.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/referandumu-beklerken-ne-evet-ne-hayir-ufuk_kiray-evet_hayir.jpg" alt="" /></p> 
-      
-      <p>
-        <small>© Ufuk Kıray</small></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/referandumu-beklerken-ne-evet-ne-hayir-ufuk_kiray-evet_hayir.jpg)
+© Ufuk Kıray
 
-        <p>
-          Kalabalık böyle. Azınlığın denk gelmemiş olanları için ise şunlar var (Harrison Starr: "<em>yok deve. bırakın diyorum, laf diyorum, güzaf diyorum, el insaf lan</em>"):
-        </p>
+Kalabalık böyle. Azınlığın denk gelmemiş olanları için ise şunlar var (Harrison Starr: "_yok deve. bırakın diyorum, laf diyorum, güzaf diyorum, el insaf lan_"):
 
-        <ul>
-          <li>
-            <a href="http://bianet.org/bianet/siyaset/123815-referandumu-boykot-cagrisinin-tam-metni-ve-imzacilar">Aydınlardan referandumu boykot çağırısı</a>, Bianet.
-          </li>
-          <li>
-            <a href="http://www.haberturk.com/yazarlar/537709-biktik">Bıktık!</a>, Ece Temelkuran, HaberTürk.
-          </li>
-          <li>
-            <a href="http://www.radikal.com.tr/Radikal.aspx?aType=RadikalYazarYazisi&ArticleID=1015087">Evet! Boykot!</a>, Yıldırım Türker, Radikal.
-          </li>
-          <li>
-            <a href="http://www.radikal.com.tr/Radikal.aspx?aType=RadikalDetay&ArticleID=1013577">Ne evet diyelim ne de hayır!</a>, Ozanser Uğurlu, Radikal.
-          </li>
-          <li>
-            <a href="http://www.ntvmsnbc.com/id/25117743/">Bu ip germe yarışında biz yokuz</a>, Ertuğrul Kürkçü, NTVMSNBC.
-          </li>
-        </ul>
+* [Aydınlardan referandumu boykot çağırısı](http://bianet.org/bianet/siyaset/123815-referandumu-boykot-cagrisinin-tam-metni-ve-imzacilar), Bianet.
+* [Bıktık!](http://www.haberturk.com/yazarlar/537709-biktik), Ece Temelkuran, HaberTürk.
+* [Evet! Boykot!](http://www.radikal.com.tr/Radikal.aspx?aType=RadikalYazarYazisi&ArticleID=1015087), Yıldırım Türker, Radikal.
+* [Ne evet diyelim ne de hayır!](http://www.radikal.com.tr/Radikal.aspx?aType=RadikalDetay&ArticleID=1013577), Ozanser Uğurlu, Radikal.
+* [Bu ip germe yarışında biz yokuz](http://www.ntvmsnbc.com/id/25117743/), Ertuğrul Kürkçü, NTVMSNBC.
 
-        <p style="text-align: center;">
-          ***
-        </p>
+* * *
 
-        <p>
-          PS: Özellikle Ece Temelkuran'ın yazısının ilk birkaç paragrafı benim de içinde olduğumu hissettiğim bir durumdan bahsediyor (sevmezdim kendisini, bu yazı özelinde sevmeye karar verdim (siz de çok zorlanırsanız beni bu yazı özelinde sevmeyip diğerleri için sevmeye devam edin (Vonnegut: "<em>adam bildiğin yan çiziyor</em>". Teyze: "<em>laylon</em>"))).
-        </p>
+PS: Özellikle Ece Temelkuran'ın yazısının ilk birkaç paragrafı benim de içinde olduğumu hissettiğim bir durumdan bahsediyor (sevmezdim kendisini, bu yazı özelinde sevmeye karar verdim (siz de çok zorlanırsanız beni bu yazı özelinde sevmeyip diğerleri için sevmeye devam edin (Vonnegut: "_adam bildiğin yan çiziyor_". Teyze: "_laylon_"))).
 
-        <p>
-          PPS: Vonnegut'tan çevirdiğim alıntıda aslında "tektonik hareket" değil "glacier" diyordu. Glacier'ın tek Türkçe karşılığı "buzul" olarak geçiyor. Oysa buzul, glacier'ı da içine alan çok geniş bir tanım. Glacier aslında dağlardan aşağıya doğru ağır ağır fakat sürekli bir biçimde hareket etmekte olan buz nehirlerine verilen isim. İki saat bunu açıklayacağıma herkesin bir seferde anlayacağı bir şey kullanmak istedim. Tektonik hareket geldi aklıma. "Tek-to-nik Ha-re-ket En-gel-le-ne-mez" önemli bir sloganımızdır en nihayetinde.
-        </p>
+PPS: Vonnegut'tan çevirdiğim alıntıda aslında "tektonik hareket" değil "glacier" diyordu. Glacier'ın tek Türkçe karşılığı "buzul" olarak geçiyor. Oysa buzul, glacier'ı da içine alan çok geniş bir tanım. Glacier aslında dağlardan aşağıya doğru ağır ağır fakat sürekli bir biçimde hareket etmekte olan buz nehirlerine verilen isim. İki saat bunu açıklayacağıma herkesin bir seferde anlayacağı bir şey kullanmak istedim. Tektonik hareket geldi aklıma. "Tek-to-nik Ha-re-ket En-gel-le-ne-mez" önemli bir sloganımızdır en nihayetinde.
 
-        <p>
-          PPPS: Ufuk Kıray'a çok teşekkürler. Hem yaratıcılığını hem de girişken kişiliğini imrenerek takip ediyorum. Fotoğrafın modeli de Hüseyin Yılmaz imiş.
-        </p>
+PPPS: Ufuk Kıray'a çok teşekkürler. Hem yaratıcılığını hem de girişken kişiliğini imrenerek takip ediyorum. Fotoğrafın modeli de Hüseyin Yılmaz imiş.

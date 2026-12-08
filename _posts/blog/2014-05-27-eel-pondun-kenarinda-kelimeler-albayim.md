@@ -14,7 +14,7 @@ categories:
 ---
 Günlerden bir Pazar. Hava nasıl güneşli. Bunca zamandır çanına ot tıkayan insanlardan intikamını Kuzey kutbunu işgal etmişgillere yaşattığı soğuk ile almakta olan Dünya gezegeni, iki fırtına arası mola vermiş.
 
-<img class="aligncenter size-full wp-image-3136" alt="wh-1" src="{{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-1.jpg" width="1000" srcset="{{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-1.jpg 1000w, {{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-1-900x338.jpg 900w" sizes="(max-width: 1000px) 100vw, 1000px" />
+![wh-1]({{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-1.jpg)
 
 Ben bu aralar öyle dışarısı seven bir insan değilim. Beni bırak hayatımı laboratuvardaki ve evdeki sekiz duvar arasında geçireyim. Ama o gün içeride geçirilecek bir gün de değil. Yani dışarısı insanı değilim, ama içerisi de yerini bilecek. her şey sevdiklerim şımarmasın diye. O kadar şey arasından babam oldum çıktım şu kısa ömrümde.
 
@@ -28,21 +28,21 @@ Neyse. Ne diyordum? _Valla oradan girdin buradan çıktın, biz de kaybolduk bir
 
 Günlerden o kadar Pazar, hava o kadar güneşli, Eel Pond o kadar efendiydi ki, yolları böyle bir günde kesişen her yabancının yapacağı gibi adama selam verip "_sen de havanın keyfini çıkarmak için mi buradasın?_" diye sordum. Adam bana sanki "_senin adın bundan sonra Armut olsun_" demişim gibi baktıktan sonra "_ben burada güvenlik görevlisiyim, eğer burada olmak zorunda olmasam burada işim ne ayol_" dedi. İçimden Eel Pond'a dönüp "_sen üzerine alınma ciğerim, o ne dediğinin farkında değil_" diyesim geldi. Böyle durumlarda hep ortamı yumuşatmaya çalışan muhlis bir kimliğe bürünürüm. Ama adam ne dediğinin pek de  farkında gibiydi. Utançla karışık bir karamsarlık bastı yine beni. Adam üzgün, Armut şaşkın, Eel Pond dalgın.
 
-<img class="aligncenter size-full wp-image-3139" alt="wh-4" src="{{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-4.jpg" width="1000" srcset="{{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-4.jpg 1000w, {{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-4-900x338.jpg 900w" sizes="(max-width: 1000px) 100vw, 1000px" />
+![wh-4]({{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-4.jpg)
 
 Bu kısa değiş tokuş üzerine epey düşündüm sonradan. Böyle işte. Üzerinde düşünmeye değmeyecek kadar basit ve rutin mevzular familyasından "_farklı insanların aynı şeylere bakıp farklı şeyler görüyor olmaları_" mevzusu. _Perspektif diyorlar ona Meren_. Evet. Eminim kimileri çözmüştür bu işleri, fakat ben bazen düz yolda kayboluyorum. _Hep çok basit şeylere takılıyorsun Meren_. Evet, hep çok basit şeylere takılıyorum. Atom mühendisi bile olabilirdim, ama "mevzular" bitmedi. _Defterleri kapat! Yazılı sözlü: Armut, insanlığın yolculuğunun içine eden mevzuları say bakalım_. Sayıyorum, bir, "_farklı insanların aynı şeylere bakıp farklı şeyler görüyor olmaları mevzusu_"; iki, "_bizi isteyenleri bizim istemiyor, bizim istediklerimizin ise bizi istemiyor oluşu mevzusu_"; üç "_bir bekleyen olunca erken geleceği olanların geç kalıyour, kesin geleceklerin bile tutup gelemiyor oluşu mevzusu_"; dört "_çok istediğimiz şeylere ancak onları istememeyi öğrendiğimiz ölçüde sahip olabiliyor oluşumuz mevzusu_"; beş..._Tamam tamam, otur!_ Say say bitmez bu mevzular öğretmenim. _Anladık orasını._
 
 Örüntüleri görmek ile onların içinden çıkabilmek bambaşka şeyler elbet. Yeterince soyutlarsak her şeyi ifade edebilecek tek bir teori ile yaşamak mümkün olabilir mi? Bu mevzuları çok iyi kavrasak, otoparktaki amcanın algısını temelden değiştirmek mümkün olabilir mi? _Soru retorik değilse yanıtlayacağım?_ Soru retorik, ama düşünmen yeter._
 
-_ 
+_
 
 * * *
 
-<img class="aligncenter size-full wp-image-3138" alt="wh-3" src="{{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-3.jpg" width="1000" srcset="{{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-3.jpg 1000w, {{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-3-900x338.jpg 900w" sizes="(max-width: 1000px) 100vw, 1000px" />
+![wh-3]({{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-3.jpg)
 
 Özü, kişinin doğduğu an ile öldüğü an arasındaki tüm süreyi girişinde "_ben_" yazan karanlık bir odanın içindeki tek bir pencereden dışarıya bakarak geçiriyor. Kimse ile tanışmıyor, kimse ile konuşmuyor. Ömrünün ilk gününden son gününe değin ne içinden çıkıyor bu odanın, ne de içeriye bir başkasını alıyor. _Ben_ işte orada, yansımasız bir odanın içinde, kendisine dair bildiği her şeyi pencereden bakarken gördüklerinden derlediği bir varlık sürüyor. Pencereden girenlerin ham haliyle başa çıkmak kimsenin haddine değil, bu yüzden önünde bir kutu var _ben_in, röntgen kağıdı gibi görünen 'perspektifler' ile dolu bu kutu. Pencereden görünen karmaşık dünya ancak bir perspektifin süzgecinde başa çıkılabilir hale geliyor. Kimse açık açık kabul etmese de hayat aslında çok zor ve çok karışık: "mevzular" bitmek bilmiyor, ve aslında yaşayan herkes elinden gelenin en iyisini yapıyor. Misal, Eel Pond bizim gibi değil; onu izleyenlerin ona dair düşünceleri onun tekilliğini ve kupkuru objektifliğini zerre kadar etkilemiyor. Bize dair yalın bir kayıtsızlık içinde olan Eel Pond'un tekilliği ise pencerelerdeki perspektiflerden geçerken şekilden şekile giriyor.
 
-<img class="aligncenter size-full wp-image-3140" alt="wh-5" src="{{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-5.jpg" width="1000" srcset="{{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-5.jpg 1000w, {{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-5-900x338.jpg 900w" sizes="(max-width: 1000px) 100vw, 1000px" />
+![wh-5]({{ site.baseurl }}/images/eel-pondun-kenarinda-kelimeler-albayim-wh-5.jpg)
 
 Belki de en başta kutu bomboş değil; içinde genetik ya da epigenetik perspektifler var belki evvela. Ama çoğu kişinin perspektif kolleksiyonunun aslan payı yakın çevresinin erken yaşlardaki katkılarından mütevellit bence. Babası geliyor misal bir gün çocuğun: "_bunu taktığında seni gerçekten sevenlerin her yaptığı gözüne batacak yavrum_" diyor davranışlarıyla. _Ben_ alıyor perspektifi, atıyor kutuya. Bir arkadaş geliyor öbür gün, "_bu benimle iletişim kuran herkesin beni küçük gördüğünü gösteriyor; abim bana iki tane verdi, al biri senin olsun_" diyor farkında olmadan. _Ben_ alıyor perspektifi, atıyor kutuya. Tarih öğretmeni geliyor, sıraların üzerine saçtıklarını işaret edip "_bu kendinizi büyük, sizden olmayanları ise küçük ve hakir görmeniz için_" diyor. Kimileri alıyor, kimilerinin ise önceki perspektifleri ayıklıyor bu mizanseni pencereden girenler arasından. _Ben_in başka bir işi olmadığı için zamanla perspektiflerinin üstadı oluyor. Perspektiflerin çeşitli kombinasyonları ile daha da basitleştiriyor pencereden görünenleri. Bu analoji mukabilinde "_bir de bununla bak Eel Pond'a güvenlikçi amca, beğenirsen sende kalabilir_" demek de mümkün olabilirdi belki, ama zamanla odanın duvarları kalınlaşıyor, kutuların içeriği sabitlenmeye başlıyor. Kutuyu yerle yeksan edip sıfırdan başlamak da mümkün beki, fakat _ben_ tembel, ve kendi haline bırakıldığında yola küçük rötuşlar ile devam etmeyi yeğliyor (mesela gün geliyor, tutup tarih öğretmeninden miras perspektifin isim boşluğundaki Kürt'ün yanına bir virgül koyup Ermeni ekliyor).
 
@@ -53,13 +53,11 @@ Kurt Vonnegut "_her birimiz sürekli uçurumlardan atlayıp olmayan kanatlarım�
 Dünyayı ele geçirdiğim zaman görev vereceğim kurumlardan birisi doğum günü gelen her vatandaşa şöyle bir mektup gönderecek (yeni düzende herkesin adı Pelin olacak, dolayısıyla dilerseniz üzerinize alınabilirsiniz):
 
 > Sevgili Pelin,
-> 
+>
 > Eğer dayanamasaydınız kimsenin sizi suçlamaya hakkı olmazdı, fakat tüm ihtimalleri utandırıp bir yılı daha çok güzel yaşadınız. Lütfen kendinizi geçen bir yıl boyunca yaptığınıza inandığınız hataların utançlarından azad edin, ve kendinizi samimiyetle affedin. Geriye kalan her tür kızgınlık ve dargınlıklarınızı bize yöneltebilirsiniz. her şey bizim suçumuzdu, ve her şey için özür dileriz.
-> 
+>
 > Her koşulda sevgiler,
 
 > Pelin.
 
 Herkesin ihtiyacı olan bu kadar basit bir hizmetin bile benim dünyayı ele geçirmeme kalmış olması utanç verici tabi. Ama biraz daha sabır.
-
-<p class="blank">

@@ -27,37 +27,17 @@ Sosyal ağların beraberinde getirdiği yeni iletişim mecralarının insanlara 
 
 İşte bu noktada gözümün önüneden Eolo Perfido'nun azimli fakat gözleri bağlı Amerikalı stereotipleri geçiyor...
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/propaganda-propaganda1.jpg" alt="" /><br /> <small><em>Propaganda, © Eolo Perfido</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/propaganda-propaganda1.jpg)
+_Propaganda, © Eolo Perfido_
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/propaganda-propaganda2.jpg" alt="" /><br /> <small><em>Propaganda, © Eolo Perfido</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/propaganda-propaganda2.jpg)
+_Propaganda, © Eolo Perfido_
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/propaganda-propaganda3.jpg" alt="" /><br /> <small><em>Propaganda, © Eolo Perfido</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/propaganda-propaganda3.jpg)
+_Propaganda, © Eolo Perfido_
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/propaganda-propaganda4.jpg" alt="" /><br /> <small><em>Propaganda, © Eolo Perfido</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/propaganda-propaganda4.jpg)
+_Propaganda, © Eolo Perfido_
 
 Bir yandan da Amerika toplumuna kanunlar ile bahşedilmiş kıskandığım, saygı duyduğum özgürlükler, Amerikan halkının sevgimi ve sempatimi kazanan nitelikleri de yok değil.
 

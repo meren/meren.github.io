@@ -26,9 +26,7 @@ O gün hava ne sıcak ne soğuktu. Ellerini cebinden çıkardı. Sonra geri sokt
 
 "_Çok iyi bilirlermiş rahmetliyi_" diye düşünüp için için sinir oldu imam. Bir şeyler söyleyecekmişçesine ciğerlerini doldurdu, sonra vazgeçti. Eh, imamlık onda kalsındı. Bu toplum bazı şeylere hazır değildi. _Nicelerimiz ölene kadar bekledi bunlar bir şeylere hazır olsunlar diye imam hanım, lütfen ama._ Evetdi. Çok ölüler ölmüştü bu dünyada. Hatta büyük bir kısmı da bir şeyleri beklerken ölmüştü. Bilmeyenler imama sorsundu: neredeyse hepsini o gömmüştü. Ama onun da eli-kolu bağlıydı işte. Zaten koskoca Woods Hole'da bir tek rahmetlinin kolları iki yanda idi: rahmetli olma durumu işte böyle bir ferahlıktı. İskelenin sonuna vardı. Çıkırt.
 
-<p style="text-align: center;">
-  <a href="{{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-eel-pond.jpg"><img class="aligncenter  wp-image-3243" alt="eel-pond" src="{{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-eel-pond.jpg" width="900" srcset="{{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-eel-pond.jpg 1600w, {{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-eel-pond-900x506.jpg 900w" sizes="(max-width: 1600px) 100vw, 1600px" /></a>
-</p>
+[![eel-pond]({{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-eel-pond.jpg)](<{{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-eel-pond.jpg>)
 
 Durgun suyun üstünde yazlıkçılardan miras teknelere baktı biraz. Bakışları daha ötedeki boş evlere uzandı. Evler boş, tekneler boş. _Senden başka kimsenin olmadığı bu kasabada ne yapıyorsun evladım?_ Efendim? Her şeyi ile tam teşekküllü bir muasır medeniyetler kasabası olan Woods Hole'da sorulara sorularla cevap vermek cevap vermekten sayılmıyordu. _Eee?_ Cevaplamayınca gitmeyen, arsız, yapışkan sorular. Cevap verecek gibi oldu, veremedi. Kendi sorularımıza bile cevap bulamıyoruz ayol. Yine sorular kazandı velhasılı. Sorular: 1, Cevaplar: 0. Yani işte bak kazanmak da mümkündü aslında. _Kendi sorduğunuz sorular kadar bile olamadık efendimiz_. Olamadığımızlardan konuşacaksak konuya girecek daha çarpıcı yerler var aslında, ama bize Woods Hole'da ayrılan sürenin de sonuna geldik işte. _Aa, bu kadar mı süre ayırmışlar bize?_ Cemaatten birkaç kişi çaktırmadan saatlerine baktı (birisi kendi kendine "_esasında ayrılan süre de fena değilmişti hani_" diye mırıldandı).
 
@@ -48,27 +46,18 @@ Yukarıdaki fotoğrafı çektikten kısa bir süre sonra Woods Hole'dan ayrılma
 
 Şikago'ya doğru yola çıkmadan bir süre önce Woods Hole'daki 4 yılımın çok büyük çoğunluğunu geçirdiğim ofisimi topluyordum:
 
-<p style="text-align: center;">
-  <img class="aligncenter  wp-image-3261" alt="france-1" src="{{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-france-1.jpg" width="900" srcset="{{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-france-1.jpg 1200w, {{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-france-1-900x506.jpg 900w" sizes="(max-width: 900px) 100vw, 900px" />
-</p>
+![france-1]({{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-france-1.jpg)
 
 O sırada şöyle bir not almıştım:
 
-<p style="padding-left: 30px;">
-  "<em>Ofisimi topluyorum. Dört yılını da Woods Hole'a adadığım, ve bir arabanın arka koltuğuna sığacak hayatımı toplayıp başka bir şehre doğru yola çıkmak üzereyim. Bu çalıyor arka planda: <a href="https://www.youtube.com/watch?v=U9kGpx88MoE">https://www.youtube.com/watch?v=U9kGpx88MoE</a>. Küçücük bir ofis. Ofisin içinde küçücük bir kutu. Kutunun içinde küçücük bir hayat. Daha da küçülse cebime girer kerata. Sıkıştırdıktan sonra bir dosyanın boyutuna bakıp "ne güzel sıkıştı bak, zerre entropi yokmuş" dersin ya, o hesap biraz. Adam 35 yaşındaydı. Aklına bir şey gelmiş gibi duraksadı, etrafına baktı. Belki biraz daha bakınsa bir şeyleri anlayacaktı. 'Neyse ya', dedi, 'sağlık olsun'</em>".
-</p>
+> "_Ofisimi topluyorum. Dört yılını da Woods Hole'a adadığım, ve bir arabanın arka koltuğuna sığacak hayatımı toplayıp başka bir şehre doğru yola çıkmak üzereyim. Bu çalıyor arka planda: <https://www.youtube.com/watch?v=U9kGpx88MoE>. Küçücük bir ofis. Ofisin içinde küçücük bir kutu. Kutunun içinde küçücük bir hayat. Daha da küçülse cebime girer kerata. Sıkıştırdıktan sonra bir dosyanın boyutuna bakıp "ne güzel sıkıştı bak, zerre entropi yokmuş" dersin ya, o hesap biraz. Adam 35 yaşındaydı. Aklına bir şey gelmiş gibi duraksadı, etrafına baktı. Belki biraz daha bakınsa bir şeyleri anlayacaktı. 'Neyse ya', dedi, 'sağlık olsun'_".
 
 Arabanın arka koltuğuna sığdı gerçekten, hatta bu da ispatı:
 
-<p style="text-align: center;">
-  <img class="aligncenter  wp-image-3263" alt="france-4" src="{{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-france-4.jpg" width="900" srcset="{{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-france-4.jpg 1200w, {{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-france-4-900x506.jpg 900w" sizes="(max-width: 1200px) 100vw, 1200px" />
-</p>
+![france-4]({{ site.baseurl }}/images/woods-holeu-da-iyi-bilirdik-france-4.jpg)
 
 Arada bir gelen e-postalar sağolsun, günlük hep aklımın bir köşesindeydi geçen aylar zarfında. Hatta Şikago'ya doğru araba sürerken sizler için bir karışık kaset bile yapmıştım, ama yazmaya fırsat olmadı bir türlü işte. Bugüneymiş! Şuraya iliştirivereyim onu da:
 
 Velhasılı yarışmaya biraz da Şikago'dan katılacağım.
 
 Yolunuz düşerse gelin işte, lab'ın tam karşısında bir kafe var, ne bileyim, kahve filan içeriz.
-
-<div style="padding-bottom: 30px;">
-</div>

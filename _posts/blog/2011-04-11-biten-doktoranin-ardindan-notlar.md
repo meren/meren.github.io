@@ -28,17 +28,9 @@ tags:
 
 Yazının devamı doktora sürecinin magazin boyutu ile ilgili olacak. Bilimsel boyutu ile ilgili tartışmalar, tezimi yayınladıktan sonra (tezimin önemli kısımlarını Türkçe'ye çevirmeyi de düşünüyorum. Göreceğiz. Yavaş yavaş).
 
-<p style="padding-left: 30px;">
-  <em><strong>Güncelleme</strong>: Doktora tezimi yayınladım, kendisine buradan ulaşmak mümkün: <a href="http://meren.org/dissertation/">http://meren.org/dissertation/</a> (şimdi yazıya devam edin, teze sonra göz atarsınız (insanı bağlantı verdiğine pişman etmeyin bak)).</em>
-</p>
+> _**Güncelleme**: Doktora tezimi yayınladım, kendisine buradan ulaşmak mümkün: <http://meren.org/dissertation/> (şimdi yazıya devam edin, teze sonra göz atarsınız (insanı bağlantı verdiğine pişman etmeyin bak))._
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img title="Onbeşinci gün.." src="{{ site.baseurl }}/images/biten-doktoranin-ardindan-notlar-day-15.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/biten-doktoranin-ardindan-notlar-day-15.jpg "Onbeşinci gün..")
 
 * * *
 
@@ -94,23 +86,11 @@ Bir şeyleri erteliyor olmakla barışık olmak, erteleme sürecini verimli hale
 
 Mevzu doktora tezi olunca prensiplerimi bir kenara bırakacak değildim. Bu yüzden kendisini teslim etmem gereken tarihe neredeyse iki hafta kala yazmaya başladım. Fakat başladığımda canım gerçekten yazmak istiyordu ve tez yazmak benim için genel olarak epey keyifli bir süreç oldu. _Yoğun bi' çalışma ile_ üstesinden geldiğim bu 16 günlük sürecin her gününü fotoğraflayıp, o günlerin akşamında da tezimin ekran görüntüsünü alıp saklamaktan da geri kalmadım (ne de olsa her şey bir oyundu):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <a href="{{ site.baseurl }}/images/biten-doktoranin-ardindan-notlar-dissertation.png"><img title="Tez" src="{{ site.baseurl }}/images/biten-doktoranin-ardindan-notlar-dissertation-800px.png" alt="" border="0/" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/biten-doktoranin-ardindan-notlar-dissertation-800px.png "Tez")]({{ site.baseurl }}/images/biten-doktoranin-ardindan-notlar-dissertation.png)
 
 Bu arada bittiğinde tezin kelime frekansı bulutu aşağıdaki gibi görünüyordu:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <a href="{{ site.baseurl }}/images/biten-doktoranin-ardindan-notlar-dissertation-cloud-big.png"><img title="Tez" src="{{ site.baseurl }}/images/biten-doktoranin-ardindan-notlar-dissertation-cloud-small.png" alt="" border="0/" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/biten-doktoranin-ardindan-notlar-dissertation-cloud-small.png "Tez")]({{ site.baseurl }}/images/biten-doktoranin-ardindan-notlar-dissertation-cloud-big.png)
 
 İşte bu da böyle bir anımdır.
 

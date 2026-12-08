@@ -24,33 +24,19 @@ tags:
   - meren
   - woods hole
 ---
-<p style="padding-left: 30px;">
-  <span style="color: #888888;"><em>(...)</em> Sınırlarını ufuktaki dağların çizdiği geniş bir ovada bir araba ıssız düzlüğü ikiye yaran çift şeritli yolun kenarında sağa çekmişti. Arabanın içinde bir adam, elinde her cümlesi kurşun gibi ağır bir mektup tutuyordu. Adam defalarca katlanıp tekrar açıldığı belli olan kağıdı yolcu koltuğuna bırakıp derin bir nefes aldı.</span>
-</p>
+> <span style="color: #888888;">_(...)_ Sınırlarını ufuktaki dağların çizdiği geniş bir ovada bir araba ıssız düzlüğü ikiye yaran çift şeritli yolun kenarında sağa çekmişti. Arabanın içinde bir adam, elinde her cümlesi kurşun gibi ağır bir mektup tutuyordu. Adam defalarca katlanıp tekrar açıldığı belli olan kağıdı yolcu koltuğuna bırakıp derin bir nefes aldı.</span>
 
-<p style="padding-left: 30px;">
-  <span style="color: #888888;">Arabanın dışında hava kupkuru idi. Duralı çok olmamasına rağmen ön camda ince, sarı bir toz katmanı birikmişti bile. Alnını usulca direksiyona yasladı. "<em>Neden buradayım, neden gidiyorum dostum</em>" diye mırıldandı kendi kendine. <em>Söz vermiştin, ondan gidiyorsun</em>. Verip de tutmadığı sözleri düşündü. Tartışmanın lüzumu yoktu. İçi sıkıldı. Derin bir nefes daha aldı. Arabadan çıktığını, uzakta görünen dağlara doğru yürüyüp kaybolduğunu hayal etti.</span>
-</p>
+> <span style="color: #888888;">Arabanın dışında hava kupkuru idi. Duralı çok olmamasına rağmen ön camda ince, sarı bir toz katmanı birikmişti bile. Alnını usulca direksiyona yasladı. "_Neden buradayım, neden gidiyorum dostum_" diye mırıldandı kendi kendine. _Söz vermiştin, ondan gidiyorsun_. Verip de tutmadığı sözleri düşündü. Tartışmanın lüzumu yoktu. İçi sıkıldı. Derin bir nefes daha aldı. Arabadan çıktığını, uzakta görünen dağlara doğru yürüyüp kaybolduğunu hayal etti.</span>
 
-<p style="padding-left: 30px;">
-  <span style="color: #888888;">Adamın gitmeye dair hayalleri çekingen bir çocuğun sonunu getiremediği senaryoları idi. Çocuk ne zaman kalemine uzanmaya cesaret etse ortamdaki büyükler satır aralarına geride kalanların kaygılı hikayeleri ile fuzuli sorumluluklar sıkıştırıverirlerdi. Nitekim adam hayalinde dağlara doğru giderken geride bıraktığı arabasının ardında bir polisin durması çok sürmedi. Az önce gitmekte olan adam şimdi dağlara sırtını çevirmiş polisi izliyordu. Büyüklerin kalemi hep daha kuvvetli idi. Son derece temkinli bir şekilde arabasından inen polis arabanın terk edildiğini anlayınca rahatladı. Hayalin rejisindeki yaşlı senaristlerden birisi yanındakine doğru eğilip "<em>terk edilenlerden bir zarar gelmeyeceğini polis de çok evvelden öğrenmiş, ondan</em>" diyerek açıkladı polisin aniden yatışan tedirginliğini. Polis arabanın orasını burasını tembel tembel kolaçan ettikten sonra merkeze haber verdi, birkaç saat içinde küçük bir arama kurtarma ekibi bölgeye iştirak etti. <em>Acaba ne kadar ararlar beni</em>. Çok ararlar. Amerika burası. <em>Bulabilirler mi peki?</em> Zor. Yaşlı senarist yanındakine "<em>çünkü bulunacak olanlar nadiren kaybolur da ondan" </em>diye mırıldandı. Yaşlı senaristi kimse duymadı. Polis arabasının gelişi ile yarım kalan gidiş hikayesinin hiçbir yere bağlanmayacağını anlayan çocuk odasına dönmeye hazırlanırken "<em>gittiğinde olacakları gideceği yerden daha çok merak edenler hiçbir yere gitmesin zaten</em>" diye sitem etti. Onu da kimse duymadı.</span>
-</p>
+> <span style="color: #888888;">Adamın gitmeye dair hayalleri çekingen bir çocuğun sonunu getiremediği senaryoları idi. Çocuk ne zaman kalemine uzanmaya cesaret etse ortamdaki büyükler satır aralarına geride kalanların kaygılı hikayeleri ile fuzuli sorumluluklar sıkıştırıverirlerdi. Nitekim adam hayalinde dağlara doğru giderken geride bıraktığı arabasının ardında bir polisin durması çok sürmedi. Az önce gitmekte olan adam şimdi dağlara sırtını çevirmiş polisi izliyordu. Büyüklerin kalemi hep daha kuvvetli idi. Son derece temkinli bir şekilde arabasından inen polis arabanın terk edildiğini anlayınca rahatladı. Hayalin rejisindeki yaşlı senaristlerden birisi yanındakine doğru eğilip "_terk edilenlerden bir zarar gelmeyeceğini polis de çok evvelden öğrenmiş, ondan_" diyerek açıkladı polisin aniden yatışan tedirginliğini. Polis arabanın orasını burasını tembel tembel kolaçan ettikten sonra merkeze haber verdi, birkaç saat içinde küçük bir arama kurtarma ekibi bölgeye iştirak etti. _Acaba ne kadar ararlar beni_. Çok ararlar. Amerika burası. _Bulabilirler mi peki?_ Zor. Yaşlı senarist yanındakine "_çünkü bulunacak olanlar nadiren kaybolur da ondan"_ diye mırıldandı. Yaşlı senaristi kimse duymadı. Polis arabasının gelişi ile yarım kalan gidiş hikayesinin hiçbir yere bağlanmayacağını anlayan çocuk odasına dönmeye hazırlanırken "_gittiğinde olacakları gideceği yerden daha çok merak edenler hiçbir yere gitmesin zaten_" diye sitem etti. Onu da kimse duymadı.</span>
 
-<p style="padding-left: 30px;">
-  <span style="color: #888888;">Kısa süren gidiş macerasından geriye kalan tak şey adamın kapının koluna asılı parmakları idi. Artık kapıyı açmaya mecalleri olmadığı aşikar olsa da kapıyı bıraktıkları durumda yapacak hiçbir şey bulamamaktan korkuyor, öyle orada duruyorlardı sanki. Adam parmaklarına baktı. <em style="color: #808080;">Sefiller</em>. Hiçbir geleceği olmayan şeylere tutunmaya devam etmek günlük yaşamın hayatta kalmaya devam etmekle ilgili anonim bir öğretisi idi.</span>
-</p>
+> <span style="color: #888888;">Kısa süren gidiş macerasından geriye kalan tak şey adamın kapının koluna asılı parmakları idi. Artık kapıyı açmaya mecalleri olmadığı aşikar olsa da kapıyı bıraktıkları durumda yapacak hiçbir şey bulamamaktan korkuyor, öyle orada duruyorlardı sanki. Adam parmaklarına baktı. _Sefiller_. Hiçbir geleceği olmayan şeylere tutunmaya devam etmek günlük yaşamın hayatta kalmaya devam etmekle ilgili anonim bir öğretisi idi.</span>
 
-<p style="padding-left: 30px;">
-  <span style="color: #888888;">Tekrar mektuba uzanıp rasgele bir yerinden okumaya devam etti. "<em>Çok karanlıktı</em>" diyordu mektup, "<em>ben karanlığın doğasını el yordamı ile anlamaya çalışırken bir ipucu buldum, ipin ucunu çekiştirdikçe daha çok söküldüm</em>". Durdu. Camdan dışarı baktı. Bu ne zaman olmuştu? Ne zaman kendisini geçmişinin küçük trajedileri ile betimleme utancı ile barışmıştı? Yıllardır el sürülmemiş dizel bir arabanın motoru gibi sarsılarak derin bir nefes daha aldı.</span>
-</p>
+> <span style="color: #888888;">Tekrar mektuba uzanıp rasgele bir yerinden okumaya devam etti. "_Çok karanlıktı_" diyordu mektup, "_ben karanlığın doğasını el yordamı ile anlamaya çalışırken bir ipucu buldum, ipin ucunu çekiştirdikçe daha çok söküldüm_". Durdu. Camdan dışarı baktı. Bu ne zaman olmuştu? Ne zaman kendisini geçmişinin küçük trajedileri ile betimleme utancı ile barışmıştı? Yıllardır el sürülmemiş dizel bir arabanın motoru gibi sarsılarak derin bir nefes daha aldı.</span>
 
-<p style="padding-left: 30px;">
-  <span style="color: #888888;">Kaybolmuşluk hissi ile Montana'nın kayıp ovaları aynı kumaş ile dikilmiş olmalıydı.</span>
-</p>
+> <span style="color: #888888;">Kaybolmuşluk hissi ile Montana'nın kayıp ovaları aynı kumaş ile dikilmiş olmalıydı.</span>
 
-<p style="padding-left: 30px;">
-  <span style="color: #888888;">(...)</span>
-</p>
+> <span style="color: #888888;">(...)</span>
 
 Bazen böyle hikayeler yazıyorum ben kendi kendime. Daha doğrusu birkaç ay öncesine kadar _yazıyordum_. Yukarıdaki de onlardan bir tanesinden alıntı. Açıkçası adamı tanımıyorum. Derdinin ne olduğunu da pek hatırlamıyorum. Zaten hikayeler kısa olduğu için karakterlerle efendi gibi tanışma noktasına hiç gelemiyoruz. Yukarıda son saatlerine tanıklık ettiğimiz bu talihsiz adamın başına epey üzücü şeyler geliyor hikayenin devamında. Hikayelerde bile tanımadığımız insanlar için üzülüyoruz anlayacağınız. İn-cin top oynayan bir ovada, bomboş, uçsuz bucaksız bir yolun kenarına park ettiği arabasına arkasında 6 inek taşıyan bir kamyon çarpıyor yukarıdaki alıntıdan dakikalar sonra. Filmlerde olmaz. Araba kamyonla beraber yolun kenarındaki bir çukura düşüyor. Araba altta, kamyon üstte. Sadece bir çıkarı olduğunda detaylara değinen yazar çukurun neden orada olduğundan filan hiç bahsetmiyor. _Sana puanım -1 panpa_. Kurtarma ekipleri saatler sonra gelip enkazı toparlamaya başladıklarında kamyonun altında bir de araba olduğunu görüp çok şaşırıyorlar. Bilselerdi daha erken müdahale ederler miydi? Metinde buna da bir yanıt bulamıyoruz. Ama kurtarma ekibindeki elemanlardan birisi buna çok takıyor kafasını. Başka dertleri de var tabi. Ertesi gece epey içip banyoda fayansa yumruk filan atıyor. Metacarpal kemiklerinden iki tanesini kırıyor. Bildiğin deli. Neyse. Kazada kamyon şöförü, bizim adam ve ineklerden üçü ölüyor (kalan üç inek de travma yüzünden sütten kesiliyor, kısa bir süre sonra onlar da yaşama bir mezbahada veda ediyorlar). Mektupta ne yazdığını, adamın mektupla ilişkisini öğrenemiyoruz. Adamcağız daha hikayenin başında öldüğü için mektubu gerçekte ne amaçla yazdığını öğrenmek de mümkün olmuyor ne yazık ki. _E ama böyle hikaye yazacaksan hiç yazma yani Meren_. Yazmıyorum zaten, tamam. Ama mektup olayı da kafama takıldı yani. Bilen varsa şeyapsın yani. _Merhaba, yazdığım hikayenin içinden çıkamıyorum, İnternetler bi' el atar mı?_ Fakat bu mektup elden ele dolaşıyor. Misal, olaydan 7 ay sonra bu adamın yeni sevgilisiyle eski sevgilisi mi ne buluşuyor New York'ta. Yağmurlu bir gün böyle. Rezil. Meğer yeni sevgilisi mektubu eski sevgilisine getirmiş. Ama birisi de '_yazık günah bu insancıklara, şu mektubu içimizden değil dışımızdan okuyalım'_ demiyor. Nerede lanet, nerede bahtsız karakter varsa benim hikayelerime doluşuyor. _İçin fesat, ondan olabilir mi acaba Meren?_ Vallahi yani ondan olduğunu pek zannetmiyorum aslında ama şimdi yani olabilir de belki tabi biraz. Bu hikayeleri bu günlükte yayınlayayım diyorum bazen. Sonra vazgeçiyorum. Çünkü bence size de yazık, bana da yazık.
 
@@ -60,23 +46,11 @@ Birkaç ay öncesinde kendimi bilime verdim, hikaye yazmak filan da yalan oldu z
 
 İşin açıkçası en son Ocak ayında laboratuvardan çıktım dostlar. [Koray](https://twitter.com/korayloker) ile [Betül](https://twitter.com/betulkadioglu) New York'a gelmişlerdi. Artık Boston'da yaşayan [Çağlar](https://twitter.com/caglar10ur) ve [Seda](https://twitter.com/sedakay) ile atladık onları görmeye gittik. New York'ta dolaşıp hep beraber hasret giderdik. Woods Hole köyünden çıkıp şehre inmiş olan ben kişisi sürekli etrafa bakıp "_ne çok insan, ne çok insan_" diye dolaştı.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-ny-1.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-ny-1.jpg)
 
 New York sokaklarında dolaşırken fotoğrafçı arkadaşlarım [Güney Cüceloğlu](http://www.donuz.com/) ve [Uğur Güçarslan](http://farelikoyunhayalcisi.blogspot.com/) için aşağıdaki fotoğrafı çektim. _Ne var ki bunda? Ufuk çizgisi de apaçık eğri zaten..._ 1, ufuk çizgisi eğri filan değil, 2, ben çok sevdim, çektim, allaalla. Kendi günlüğümde hesap veriyorum.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-ny-2.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-ny-2.jpg)
 
 Bunlar geçen ay oldu. Sonra da benden laboratuvar dışında haber alınamadı bir daha. Ta ki kar fırtınasına kadar.
 
@@ -94,13 +68,7 @@ Katiyen hayır. Umurum olmaz.
 
 Ama yani madem şu an içimden denemek geliyor, deneyeyim değil mi? Geçtiğimiz birkaç ayın _neredeyse tamamını_ aşağıdaki çalışma masamın arkasında geçirmiş olmamın sebebi bu idi:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-office-1.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-office-1.jpg)
 
 'Neredeyse tamamı' derken abartmıyorum. Öyle bir geçirmek ki lab'a sabah 7'de gelip lab'dan gece 12'de çıkmak. Geçtiğimiz süreçte üzerinde çalıştığım üç makaleyi yayına hazır hale getirdim, yazarlarından olduğum iki makale baskıya girdi, bu yılki ASM konferansına konuşmacı olarak davet edildim, vesaire. _Senin için büyük, insanlık için küçük adımlar yani?_ Ayyynen öyle.
 
@@ -124,43 +92,19 @@ Geçtiğimiz hafta burada müthiş bir kar fırtınası vardı. Zaten çok enter
 
 Kar fırtınası diyordum. Efendim, anamız babamız bize bu kar denen şeyi böyle dingin dingin yağan, arabaların üzerini, kaldırımları filan kaplayan, kendimizi efendime söyleyeyim bir kar topu olsun, bir kardan adam olsun çeşitli şekillerde ifade etmemize olanak sağlayan bir doğa olayı olarak öğretti. Bu yüzden insanlar panik içinde alışveriş yaparlarken bendeniz bunlara uzaktan bakıp "_ya Ankara'da filan da yağardı hani böyle, bu o kar değil mi? bişe' olmaz ondan ya_" diye seslenerek moral aşılamaya gayret ediyorum. Lakin üzerinize afiyet bu Ankara'ya yağan kardan değilmiş pek.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-snow-1.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-snow-1.jpg)
 
 Bir kere bütün binaların cepheleri buz tutmuştu. Rüzgâr yer yer saatte 120 kilometre hızla esince öyle oluyormuş meğer:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-snow-2.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-snow-2.jpg)
 
 Kar fırtınasının bitişi ile beraber buradaki yazıdan hatırlayacağınız [Lois](http://meren.org/blog/2012/09/lake-tashmoo/) ve iki kızı ile beraber dışarı çıktık. Bizden başka kimsecikler yok sokakta.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-snow-3.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-snow-3.jpg)
 
 Aşağıdaki Louise. Lois'in büyük kızı. Louise "_Luiiz_" diye telaffuz ediliyor, Lois ise aynen "_Lois_" şeklinde. Bir '_ben kim Fransızca kim_' durumu söz konusu olduğu için zaman zaman Louise'in ismini Lois'in ismi gibi telaffuz ediyorum. Kıyamet kopuyor o zaman. Fakat onun dışında Louise ile aramız epey iyi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-snow-4.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-snow-4.jpg)
 
 ABD'li aileler çocuklarını her şeyden sakınırken Lois'in çocuklarını her tür aktiviyeteye hiç düşünmeden dahil etmesine çok saygı duyuyorum. Bunun çocuklar üzerindeki etkileri de inanılmaz. Louise 5 yaşında ve karşılıklı bir sohbet gerçekleştirmek nispeten mümkün. Bununla beraber ABD'li bir tanıdığımın bir fanus içinde her şeyden koruyarak yetiştirdiği çocuğu ile aramızdaki tek iletişim "_yılan_". Çocuk beni her gördüğünde sırıtarak "_Yılan. Yılan. Yılan. Yılan_" diyor. Dünyanın en acıklı hikayesi. Çünkü çocuğun aslında söylemeye çalıştığı şey şu: "_Merhaba Meren, hani bir kere [yılanını](https://www.facebook.com/photo.php?fbid=10151089434488863) göstereceğine söz vermiştin ya, kış uykusundan uyandıysa görmeye gidebilir miyiz?_". Bunun yerine gerek sosyal, gerek bilişsel yeteneklerinin çizdiği sınırlar dahilinde ağzından çıkabilen tek kelime "_yılan_". ABD'de çocukların yetiştirilme şekli büyük oranda sosyal bir fiyasko.
 
@@ -168,12 +112,6 @@ ABD'li aileler çocuklarını her şeyden sakınırken Lois'in çocuklarını he
 
 Son olarak, aşağıdaki fotoğrafı da bir ayrı sevdim:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-snow-5.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kar-portakal-ve-yarim-yamalak-bir-hikaye-snow-5.jpg)
 
 [Nuri Bilge Ceylan](http://meren.org/blog/2008/05/nuri-bilge-ceylan-sinematografi-fotograf/)'ın [Uzak](http://www.imdb.com/title/tt0346094/) isimli filmini izlemiş olanların hatırlayabileceği sinematografik tad var sanki. _Ha, bir Nuri Bilge Ceylan'ım diyorsun yani?_ Aaaaaaaa. Yeter ama.

@@ -23,25 +23,13 @@ Bu Cumartesi son zamanların en dolu dolu Cumartesi günü idi dün benim için.
 
 Duygu ile sabah bisikletimize atladığımız gibi yeni tanıştığımız Matthew isimli saksafoncu arkadaşın evine kahvaltıya gittik. French Quarter'da yaşayan, saksafon çalan, aynı zamanda gümüş takılar yapan, hayatı müzik ve gece hayatından ibaret gibi görünen, son derece yakışıklı, bekâr bir adamın hazırlayacağı kahvaltıdan ne beklenebilirdi. Fakat bu vejeteryan şahsiyet karidesli maridesli, yanarlı dönerli öyle bir kahvaltı hazırladı ki bize, yolda giderken "hiç bir şey bulamazsak bunları yeriz" diyerek aldığım croissant'ları çıkarıp masaya koyduğuma utandım açıkçası (zaten onlar da o kadar utandı ki pısss diye söndüler, kimse yemedi kendilerini). Velhasılı Matthew çok acayip bir tip çıktı. Bu kadar "olgun" ve "serseri" öğenin bir arada bulunduğu insanların hastası oluyorum. Zaten kendisi hakkında bir foto-röportaj planladığım için burada kendisini daha fazla detaylandırmayacağım.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sugar-banksy-matthew-mathews-sax-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sugar-banksy-matthew-mathews-sax-small.jpg)
 
 Kahvaltıdan sonra bir ara konu grafiti ve grafiti sanatçılarından açıldı. Hemen "Banksy'yi biliyor musun?" diye sordum. "Hayır" dedi. Hayır dediğine çok sevindim aslında. İnsanları Banksy ile tanıştırmak bana çok büyük bir gurur veriyor. Banksy anonim bir grafiti sanatçısı ve dehşet işler ortaya koyuyor, belki de işlerindeki o "anonimlik", o "haklarından feragat etmişlik" yüzünden, kendisi ile tanıştırdığım insanların Banksy'nin çalışmalarına bakıp bakıp iç geçirmelerinden kendime bir pay çıkarıyorum. Siz de tanımıyorsanız tanıştırayım, [Banksy](http://www.banksy.co.uk/outdoors/horizontal_1.htm). Lütfen inceleyin, kesinlikle ilham verici bir kişilik.
 
 Matthew'a "bu arada bu adam New Orleans'a da uğramış bir ara" deyip New Orleans'ta bıraktığı izleri gösterirken _"aa ben bu grafitiyi biliyorum, daha önce görmüştüm_" dedi. Atladık bisikletlerimize ve bize nerede gördüğünü gösterdi. Ta kendisi idi, Banksy idi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sugar-banksy-matthew-banksy-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sugar-banksy-matthew-banksy-small.jpg)
 
 İşte New Orleans'ı bu yüzden seviyordum: birileri tutup bu grafitiyi koruma altına almıştı (grafiti üzerine vidalanmış olan saydam plakaya dikkat ediniz). Orada burada kamu malına zarar verdiği için hakkında davalar açılan, ertesi gün belediye işçileri tarafından yaptıklarının üzeri boyalarla kapatılan grafiticilere duyurulur.
 

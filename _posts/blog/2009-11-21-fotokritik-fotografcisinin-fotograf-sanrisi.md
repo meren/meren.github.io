@@ -60,13 +60,7 @@ Bu siteler içerisinde bu işi çözmenin ne yazık ki yolu yok. En nihayetinde,
 
 Ben halâ Fotokritik'e fotoğraf gönderiyorum ve bu gün bütün bunları düşünmeme vesile olan şöyle bir olay oldu: Siteye belgesel kategorisinde aşağıdaki fotoğrafı gönderdim (bu fotoğrafı Barhal seyahati ile ilgili yazıdan [biliyorsunuz](http://meren.org/blog/2009/07/barhalda-7-gun/)):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Horon" src="{{ site.baseurl }}/images/fotokritik-fotografcisinin-fotograf-sanrisi-07-horon.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotokritik-fotografcisinin-fotograf-sanrisi-07-horon.jpg "Horon")
 
 Fotoğrafa gelen tenkitler şöyle:
 

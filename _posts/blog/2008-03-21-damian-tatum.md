@@ -27,9 +27,7 @@ Neyse. Geçen hafta Damian Tatum (New Orleans'taki arkadaşlarımdan birisi) ben
 
 Bu gün gittim evine, ışıklandırma için elimizde hiç bir şey olmadığı için Damian'ın iki spot lambasını ve gün ışığının çeşitli kombinasyonları ile istediğim ışıklandırmayı elde etmek zorunda idim. Ki bu kısım yaklaşık 45 dakika sürdü. Fotoğraf çekme kısmı da bir diğer 30 dakika aldı. Bu da sonuç:
 
-<div style="text-align: center;">
-  <img class="aligncenter" title="Damian" alt="" src="{{ site.baseurl }}/images/damian-tatum-damian-800.jpg" />
-</div>
+![]({{ site.baseurl }}/images/damian-tatum-damian-800.jpg "Damian")
 
 Damian maske koleksiyonu yapmakta olan bir mühendis. Akıllı, zeki birisi. Siz konuşurken söylediklerinize gerçekten önem verdiğini hissedebiliyorsunuz fakat ilgisi çok hızlı yön değiştirebiliyor (hatta ilgisi bedeninin de yönünü değiştirdiği zaman tadından yenmez durumlar söz konusu olabiliyor; siz konuşurken Damian'ı aniden mis gibi kokan hamburgerlere doğru ilerlerken görebiliyorsunuz).
 

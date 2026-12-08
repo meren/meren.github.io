@@ -33,25 +33,13 @@ Doğada fibonacci sayıları o kadar çok yerde gözlemlenebilir ki "bu sayılar
 
 Fibonacci dizisinden elde edilen fibonacci spirali de aşağıdaki gibi bir şeydir ve sanat eserlerine de sık sık uyarlanır (hatta fotoğraf kompozisyonu hakkında mürekkep yalamışlık taslamak isteyen kişilerin ilk ortaya attığı "üçte bir kuralı" da, köşeleri birleştirilerek bu spiralin oluşmasını sağlayan karelerin en sonuncusunun tüm karelerin kapladığı alana oranından gelir, aşağıdaki şekle baktığınızda ne demek istediğimi kolayca görebilirsiniz).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fibonacci-dizisi-ve-fotograf-fibonacci-spiral.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fibonacci-dizisi-ve-fotograf-fibonacci-spiral.png)
 
 Bu spiral şöyle oluşur: en küçük iki karenin kenarı 1 ve 1 birimdir, bir büyüğünün kenarı 2 birimdir, bir sonraki karenin kenarı 3 birimdir, bir sonrakininki 5'tir, bu bu şekilde 8, 13, 21, 34 diye devam eder. Daha sonra bu kareleri birleştirdiğinizde yukarıdaki spiral ortaya çıkar.
 
 Konudan konuya atlamacılık: Bir yılı aşkın süredir beraber çalıştığım lab teknisyenimiz, maestromuz, gönlümüzde taht kurmuş tatlı insan Amanda Alba ([1](http://www.meren.org/blog/2009/02/bilim-insani-meren/), [2](http://www.meren.org/blog/2008/11/3-kasim-2008/)), önümüzdeki hafta hayırlı bir nedenle ile New York'a taşınıyor (Columbia Üniversitesi'ne kabul edildiği için, gidişine adam gibi üzülemedik bile). Küçük bir veda partisi vesilesi ile arkadaşları olarak dün onun French Quarter'daki evinde bir araya geldik. Ben de bir kaç fotoğraf çektim olay mahallini belgelemek adına. Çektiklerimden bir tanesi de aşağıdaki fotoğraf:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fibonacci-dizisi-ve-fotograf-raw.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fibonacci-dizisi-ve-fotograf-raw.png)
 
 Yakınımda olan ve fotoğraf ile ilgilenen kişiler kadraja giren objelerin geometrik ilişkilerine fena halde itina gösteren bir insan olduğumu söylerler arada bir. Çoğunlukla fotoğrafı çekerken çok fark etmesem de daha sonra çektiğim fotoğrafları incelerken bu konuya iç güdüsel şekilde çok özen gösterdiğimi ben de fark ediyorum açıkçası.
 
@@ -59,13 +47,7 @@ Yakınımda olan ve fotoğraf ile ilgilenen kişiler kadraja giren objelerin geo
 
 Örneğin yukarıdaki fotoğrafı daha sonradan incelediğimde çok hoşuma gitti ve çekmiş olduğuma çok sevindiğim fotoğraflardan birisi oldu. Bununla beraber sadece ben değil, bir kaç kişinin fotoğrafla ilgili beğenilerini işittim. Fakat fotoğraftaki diğer kişi olan Dr. Alexander Stoyanov'un -daha önce bir çok fotoğrafımı görmüş olmasına rağmen- bu fotoğrafa dair attığı "_senin fotoğraf konusunda bu kadar yetkin bir insan olduğunu bilmiyordum_" içerikli e-postası bardağı taşıran son damla oldu. "_Bir saniye_" dedim kendi kendime. Neden bu fotoğrafı beğenmek herkes için bu kadar kolay olmuştu? Bu işin içinde bir iş mi varmıştı? Tam o sırada aklıma fibonacci dizisi geldi (hehe, evet, geliyor öyle arada bir aklıma). Fibonacci dizisinin meşhur spiralini fotoğrafa uyarlamaya karar verdim. Sonuç etkileyici idi, çünkü neredeyse bütün görsel ögeler ya fibonacci spirali tarafından ziyaret ediliyor ya da kendilerine kareler içerisinde anlamlı bir yer buluyorlardı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fibonacci-dizisi-ve-fotograf-fib.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fibonacci-dizisi-ve-fotograf-fib.png)
 
 Duygu fotoğrafı gördüğünde şöyle demişti:
 
@@ -75,36 +57,15 @@ Bir kişinin kendi fotoğrafını bu şekilde anlamaya çalışması biraz komik
 
 Sonra dedim ki, "bir de herkesin -diğer fotoğraflarıma haksızlık edercesine- beğendiği bir fotoğrafım üzerinde deneyeyim, bakayım ne çıkacak". Bu çıktı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fibonacci-dizisi-ve-fotograf-fib2.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fibonacci-dizisi-ve-fotograf-fib2.png)
 
 Sonra dedim ki "Kendi fotoğraflarını bırak, bir de başkasının fotoğrafına bak". Hemen Erdal Kınacı'nın bu gün paylaştığı ve görür görmez "kıskanılası fotoğraflar" klasörüme eklediğim fotoğrafı geldi aklıma, aldım baktım, bir de ne göreyim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fibonacci-dizisi-ve-fotograf-erdal-kinaci-fib.jpg" alt="" /></p> 
-      
-      <p>
-        <em><small>© Erdal Kınacı</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/fibonacci-dizisi-ve-fotograf-erdal-kinaci-fib.jpg)
+_© Erdal Kınacı_
 
-        <p>
-          Peki. Daha fazla uzatmayacağım. Bu yazıdan çıkan fikirler şunlar, üzerlerinde düşünmenizi rica ediyorum:
-        </p>
+Peki. Daha fazla uzatmayacağım. Bu yazıdan çıkan fikirler şunlar, üzerlerinde düşünmenizi rica ediyorum:
 
-        <ul>
-          <li>
-            Fibonacci dizisi inanılmaz bir şey.
-          </li>
-          <li>
-            Fibonacci dizisi ile elde edilen geometrik oranlar ile insanları bir görüşte etkileyen fotoğraflardaki objelerin yerleşimleri arasında enteresan bir ilişki var. Fotoğrafçının çekerken bunu dikkate aldığını söylemek güç iken sonuçların örtüşüyor olması düşündürücü.
-          </li>
-          <li>
-            Erdal Kınacı'nın İstanbul'da fotoğraf çekmesi bir an önce yasaklanmalı, hatta sınır dışı edilmeli (bu durumda "şehir dışı" edilmesi daha yerinde olabilir). Daha fazla fotoğraf çekerse Haydarpaşa Vapur İskelesi, Balıkçı ve Martı fotoğrafı çekerek hayatını devam ettiren fotoğrafçı güruhunun kendilerine, başkalarına veya Erdal Kınacı'ya zarar vermeye teşebbüs etmesi ihtimali söz konusu.
-          </li>
-        </ul>
+* Fibonacci dizisi inanılmaz bir şey.
+* Fibonacci dizisi ile elde edilen geometrik oranlar ile insanları bir görüşte etkileyen fotoğraflardaki objelerin yerleşimleri arasında enteresan bir ilişki var. Fotoğrafçının çekerken bunu dikkate aldığını söylemek güç iken sonuçların örtüşüyor olması düşündürücü.
+* Erdal Kınacı'nın İstanbul'da fotoğraf çekmesi bir an önce yasaklanmalı, hatta sınır dışı edilmeli (bu durumda "şehir dışı" edilmesi daha yerinde olabilir). Daha fazla fotoğraf çekerse Haydarpaşa Vapur İskelesi, Balıkçı ve Martı fotoğrafı çekerek hayatını devam ettiren fotoğrafçı güruhunun kendilerine, başkalarına veya Erdal Kınacı'ya zarar vermeye teşebbüs etmesi ihtimali söz konusu.

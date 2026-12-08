@@ -17,17 +17,8 @@ categories:
 
 Fakat Mehmet Turgut gerçekten çalışkan bir fotoğrafçı. Zira Photoshop ve stüdyo yeteneklerini geliştirmesi çok zaman almadı ve kısa bir zaman sonra ortaya insanları şaşırtacak görsel niteliklere sahip fotoğraflar çıkarmaya başladı. Soldaki fotoğraf 2004, sağdaki fotoğraf ise 2006 yılına ait bir çalışması. İkisi arasındaki fark gözden kaçırılacak bir fark değil:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/mehmet-turgut-mehmetturgut_2004.jpg" alt="" /><br class="blank" /><br /> <em>©<small> Mehmet Turgut</small></em>
-    </td>
-    
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/mehmet-turgut-mehmeturgut_2008.jpg" alt="" /><br class="blank" /><br /> <em>©<small> Mehmet Turgut</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/mehmet-turgut-mehmetturgut_2004.jpg) ![]({{ site.baseurl }}/images/mehmet-turgut-mehmeturgut_2008.jpg)\\
+_© Mehmet Turgut_
 
 Yukarıdaki paragrafta fotoğraflarının etkileyiciliğini "görsel nitelikler" ile sınırladığıma bakmayın. Mehmet Turgut'un belirli bir dönemde çektiği fotoğraflarda ümit verici kurgulara rastlamak, etkileyici kompozisyonlarla karşılaşmak mümkün idi.
 
@@ -35,23 +26,13 @@ Fakat bana sorarsanız bu ışık git gide azaldı, yerini klişelere bıraktı.
 
 Okan Bayülgen'in aşağıdaki fotoğrafı ile çok mutlu olduğuna şüphem yok. Fakat Türkiye'nin meşhur simalarının bir anlamda görsel belgelendirmesi rolü kendisine biçilmiş olan Mehmet Turgut, onların olabilecek en sıradan, en klişe fotoğraflarını çekmekten daha iyisini de yapabilirdi bence.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/mehmet-turgut-ob.png" alt="" /><br class="blank" /><br /> <em>©<small> Mehmet Turgut</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/mehmet-turgut-ob.png)
+_© Mehmet Turgut_
 
 Yukarıdaki fotoğraf da, aşağıdaki fotoğraf da, burada yer vermediğim, ikisinden de daha ünlü bir fotoğraftan esinlenmiş fotoğraflar. Bence esinlenmekte etik olarak hiç bir bir problem yok. Fakat ticari işler yapan bir portre fotoğrafçısının kendisine olan saygısının ötesinde "çektiği kişiye" de karşı hissetmesi gereken bir sorumluluk olduğunu düşünüyorum.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/mehmet-turgut-Cinema_In_IRAN_by_samoshaver.jpg" alt="" /><br class="blank" /><br /> <em>©<small> Sam Oshaver</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/mehmet-turgut-Cinema_In_IRAN_by_samoshaver.jpg)
+_© Sam Oshaver_
 
 Mehmet Turgut benim gözümde özgünlüğünü yitirmeye başladığında kendisini takip etmeyi bırakmıştım. Orada burada onun Türkiye'nin en iyi fotoğrafçısı olduğunu söyleyen fanboylara da kulaklarımı tıkadım. Biliyorum ki şimdi "_ama Mehmet Turgut'u herkes çok seviyor, senin gibi üç-beş kıskanç da ürüyor böyle işte_" diyenler çıkacak ve kalbimi çok kıracak (smiley), fakat ben kendimi Bernard Shaw'ın şu -çok üzücü, fakat bir o kadar isabetli- sözü ile rahatlatmaya kararlıyım:
 
@@ -61,23 +42,13 @@ Bir süredir Mehmet Turgut'u unutmuştum, dün ise [Bilir Kişi Raporu](http://
 
 Aşağıdaki fotoğraflar W Magazine isimli derginin Ağustos 2009 sayısındaki Willis ailesi röportajından, fotoğrafçı [Steven Klein](http://www.stevenkleinstudio.com/):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/mehmet-turgut-w_magazine.png" alt="" /><br class="blank" /><em><small>Bruce Wills ve Karısı, W Magazine, Ağustos 2009<br /> </small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/mehmet-turgut-w_magazine.png)
+_Bruce Wills ve Karısı, W Magazine, Ağustos 2009_
 
 Aşağıdaki fotoğraflar ise OK! isimli Türkçe derginin Ağustos 2009 sayısındaki bilmemkimler ile röportajından, fotoğrafçı Mehmet Turgut:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/mehmet-turgut-ok_magazine.png" alt="" /><br class="blank" /><em><small>Bilmemkim ve Bilmemkim, OK! Dergisi, Ağustos 2009<br /> </small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/mehmet-turgut-ok_magazine.png)
+_Bilmemkim ve Bilmemkim, OK! Dergisi, Ağustos 2009_
 
 Mehmet Turgut'un kendisine verilen projeyi Ağustos ayındaki dergileri karıştırıp hoşuna giden bir tanesine göre yaptığını düşünmek istemiyorum. Çünkü bu düpedüz hırsızlık olurdu. Mehmet Turgut'u bu şekilde suçlamanın kimseye bir faydası dokunmayacak bir haksızlık olacağına kanaat getirdim. Mehmet Turgut esinlenmekte gocunacak bir şey olmadığı gerçeğinden faydalanan, son zamanlarında son derece klişe işler ortaya koyan ve popüler bir kitleyi hedef bellemiş bir fotoğrafçı, fakat bu, ticari bir işte bir başka fotoğrafçının kurgusunu çalacağı anlamına gelmiyor bence.
 
@@ -91,23 +62,15 @@ Düşünüyorum, bir sanatçının başına toyken ünlü olmaktan daha talihsiz
 
 Naif bir şekilde Mehmet Turgut'un medyayı ve onun sığ beklentilerini boş verip özünü aramaya koyulmasını diliyorum.
 
-<p style="text-align: center;">
-  ___________________________________________________________
-</p>
+\__________________________________________________________\_
 
 **Bir gün sonra gelen ekleme**: Adını vermek istemeyen bir okuyucudan gelen bir örneği daha paylaşmak istiyorum, fotoğraflardan ilki [Annie Leibovitz](http://en.wikipedia.org/wiki/Annie_Leibovitz)'e ait, ikincisi ise Mehmet Turgut'a ait:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/mehmet-turgut-leibovitz-jolie.jpg" alt="" /><br class="blank" /><br /> <em>©<small> Annie Leibovitz</small></em>
-    </td>
-    
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/mehmet-turgut-turgut-gursel.jpg" alt="" /><br class="blank" /><br /> <em>©<small> Mehmet Turgut</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/mehmet-turgut-leibovitz-jolie.jpg)
+_© Annie Leibovitz_
+
+![]({{ site.baseurl }}/images/mehmet-turgut-turgut-gursel.jpg)
+_© Mehmet Turgut_
 
 Bu fotoğrafları eklememin sebebi gelen e-postalardan bir kaç tanesinde yalnızca bir örnekten yola çıkarak Mehmet Turgut'u linç etmeye çalıştığımın iddia edilmiş olması. Kendilerini hayal kırıklığına uğratmak ya da kafalarındaki Mehmet Turgut imajını yıkmak gibi bir amacım yok, fakat Mehmet Turgut'un yaptığı bir hatayı eleştiriyorum diye beni hatalı bulmaları karşısında da sessiz kalmak istemedim. Neyse.
 

@@ -17,13 +17,7 @@ categories:
 
 Şahsen ben bu eğilimi izleyiciye yapılan bir saygısızlık olarak addediyorum. Yapan bir çok kişinin olaya bu açıdan bakmadığını, fotoğraflarının kullanım haklarına dair bir kısıt olduğunu hatırlatmak üzere yaptıklarını biliyorum, fakat bu iyi niyet dahi işin saçmalığından ya da saygısızlığından bir şey eksiltmiyor bence.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="her hakkı saklıdır" src="{{ site.baseurl }}/images/fotograflardaki-copyright-ibareleri-uzerine-copyrighted.jpg" alt="gang" />
-    </td>
-  </tr>
-</table>
+![gang]({{ site.baseurl }}/images/fotograflardaki-copyright-ibareleri-uzerine-copyrighted.jpg "her hakkı saklıdır")
 
 Bir şey çalıyor, Joe Pass ya da John Abercrombie ya da ne bileyim Jaco Pastorius filan olmadığı aşikar, fakat fena da değil gibi, dinliyorsunuz. Sonra bir ara birisi karga gibi sesi ile müziği bastırıp şöyle diyor:
 

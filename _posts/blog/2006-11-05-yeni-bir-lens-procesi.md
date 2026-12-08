@@ -42,7 +42,7 @@ Aklıma -sonradan yine zaten başkaları tarafından bulunmuş ve hali hazırda 
 
 Craig'e neler karıştırdığımı anlatmanın en iyi yolunun bir fotoğrafını çekmek olduğunu biliyordum; bir fotoğraf bin kelimeye bedeldi, benimle ilgilenmediği sırada eğreti oyuncağımı sinsice ona doğrulttum:
 
-<img style="text-align: center; display: block;" src="{{ site.baseurl }}/images/yeni-bir-lens-procesi-10-Craig-Mammano-%28Taken-by-using-an-handmade-tilt-shift-lens%29.jpg" border="0" alt="handmade tilt shift" />
+![handmade tilt shift]({{ site.baseurl }}/images/yeni-bir-lens-procesi-10-Craig-Mammano-%28Taken-by-using-an-handmade-tilt-shift-lens%29.jpg)
 
 Elbette bu fotoğraf üzeirinde -kendisini siyah beyaza çevirmek dışında- hiç bir dijital düzenleme yapılmadı ;)
 
@@ -50,6 +50,6 @@ Elbette bu fotoğraf üzeirinde -kendisini siyah beyaza çevirmek dışında- hi
 
 **_Bir gün sonra gelen edit_**: Boş durmadım çalıştım. Biraz sancılı bir sürecin sonunda ilk ev imalatı kaydır-eğdir lens düzeneğimi bitirdim. Deneme amaçlı bir kaç fotoğraf çekmek üzere dışarı çıktım. Performans müthiş, tam hayal ettiğim gibi oldu. İşte sonuçlardan ikisi:
 
-<img style="text-align: center; display: block;" src="{{ site.baseurl }}/images/yeni-bir-lens-procesi-handmade-01.jpg" border="0" alt="handmade tilt shift" />
+![handmade tilt shift]({{ site.baseurl }}/images/yeni-bir-lens-procesi-handmade-01.jpg)
 
-<img style="text-align: center; display: block;" src="{{ site.baseurl }}/images/yeni-bir-lens-procesi-handmade-02.jpg" border="0" alt="handmade tilt shift" />
+![handmade tilt shift]({{ site.baseurl }}/images/yeni-bir-lens-procesi-handmade-02.jpg)

@@ -18,12 +18,6 @@ tags:
 ---
 Sizlere New Orleans'tan, anonim kişilerce şehrin bir çok yerindeki direklere asılmış olan bir temenni getirdim. Kendisi bence düşünme yetisi olan canlılara verilebilecek en güzel öğütlerden biri. Ayrıca dedikodulara göre bu mesaj en çok da mesajın kendisi yerine başkaları için olduğunu düşünenler içinmiş ;)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Think That You Might Be Wrong" src="{{ site.baseurl }}/images/think-that-you-might-be-wrong-ttymbw.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/think-that-you-might-be-wrong-ttymbw.jpg "Think That You Might Be Wrong")
 
 > "Yanılıyor olabileceğinizi düşünün"

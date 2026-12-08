@@ -20,43 +20,19 @@ Spiker ve Duygu'ya inanmayıp olup biteni kendi gözlerimle görmek üzere kalk�
 
 Hakikaten kar yağıyordu (haha! şimdi utanma sırası sizde):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Waiting for a Street Car in New Orleans" src="{{ site.baseurl }}/images/bu-gun-new-orleansa-kar-yagdi-snow-1-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bu-gun-new-orleansa-kar-yagdi-snow-1-small.jpg "Waiting for a Street Car in New Orleans")
 
 New Orleans sıcak ve nemli bir memleket. Dolayısıyla kar pek karşılaşılan bir doğa olayı değil. Son 60 yılda yağan dördüncü kar bu. Çoluk çocuk şaşkınlık içerisinde oradan oraya geziyordu haliyle.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bu-gun-new-orleansa-kar-yagdi-snow-2-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bu-gun-new-orleansa-kar-yagdi-snow-2-small.jpg)
 
 Kar yağışının yarattığı şaşkınlık ve sevinç, fotoğraf makinesinin de fark edilmesi ile katmerleniyor gençler "abi bizi de çek n'olur" diye deliriyorlardı.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bu-gun-new-orleansa-kar-yagdi-snow-3-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bu-gun-new-orleansa-kar-yagdi-snow-3-small.jpg)
 
 Türkiye'de, çocukken -hatta bir kaç kez artık çocuk filan değilken de- kar yağdığında naylon torbaları alıp ilk gördüğümüz yükseltiye çıktığımızı, karda yatıp yuvarlandığımızı hatırladım bu gün. Bu arzunun aslında evrimsel bir temeli olduğuna, kalıtım yolu ile nesilden nesle taşındığına, Afrika'ya kar yağsa oradaki gençlerin de aynısını yapacağına filan inanıyorum artık.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bu-gun-new-orleansa-kar-yagdi-snow-4-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bu-gun-new-orleansa-kar-yagdi-snow-4-small.jpg)
 
 Bu arada New Orleans'ın en büyük haber portalındaki kar yağışı ile ilgili habere gelen yorumlardan bazıları da şöyle idi:
 
@@ -83,7 +59,7 @@ Bu arada New Orleans'ın en büyük haber portalındaki kar yağışı ile ilgil
 Bu da enteresan bir gözlem, araştırdım, gerçekten doğru:
 
 > Snow is a bad omen
-> 
+>
 > Snowed in New Orleans: Andrew
 
 > Snowed in New Orleans: Ivan

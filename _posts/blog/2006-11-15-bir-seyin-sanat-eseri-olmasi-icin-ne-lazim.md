@@ -19,9 +19,7 @@ categories:
 ---
 Haftada bir kaç kez [anasayfam](http://meren.org)ın ve günlüğümün çeşitli istatistiklerine ve özellikle insanları günlüğüme getiren Google aramalarının neler olduğuna bakmayı ihmal etmiyorum. Bu günlük yazısının başlığı da bir Google araması ile siteye yolu düşmüş birisine ait. İstatistik demişken son bir ayda bu sayfalara gelenlerin dünya gezegeni üzerindeki dağılımları yaklaşık olarak şöyle imiş (günlüğe gelen feedback'lere bakan da biz bize takılıyoruz sanar):
 
-<p align="center">
-  <img src="{{ site.baseurl }}/images/bir-seyin-sanat-eseri-olmasi-icin-ne-lazim-meren.org-bolge.png" />
-</p>
+![]({{ site.baseurl }}/images/bir-seyin-sanat-eseri-olmasi-icin-ne-lazim-meren.org-bolge.png)
 
 Her neyse.
 

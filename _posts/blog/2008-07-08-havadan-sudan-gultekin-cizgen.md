@@ -27,7 +27,7 @@ Hangi düşüncenin paylaşmaya değeceğini, hangisinin paylaşmaya değmeyece�
 Gültekin Çizgen gibi yaşını başını almış, Türk fotoğraf camiası üzerinde olumlu-olumsuz kayda değer etkileri olmuş birisini burada çok fazla utandırmak istemiyorum. Kendisine şöyle bir yanıt verdim yazısı altında, zaten alabilecek olana bu bile fazla:
 
 > Yazıyı yayınladığım orijinal kaynağın altına gelen anonim bir yorum ile ulaştım bu yazıya. Böyle bir yazı içerisinde son derece gereksiz bulduğum "Şimdilerde falancayı sevmiyorum, falanı seviyorum tavrı çok moda. (Örneklersek: Atatürk sevilmiyor, Humeyni seviliyor.)" analojinizin üzerinde fazla durmayacağım; zira benim bu yazıyı yazışımın üzerinden aylar geçtikten sonra ortaya çıkan bu "moda" ile benim mantığımı ilişkilendirme cüreti gösterecek kadar duyarsız ve sığ birisi ile tartışmak gibi bir gayem olmadığını bilmenizi isterim.
-> 
+>
 > Amacım şans eseri yolu buraya düşen kişilerin şunu bilmesi: Ben fotoğraf konusunda iddiası olmayan bir kişiyim; Ara Güler'in ne kadar kıymetli bir fotoğrafçı olduğunu da her fırsatta dile getiriyorum, bahsi geçen yazımda da üzerine basa basa yer verdiğim bir şeydir bu. Öte yandan Ara Güler'in düşünceleri hakkındaki düşüncelerim değişmiş değildir, fakat doğru derğerlendirme yapabilmek, kendi düşüncelerinizi üretebilmeniz adına yazının orjinalini de okumanızın önemli olduğunu düşünüyorum.
 
 Fakat yine de iki nokta var ki es geçmek istemiyorum. Öncelikle Çizgen, hiddetinden olsa gerek, dergide yer alan ve Ara Güler'i el üstünde tutan binlerce kelimelik yazıların hiç birisini okumamış gibi dergiyi tek bir sivri eleştiriden çıkıp şu şekilde eleştirmiş:

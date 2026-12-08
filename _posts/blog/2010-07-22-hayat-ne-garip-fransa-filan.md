@@ -38,85 +38,33 @@ Etkinliğin hali hazırda bir düğün fotoğrafçısı zaten mevcuttu ve düğ�
 
 Nikâhın kıyılmasının ardından French Quarter'ın meşhur Bourbon Sokağı'na çıktık ve [Freya & Webb'in düğünü](http://meren.org/blog/2010/05/freya-webb/)nden de hatırlayabileceğiniz "_Second Line_" eşliğinde Bourbon Sokağı'nı baştan başa geçtik. Bu gözlerinin kapalı olmadığı bir fotoğrafını bile çekemediğimi fark ettiği zaman çok şaşıracak olan damat kişisi, eğlenirken:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-1.jpg" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-1.jpg)
 
 Bu da güzeller güzeli gelin abla:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-2.jpg" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-2.jpg)
 
 Second line müthişti yine. Hava da mükemmel idi. Manzara fotoğrafı çekmiyorsanız ve kaplaması (coating'i) iyi olan geniş açı bir lens ile çalışıyorsanız başınıza gelebilecek en güzel hava koşullarından birisi bulutlu hava. Gölgesiz, kontrastlı, histogramın iki ucunda toplaşmayan, dengeli bir zenginlik.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-3.jpg" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-3.jpg)
 
 Bourbon Sokağı turistler ile dolup taşan bir yer olduğu için yolun iki tarafı bir second line'a rastladıkları için kendilerini çok talihli hisseden turistler ile dolu idi. Yirmibirinci yüzyıl turisti olmak bambaşka bir psikoloji. Herkesin elinde şipşak dijital fotoğraf makineleri filan, herkes aynı yeri ziyaret ediyor, herkes aynı şeyi çekiyor filan falan. Orasını anladık. Fakat mesela yolda giden bir fotoğrafçıya tezahürat filan da ancak turist canlısının yaparken anormal hissetmediği şeyler arasında olsa gerek (şu alttaki adam bana delirdi mesela, adam bildiğin tezahürat ile sevgi gösterisinde bulunuyordu. Dümeni özgürlük denizinin çok farklı koordinatlarına doğru kırayım desem giderimiz vardı kendisi ile yani (eldeki iki biraya dikkat)).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-4.jpg" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-4.jpg)
 
 Düğün işinde çalışan herkeste kaçınılmaz bir kanıksama ve sıkkınlık mevcut. Yani bunu iş olarak yapıp her gün bir düğünde müzisyenlik, barmenlik, sunuculuk filan yapıyorsa insan zaten bu tip bir sıkılma kaçınılmaz. Second line müzisyenleri ile ilgili en hastası olduğum ve beni en çok şaşırtan şey ise bu tip normal sıkıntılara onlarda rastlayamıyor olmam. Adamlar her gün aynı iki şarkıyı çalmak sureti ile kendilerinin olmayan eğlencelerin insanlarını eğlendiriyorlar, fakat daha bu işten samimi bir keyif aldığı aşikar olmayan bir tane second line müzisyenine bile rastlamadım. Hepsi son derece coşkulu, son derece yaptıkları iş ile aşk içinde görünüyorlar. Saygı duyuyor ve çok sevimli buluyorum, fakat kafam almıyor.
 
 Örneğin paralel bir evrende bir Meren sırf bu mevzu üzerine uzun soluklu bir fotoğraf projesine başladı mesela. Bizim evrendeki Meren ise az önce yediği ekmek arası sıfırbeş uç ve gazoz kapaklarını diet kola ile sindirmekte olan ve aklına bilgisayar başında gelen bu tür fikirleri bilgisayar başında bırakan özgür bir bilim insanı (asosyal virtüöz Fazıl Say budalası arabeski yavşak buluyor ama işte bunun üstüne de, [Bach'ın 1 numaralı sol minör keman sonatı](http://www.youtube.com/watch?v=jdKWZqy1g0E) değil, Orhan Gencebay'ın "[batsın bu dünya](http://www.youtube.com/watch?v=28D6Q741o4c)"sı gider (neyse. yazının sonu göründü, hemen kaynattınız bak)).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-5.jpg" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-5.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-6.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-6.jpg" border="0" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-7.jpg" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-7.jpg)
 
 Bu arada eğer günün birinde içinizden birisi "_Dünya Abdestli Geçilebilen Sokaklar Listesi_" isimli tematik bir çalışmaya girişmek isterse gönül rahatlığı ile son sıraya Bourbon Sokağı'nı ekleyerekten başlayabilir. Sonra yukarı doğru doldurursunuz işte. Zira namusunuzla şöyle iki adım atamıyorsunuz.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-8.jpg" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/hayat-ne-garip-fransa-filan-wedding-8.jpg)
 
 Son olarak, kısa birkaç not:
 

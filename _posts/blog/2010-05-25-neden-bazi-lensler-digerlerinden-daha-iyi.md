@@ -67,23 +67,11 @@ Peki. Konuya biraz farklı bir tarafından yaklaşmak için ani bir manevra yap�
 
 Willebrord van Royen Snell isimli bir amcamız 1800'lü yıllarda ortaya daha sonra Snell kanunu olarak anılacak bir teori atıyor:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-snells_law_demo.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-snells_law_demo.jpg)
 
 Snell kanunu yukarıdaki gibi n<sub>1</sub> ve n<sub>2</sub> farklı kırılma indislerine sahip ortamlardan birisinden diğerine geçen ışık ışınının kırılma açılarının arasında şu şekilde açıklanabilecek bir bağıntı olduğunu söylüyor:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-snells_law.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-snells_law.png)
 
 Fizikçilerin kafası kuantum mekaniği, izafiyet, yoğun madde fiziği, astrofizik filan ile çok meşgul olduğu için hâlâ geçerliliğini koruyan bu kanun mercek tasarımı için teorik olarak yeterli (yani kırılma indisini bildiğim bir madde kullanarak bir mercek tasarlar, ona girecek her ışık ışınının nasıl kırılacağını, mercek arkasında nereye düşeceğini sadece bu formülden yola çıkarak hesaplayabilirim). Fakat tahmin ettiğiniz gibi pratikte bazı engeller var...
 
@@ -91,13 +79,7 @@ Bu aklımızın bir köşesinde dursun şimdi.
 
 Herkesin aşağıdaki, bütün ışık ışınlarının tek bir noktada toplandığı illüstrasyonu hatırlayacağını tahmin ediyorum:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-perfect_optic.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-perfect_optic.png)
 
 Bize böyle anlatılmış olmasına rağmen bu iş gerçekte pek de böyle olmuyor, bir mercekten kırılan ışık ışınları hiçbir zaman tek bir noktada toplanmıyor. Işığın mercek ile yukarıdaki toz pembe dansı, eğitim sisteminin bize attığı kazıklardan bir diğeri :(
 
@@ -105,13 +87,7 @@ Işık ışınlarının yukarıdaki formasyonu bir yakınsamadan ibaret. Bu yak�
 
 Bir merceğin davranışının yukarıdaki gibi olmaya en çok yaklaştığı durum, mercek yüzeyine gelen ışık ışınlarının her birinin geliş açısının 10°'den daha düşük olduğu durum. Bu da Snell kanunundaki θ'nın 10°'den küçük değerleri için sin(θ) ≈ θ kabulünü yapmakta çok çok büyük bir sakınca olmamasından ileri geliyor. Fakat gerçek hayatta ışık ışınları küresel yüzeylerden kırıldığı zaman tek bir noktada toplanmak yerine, örneğin yukarıdaki örnek için, aşağıdaki gibi bir davranış sergiliyorlar:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-real_optic.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-real_optic.png)
 
 Yani bozulmalar aslında kimsenin hatası olmayıp merceklerin bir işe yaramaları için yüzeylerinin dışbükey -ya da içbükey- olmasının doğal bir sonucu (lenslerin birçok merceğin bir araya gelmesinden oluşmasının nedeni de işte buradan geliyor: her bir bileşenin varlık sebebi kendisinden önceki lenslerin sebep olduğu bozulmaları düzeltmek).
 
@@ -123,25 +99,13 @@ Halbuki Snell'in sin(θ)'larını, Gauss'un yaptığı gibi θ kabul etmek ile s
 
 Çakal Seidel kişisi şöyle diyor: "_Ben bir sin(x) fonksiyonunu şöyle güzelinden bir seriye açsam, verilen bir x için sin(x) değerini hesaplamak için şu şekilde sonsuza uzayan nur topu gibi bir ifadem olurdu_":
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-sin_serie.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-sin_serie.png)
 
 Seidel devam eder: "_Gauss kırılma açısını hesaplamak için bu açılımın yalnızca ilk ifadesini (first order approximation) 'sonuç' kabul ediyor ve tüm hesaplarını onun üzerinden yapıyordu, ben sadece ilki yerine mercek üzerine düşen her ışının kırılma açısını hesaplamak için 'ilk iki ifadeyi' kullansam acaba gerçeğe ne kadar yakınsarım (third order approximation)_".
 
 Hem sin(x) fonksiyonunun kendisini, hem tek başına x değerini, hem de sin(x) seri açılımının ilk iki ifadesini çizdirince bu yaklaşımın sin(θ) ≈ θ kabul eden Gauss yakınsamasından ne kadar daha iyi olduğunu görmek çok daha kolay oluyor:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-firstvsthirdorder.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-firstvsthirdorder.png)
 
 (Bu noktada "_madem seri açılımının ilk iki ifadesi bu kadar yakınsıyor, neden ilk üç ifadesi ya da daha fazlası ile yapılmıyor hesaplamalar?_" diye sorabilirsiniz. Bunun yanıtı da dahil ettiğimiz her ifade için başa çıkmak zorunda kaldığımız polinomların hızla karmaşıklaşıyor olması ( muhtemelen çok daha isabetli yöntemlere başvuruyorlardır, fakat optik teorisi ile ilgili bilgim sınırlı olduğu için "şöyle yapıyorlardır" diyemiyorum)).
 
@@ -153,87 +117,39 @@ Nihayet Seidel'in bozulmalarından bahsetmeye hazırım.
 
 Literatürde Seidel'in 5 Bozulması olarak da geçen monokromatik bozulmalara başlamadan önce ideal durumu örnekleyeyim (görüldüğü üzere farklı açılarla gelen ışınlar başarı ile tek bir noktada odaklanıyorlar):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-01_ideal.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-01_ideal.jpg)
 
   * Küresel bozulma ("_spherical aberration_"): Küresel bozulmanın kaynağı merceğin merkezine gelen ışınların, merceğin kenarlarına gelen ışınlardan daha az kırılması sonucu odak noktasının lens ekseni boyunca dağılmasıdır. Görüntünün şeklini bozmamakla birlikte keskinliğini bozar. Dolayısıyla küresel bozulmanın yeterince düzeltilmediği optik sistemlerin oluşturduğu imajlar flu olur. Fotokritik'te kafanızı kırarlar. Aşağıdaki görüntüye bakıp tam olarak kafanızda canlandırmanız için gerçekten üç boyutlu düşünmelisiniz. Eğer yeterince iyi düşünürseniz, tüm problemin merceklerin, kenarlarına gelen ışık ışınlarına farklı davranmasından kaynaklı olduğunu görebilirsiniz. İşte bu yüzden diyafram kısıldıkça fotoğraflar netleşir. Çünkü diyafram kısıldıkça kenardan gelen ışık ışınlarının daha büyük bir kısmı resmin dışında kalır (hatta şöyle bir video buldum, çok güzel açıklıyor durumu: <http://www.youtube.com/watch?v=E85FZ7WLvao> (videoda tek bir noktadan çıkan ışık ışınlarının merceğin farklı noktalarından geçtikten sonra nasıl da tek bir noktada buluşamadığına dikkat edin)). Bu yüzden diyafram maksimum açıklığında iken keskin fotoğraflar çekebilen lensler modellemek çok zor.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-02_spherical_aberration.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-02_spherical_aberration.jpg)
 
-  * Koma ("_coma_"): Seidel'in beş bozulmasından ikincisi... Koma, merceğin optik ekseni üzerinde veya yakınında olan objelerden gelen ışınların adam yerine konmaması anlamına geliyor. Eksen üzerindeki veya yakınındaki objelerden gelen, yani amiyane bir tabir ile, merceğin "baktığı" tarafta olan objeler net bir projeksiyon oluştururken merceğin baktığı yönde olmayan fakat yine de projeksiyon oluşturabilen görüntüler bozuk oluyorlar. Biraz düşünürseniz bunun geniş açı bir lenste, telefoto bir lenste yarattığından daha ciddi bir probleme neden olduğunu hissedebilirsiniz. YouTube'de bu anlatmaya çalıştığım şeyi anlatan eden pek güzel bir video buldum: <http://www.youtube.com/watch?v=EXmaY2txEBo>. <a rel="lightbox" href="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-nh_MA__pin_coma.jpg">Şu</a> imaj da koma bozukluğunu güzel örneklemiş, özellikle videoyu izledikten sonra daha çok anlam ifade edecektir. Koma bozukluğunun yumuşak ve tatlı bokehlerin en büyük düşmanı olduğunu da söylemeli. Bir lensin bokehinin güzelliği, optik sistemin tasarlanması esnasındaki hesapların keskinliği ve detayı ile doğrudan ilintili.
+  * Koma ("_coma_"): Seidel'in beş bozulmasından ikincisi... Koma, merceğin optik ekseni üzerinde veya yakınında olan objelerden gelen ışınların adam yerine konmaması anlamına geliyor. Eksen üzerindeki veya yakınındaki objelerden gelen, yani amiyane bir tabir ile, merceğin "baktığı" tarafta olan objeler net bir projeksiyon oluştururken merceğin baktığı yönde olmayan fakat yine de projeksiyon oluşturabilen görüntüler bozuk oluyorlar. Biraz düşünürseniz bunun geniş açı bir lenste, telefoto bir lenste yarattığından daha ciddi bir probleme neden olduğunu hissedebilirsiniz. YouTube'de bu anlatmaya çalıştığım şeyi anlatan eden pek güzel bir video buldum: <http://www.youtube.com/watch?v=EXmaY2txEBo>. [Şu](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-nh_MA__pin_coma.jpg>) imaj da koma bozukluğunu güzel örneklemiş, özellikle videoyu izledikten sonra daha çok anlam ifade edecektir. Koma bozukluğunun yumuşak ve tatlı bokehlerin en büyük düşmanı olduğunu da söylemeli. Bir lensin bokehinin güzelliği, optik sistemin tasarlanması esnasındaki hesapların keskinliği ve detayı ile doğrudan ilintili.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-03_coma_aberration.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-03_coma_aberration.jpg)
 
   * Astigmatik fark ("_astigmatism_"): Aşağıdaki şekle bakıp da astigmatik farkın ne olduğunu anlayabilenin alnında öperim. Çünkü ben ona baktım, baktım, hiçbir şey anlamadım. Ama size güzelce açıklamanın bir yolunu buldum. O yüzden figürü boş verip bunu dikkatle okuyun (figürü de ibret-i alem olsun deyyu kaldırmayacağım): Astigmatik fark, temelinde merceğe yatay ve düşey eksenler üzerinden gelen ışınların farklı noktalarda odaklanmaları olan bir bozukluktur; mesela bir artı simgesinin düşey olan çizgisi net iken yatay olan çizgisinin flu olması gibi etkileri olur. Bu bir artı işareti değil de bir dairenin olduğu durumda dairenin odak noktasında eliptik görünmesine neden olur.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-04_astigmatism_aberration.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-04_astigmatism_aberration.jpg)
 
   * Saha eğriliği ("_curvature of field_"): Küresel bozukluk, koma ve astigmatik farkın aksine bu hatada bir noktadan çıkan ışık ışınları bir noktada toplanırlar. Fakat görüntünün odaklandığı yer merkezden kenarlara doğru gidildikçe aşamalı olarak odağın düşey ekseninden uzaklaşır. Dolayısıyla merkezden uzaklaştıkça keskinlik aşamalı olarak azalır. Kenarlarda maksimuma varır. Aşağıdaki imajı hayalinizde canlandırın ve o siyah oka parmağınızla pıt diye vurup onu merceğin ekseni etrafında 360 derece döndürdüğünüzü hayal edin. Onun dönüşünü hayal ederken, siyah ok boyunca ilerleyen odak noktasının bir küre kapağına benzediğini gözünüzde canlandırabilirsiniz. Fakat film ya da sensör yüzeyi dümdüzdür. Kırırım ben böyle düz sensörü.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-05_cuvature_of_field_aberration.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-05_cuvature_of_field_aberration.jpg)
 
-  * Deformasyon ("_distortion_"): Bu hataların her biri adım adım düzeltiliyor. Örneğin saha eğriliğinin test edilip düzeltilmesi için küresel bozulmanın düzeltilmiş olması gerekiyor. Bu bağlamda en son problem deformasyon problemi oluyor. Bu evren bize sona kalanın çoğunlukla dona kaldığını öğrettiği için şanslıyız. Çünkü neden lenslerin bir çoğunda deformasyonun bir vazgeçilmez olduğunu hemen anlayabiliyoruz (adamlar "_eeah ilk dördünü düzelttik, yeter. İrfan, ara Mehmet abini 'lens hazırmış' de_" diyorlar). Deformasyonun iki ana türü var, pincushion deformasyonu ve barrel deformasyonu (ilki görüntünün <a rel="lightbox" href="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-220px-Pincushion_distortion.svg.png">bu şekilde</a> bozulmasına sebep olurken, ikincisi <a rel="lightbox" href="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-220px-Barrel_distortion.svg.png">bu şekilde</a> bozulmasına sebep oluyor). Sebebi ise merceğin merkezinde ve kenarlarında farklı büyütme etkileri gösteriyor olması. İlkinde kenarlara doğru gidildikçe büyütme etkisi artarken (dolayısıyla ortaya içbükey bir görünüm çıkarken), ikincisinde büyütme etkisi merkezden uzaklaştıkça azalıyor (dolayısıyla ortaya dışbükey bir görünüm çıkıyor) Örneğin Nikon'un 18-200mm lensinde bu problemi çözemedikleri gibi bazı odak uzaklıklarında bu iki bozukluğun hibrit birlikteliğine rastlamak da mümkündü. Bu yüzden kimseye tavsiye etmediğim gibi ilk fırsatta kurtulmuştum. Bu mevzuları öğrendikçe insan neden o kadar geniş aralıklı bir zoom lensin üstün bir performans ortaya koyamayacağını daha net görüyor.
+  * Deformasyon ("_distortion_"): Bu hataların her biri adım adım düzeltiliyor. Örneğin saha eğriliğinin test edilip düzeltilmesi için küresel bozulmanın düzeltilmiş olması gerekiyor. Bu bağlamda en son problem deformasyon problemi oluyor. Bu evren bize sona kalanın çoğunlukla dona kaldığını öğrettiği için şanslıyız. Çünkü neden lenslerin bir çoğunda deformasyonun bir vazgeçilmez olduğunu hemen anlayabiliyoruz (adamlar "_eeah ilk dördünü düzelttik, yeter. İrfan, ara Mehmet abini 'lens hazırmış' de_" diyorlar). Deformasyonun iki ana türü var, pincushion deformasyonu ve barrel deformasyonu (ilki görüntünün [bu şekilde](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-220px-Pincushion_distortion.svg.png>) bozulmasına sebep olurken, ikincisi [bu şekilde](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-220px-Barrel_distortion.svg.png>) bozulmasına sebep oluyor). Sebebi ise merceğin merkezinde ve kenarlarında farklı büyütme etkileri gösteriyor olması. İlkinde kenarlara doğru gidildikçe büyütme etkisi artarken (dolayısıyla ortaya içbükey bir görünüm çıkarken), ikincisinde büyütme etkisi merkezden uzaklaştıkça azalıyor (dolayısıyla ortaya dışbükey bir görünüm çıkıyor) Örneğin Nikon'un 18-200mm lensinde bu problemi çözemedikleri gibi bazı odak uzaklıklarında bu iki bozukluğun hibrit birlikteliğine rastlamak da mümkündü. Bu yüzden kimseye tavsiye etmediğim gibi ilk fırsatta kurtulmuştum. Bu mevzuları öğrendikçe insan neden o kadar geniş aralıklı bir zoom lensin üstün bir performans ortaya koyamayacağını daha net görüyor.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-06_distortion_aberration.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-06_distortion_aberration.jpg)
 
 Seidel bey amcanın Gauss optiğinin sin(θ) ≈ θ kabulünü bir kenara bırakıp sin fonksiyonunun Taylor serisi açılımındaki ikinci polinomal ifadeyi de kırılma açısı hesabına dahil etmesi ile ortaya çıkardığı doğal mercek bozukluklarının monokromatik olanları bunlardan ibaret. Fakat bir de temelinde ışığın farklı dalga boylarının mercekten geçerken farklı miktarlarda yavaşlaması olan kromatik bozukluklar var.
 
 Bunlardan ilki uzunlamasına kromatik bozukluk ("_longitudinal chromatic aberration_"). Uzunlamasına kromatik bozukluk, şeklin yine göstermeyi harika bir biçimde beceremediği gibi bazı dalga boyları kırılmanın ardından odak noktasının gerisine ya da ilerisine düşemesi durumu:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-07_longitudinal_chromatic_aberration.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-07_longitudinal_chromatic_aberration.jpg)
 
 Diğeri de enine kromatik bozukluk ("_leteral chromatic aberration_"). Bu bazı dalga boyları kırılmanın ardından odak altına, üstüne, sağına, soluna düşmesi durumu (aslında objenin kare içerisinde nerede olduğuna göre eksenden büyüyen dairesel bir dağılım ortaya koyuyor).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-08_lateral_chromatic_aberration.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-08_lateral_chromatic_aberration.jpg)
 
-Kromatik bozukluklar karşımıza <a rel="lightbox" href="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-800px-Purple_fringing.jpg">şu</a> ya da <a rel="lightbox" href="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-Chromatic_aberration_%28comparison%29.jpg">şu</a> ya da özellikle <a rel="lightbox" href="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-800px-Chromatic_aberration_1_14_2009.jpg">şunun</a> gibi renk ayrımı problemleri çıkarıyorlar. Ayrıca YouTube'de kromatik bozukluğun nasıl gerçekleştiğini gösteren harika bir diğer video buldum: <http://www.youtube.com/watch?v=yOR4WHgRfvI>. Bu videoda da görebileceğiniz gibi kromatik bozukluk da diğer bir çok bozukluk gibi diyaframın açık olduğu durumlarda daha etkili oluyor.
+Kromatik bozukluklar karşımıza [şu](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-800px-Purple_fringing.jpg>) ya da [şu](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-Chromatic_aberration_%28comparison%29.jpg>) ya da özellikle [şunun](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-800px-Chromatic_aberration_1_14_2009.jpg>) gibi renk ayrımı problemleri çıkarıyorlar. Ayrıca YouTube'de kromatik bozukluğun nasıl gerçekleştiğini gösteren harika bir diğer video buldum: <http://www.youtube.com/watch?v=yOR4WHgRfvI>. Bu videoda da görebileceğiniz gibi kromatik bozukluk da diğer bir çok bozukluk gibi diyaframın açık olduğu durumlarda daha etkili oluyor.
 
 * * *
 
@@ -245,108 +161,36 @@ Fakat ben kendi adıma işin metalurji mühendisliği kısmının günümüzün 
 
 Ben de bu yazıyı yazmaya karar verdiğim sırada boş durmayıp Twitter'dan insanlara "_neden bazı lensler diğerlerinden daha iyi?_" diye [sordum](http://twitter.com/merenbey/status/14634825581). Çok isabetli yanıtlar geldi, aşağıdakilerin hepsi öyle veya böyle doğru:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/YagmurAkgun"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw02.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw02.png)](http://twitter.com/YagmurAkgun)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/serkanaltuntas"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw03.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw03.png)](http://twitter.com/serkanaltuntas)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/ykyuce"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw04.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw04.png)](http://twitter.com/ykyuce)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/asbicakci"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw05.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw05.png)](http://twitter.com/asbicakci)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/ozguruzden"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw06.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw06.png)](http://twitter.com/ozguruzden)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/AliIsingor"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw07.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw07.png)](http://twitter.com/AliIsingor)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/iyiinsan"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw08.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw08.png)](http://twitter.com/iyiinsan)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/ahmetz"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw09.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw09.png)](http://twitter.com/ahmetz)
 
 Eren Türkay ve Yalçın Aydın ise 140 karakter içinde acımayıp 12'den vurmuşlar (insan 140 karakterde bu kadar anlatıldığını görünce bu yazıyı yazdığına utanıyor):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/erenturkay"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw01.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw01.png)](http://twitter.com/erenturkay)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/yalcinaydin"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw10.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw10.png)](http://twitter.com/yalcinaydin)
 
 Fakat bazı lenslerin neden diğerlerinden daha iyi olduğuna dair **en doğru** yanıt Gökçen'den geldi ve kendisi bu günün en birincisi oldu.
 
 Bu, şu ana kadar biriktirdiğim birincilik tellerinden kendisi için hazırladığım birincilik tacı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-birincilik_taci.png" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-birincilik_taci.png)
 
 Bu da Gökçen'e birincilik tacını getiren yanıtı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a href="http://twitter.com/gokcen"><img src="{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw11.png" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-tw11.png)](http://twitter.com/gokcen)
 
 Evet. Çok doğru. Zira İslami usullere uygun kesilmeyen merceklerden yapılan lensleri kullanmak pek caiz değildir.

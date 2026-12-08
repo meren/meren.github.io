@@ -34,64 +34,24 @@ Konser anlatması mümkün olmayan bir güzellikte idi. Başta konsere gitmemeyi
 
 Kapı önündeki sohbetin de verdiği cesaretle istediğim kadar yaklaşıp istediğim gibi fotoğraflar çektim konser boyunca. Bir ara sahnenin üzerine çıkmış orada fotoğraflar çekiyordum, o derece. İşte fotoğraflardan bir kaçı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/jason-ricci-DSC_3829.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/jason-ricci-DSC_3829.jpg)
 
 Sesi öyle inanılmaz değildi (belki de mızıka ile kıyasladım ister istemez, "_mızıka çaldığı kadar iyi şarkı söylemiyor_" sonucuna vardım sonra da, bilemiyorum), fakat şarkı sözleri çok çarpıcıydı. Bu arada Sandman okumuş olan sevgili okurlarım söylesin, burada kendisi Sandman'e benzemiyorsa nedir:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/jason-ricci-DSC_3862.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/jason-ricci-DSC_3862.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/jason-ricci-DSC_3893.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/jason-ricci-DSC_3893.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/jason-ricci-DSC_3896.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/jason-ricci-DSC_3896.jpg)
 
 Bu fotoğrafın ise ayrı hastası oldum, dönüp dönüp tekrar bakıyorum:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/jason-ricci-DSC_3918.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/jason-ricci-DSC_3918.jpg)
 
 Mapple Leaf'ı terk ederken fotoğrafları hızlıca Ricci'nin menajerine gösterdim. O kadar beğendi ki kopyalarını kendisine göndermeyi unutmamam için hemen oracıkta bana bir hatırlatma e-postası attı. Eve gelince gönderdim. Komik bir tesadüf, ben bu günlük yazısını yazarken bana geri yazmış ve fotoğraflara ne kadar hasta olduğunu belirtmiş, çok sevindim. Hatta şöyle eklemiş: "_If we ever need a photographer in NOLA, you are our man_" :)
 
 Jason'ın kapı önü sohbetimiz esnasında bana verdiği özel pozlardan birisi de şu idi, sürprizi buraya kadar okuyanlara sakladım (belki de yıllar sonra "acaba Merenbeyefendi bu fotoğrafı nasıl etmiş de çekmiş" diyecek birileri :p)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/jason-ricci-DSC_3757.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/jason-ricci-DSC_3757.jpg)
 
 Açıkçası yeni flash'ımı kullanmayı öğrendikçe onu daha da çok seviyorum. Konser iki gün önce olsa idi bu fotoğrafları çekemezdim. Konserin flash bilgi ve becerimin tam kıvamında olduğu bir ana denk gelmiş olması da çok güzel bir rastlantı oldu (tüm fotoğraflar Nikon D300 + Nikkor 50mm prime lens + SB-900 flash ile 640 ISO'da çekildiler).

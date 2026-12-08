@@ -19,13 +19,8 @@ Bu arada bağlantıyı takip ederseniz "İzleyicilerin seçimi" diye bir kısım
 
 "İnsan" kategorisinin birinciliğine şu fotoğrafı ile Kanada'lı Joshua Monaghan değer bulunmuş:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/national-geographic-fotograf-yarismasi-2008-NG-2008-people_winner-prortrait_of_sarah_age_27-Joshua_Monaghan.jpg" alt="" /><br /> <em><small>"Portrait of Sarah, age 27" © Joshua Monaghan</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/national-geographic-fotograf-yarismasi-2008-NG-2008-people_winner-prortrait_of_sarah_age_27-Joshua_Monaghan.jpg)
+_"Portrait of Sarah, age 27" © Joshua Monaghan_
 
 Jürinin üyelerinden iki tanesi bu fotoğraf için şöyle demiş:
 
@@ -33,15 +28,10 @@ Jürinin üyelerinden iki tanesi bu fotoğraf için şöyle demiş:
 
 > Fotoğrafa bakmaya devam ediyor ve bu kadını merak ediyorum. Muğlak ve gizemli çekim izleyiciyi ne zaman ya da hangi zaman aralığında çekildiği bilgisine sahip olmaktan kurtarıyor. Yoksa bir resim mi bu? Tüm bilinmeyenler izleyiciyi hakikatlerden azat ediyor ve yorum yapmaya yüreklendiriyor" –Tyrone Turner, bağımsız fotojuralist.
 
-"Yer" kategorisi birinciliğinin sahibi ise Hindistan'dan <small>Subhrajit Basu:</small>
+"Yer" kategorisi birinciliğinin sahibi ise Hindistan'dan Subhrajit Basu:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/national-geographic-fotograf-yarismasi-2008-NG-2008-places_winner-Untitled-Sabhrajit_Basu.jpg" alt="" /><br /> <em><small>"Untitled" © Subhrajit Basu</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/national-geographic-fotograf-yarismasi-2008-NG-2008-places_winner-Untitled-Sabhrajit_Basu.jpg)
+_"Untitled" © Subhrajit Basu_
 
 Fotoğraf Batı Bengal'deki Kolkata sokaklarında düzenlenen bir güreş müsabakasında çekilmiş. Önceleri çok fazla ilgi duyulan bir spor olan güreşe olan ilginin son zamanlarda sponsor eksikliği yüzünden azaldığını, popülerliğin bu tip sokak müsabakaları ile güreşe yeniden kazandırılmaya çalışıldığını söylüyor fotoğraf sahibi.
 
@@ -51,13 +41,8 @@ Bu arada Katrina Kasırgası'nı dünyanın belleğine fotoğrafları ile kazıy
 
 "Doğa" kategorisinin birincisi ise aşağıdaki fotoğrafı ile Kanada'dan Wendy Erlendson:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/national-geographic-fotograf-yarismasi-2008-NG-2008-nature_winner-Untitled%28Cow%29-Wendy_Erlendson.jpg" alt="" /><br /> <em><small>"Untitled" © Wendy Erlendson</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/national-geographic-fotograf-yarismasi-2008-NG-2008-nature_winner-Untitled%28Cow%29-Wendy_Erlendson.jpg)
+_"Untitled" © Wendy Erlendson_
 
 İneklerden korkan ve bu fotoğrafı da bir çitin arkasından çeken sayın Wendy hanımablamız, birincilik getiren fotoğrafı için şunları işitiyor:
 

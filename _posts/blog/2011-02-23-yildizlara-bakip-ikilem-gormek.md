@@ -36,33 +36,15 @@ Kamp yapmak için bir öncekinde Duygu ile gittiğimiz ve New Orleans'a 3.5 saat
 
 Olay mahalline vardıktan kısa bir süre sonra çadır ve hamak görev yerlerinde mevzilenmiş, ateş yakılacak bölge tespit edilmişti.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="02" src="{{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-56.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-56.jpg "02")
 
 Ne zaman kampa gitsem ateş yakmak için çalı çırpı toplamak vaktimin büyük bir kısmına tekabül ettiğinden kelli bu sefer yoldan yakmak için odun alma akıllılığını gösterdim. Fakat akıllı da olsam en nihayetinde bir Meren olduğum için "_dur ben bunları sonra yakarım, önce biraz çalı çırpı yakayım_" diyerek satın alıp oralara kadar taşıdığım odunları _yakamamayı_ ve kendilerini gerisin geriye arabanın bagajında eve taşımayı çok güzel becerdim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="03" src="{{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-7.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-7.jpg "03")
 
 Kendimin "k_ampa gidiyorsun, biraz insaflı ol_" serzenişlerine aldırmadan kampa 7-8 adet makale getirmiş olmam bence inekliğimin vahametini gözler önüne seriyordu. Planlarım son derece vasattı: ormanın sükûneti eşliğinde kendilerini ateşin karşısında okuyacak, belki çok nazik birisi olduğum için hayali arkadaşımın ayaklarıma masaj yapmasına müsaade edecektim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="04" src="{{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-26.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-26.jpg "04")
 
 Yemek işi de tamamdı. Balık tutmayı sular seller gibi [öğrendiğim](http://meren.org/blog/2010/09/balik-tutarak-kuculmek/) ve hemen yanı başımda kocaman bir göl olacağını bildiğim için yolda gelirken ne yiyeceğimi biliyordum. Bir şekilde fotoğrafların hiçbirisinde görünmeyen fakat nedense orada her an benimle olduğuna inanmanızı istediğim hayali arkadaşımın gölde başlarına geleceklerden habersiz yüzen balıklara son bir gece daha vermemiz gerektiği yönündeki ricalarını kıramadığım için ilk günü yolda gelirken aldığım ufak tefek şeyler ve meyve ile geçiştirdim. Fakat yarın kimse beni tutamayacak, bense oltayı her savuruşumda bir balık tutacaktım.
 
@@ -70,67 +52,31 @@ Yemek işi de tamamdı. Balık tutmayı sular seller gibi [öğrendiğim](http:/
 
 Ertesi gün kalktıktan bir süre sonra göle doğru yola düştüm. Omuzuma asılı fotoğraf makinesinin bacağıma çarparak çektiğini tahmin ettiğim, varlığından eve gelip fotoğraflara bakarken haberdar olduğum aşağıdaki fotoğraf yola düşmüş olan beni gösteriyor:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="05" src="{{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-19.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-19.jpg "05")
 
 Küçük bir not düşmeden geçmek istemiyorum: Göle doğru giderken _Atta_ ve _Acromyrmex_ cinslerine dağılmış olan ve endemik olarak ABD'dnin Güney'inde de yaşayan yaprak kesici karıncaların kolonilerine rastlamak beni çok sevindirdi. Zira ABD'nin Kuzey kesimlerine doğru hızla yayılan ateş karıncaları yoluna çıkan bu endemik karınca türlerini tek tek yok ediyor (bu ateş karıncası denen haysiyetsizler [neredeyse beni bile yok ediyorlar](http://meren.org/blog/2010/04/sen-haksizsin-ates-karincasi-ve-sana-laflar-hazirladim/), buncağızlar nasıl dayansın).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="06" src="{{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-47.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-47.jpg "06")
 
 Göle vardığımda balık tutan başka birilerinin olduğunu görüp sevindim. Nitekim onların tuttukları balıklar bizim tutacağımız balıkların teminatıdırlardı (biz balıkçılar böyleyizdir işte, hep kollarız birbirimizi ([kedi canımızı bizim](http://www.youtube.com/watch?v=rgGVJVX09T4))).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="07" src="{{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-55.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-55.jpg "07")
 
 Fakat pek öyle olmadı.
 
 Bir tane dahi balık tutamadım ve bir süre sonra yenilgiyi kabul ederek denemeyi bıraktım. Sorun değildi. En nihayetinde önemli olan katılmaktı ("_Hüsnü abi, o gün gelip iskelede bir saat oturan eleman var ya, adama artık nasıl koyduysa günlüğüne 'önemli olan katlımaktı' filan yazmış ya ahaha_". "_Hangi eleman?_". "_Eleman? Ne elemanı?_". "_Ha?_ _Ne?_").
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="08" src="{{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-52.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-52.jpg "08")
 
 Neyse ki her ihtimale karşı tedarikli gelmiştim. Balık tutamamış olmanın utancını ve hüznünü bir tane kendim bir tane de bu kamp macerasında bana eşlik eden hayali arkadaşım için hazırladığım -ayıptır söylemesi- sosisli sandviçler ile bertaraf ettim. O yokluk içerisinde her şey çok lezzetli olduğu için bu vejeteryan sosisleri bile afiyetle yedim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="09" src="{{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-31.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-31.jpg "09")
 
 * * *
 
 Sistemin yüzü suyu hürmetine istiflendiğimiz şehrin dışında, gece elbette bambaşka.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="10" src="{{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-36.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-36.jpg "10")
 
 Böyle geceler beni çeşitli ikilemlere sürüklüyor. Mesela bu huzur anlarında üstümün başımın pisliğine ve kendimin o toz toprağa bulanmış hali ile barışıklığına bakıp aslında nereye ait olduğum konusunda tereddüte düşüyorum. Ya da misal, bir çadır, bir uyku tulumu ve hayali bir arkadaşın yetip de arttığını gördükten sonra kendimi sahip olduğum onca yayıntının aslında bir anlamı olduğuna inandırmakta güçlük çekiyorum. Örneğin bir sonraki gecenin yine böyle olacağını bile bile bu gecenin sabahında eşyalarımı toplayıp şehre dönmemin sebebinin ne olduğunu, bunu kimin için yaptığımı kendime açıklamakta güçlük çekiyorum. Vesaire. Belki siz şehir yaşantısını da insan evriminin bir parçası olarak görüp içselleştirmişsinizdir, bana durup sizi tebrik etmek düşer: ilk değilsiniz, fakat ben de tek değilim.
 

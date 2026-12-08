@@ -24,9 +24,7 @@ Bu gün New Orleans sokakları kazan biz kepçe dolaştık durduk. Biyolog bir h
 
 1, bu fotoğrafı çektim:
 
-<p align="center">
-  <a href="{{ site.baseurl }}/images/jennifer-shaw-louis-sahuc-new-orleans-everything-about-709444.jpg"><img src="{{ site.baseurl }}/images/jennifer-shaw-louis-sahuc-new-orleans-everything-about-703177.jpg" border="0" alt="" /></a>
-</p>
+[![]({{ site.baseurl }}/images/jennifer-shaw-louis-sahuc-new-orleans-everything-about-703177.jpg)](<{{ site.baseurl }}/images/jennifer-shaw-louis-sahuc-new-orleans-everything-about-709444.jpg>)
 
 2, **Louis Sahuc** isimli bir şahsiyetin varlığını öğrendim.
 

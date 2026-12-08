@@ -44,13 +44,8 @@ Peki. Yaz kızım. Bir. Andreas Gursky.
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-01.png" alt="" border="0" /><br class="break" /><small>© <em>Andreas Gursky</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-01.png)
+© _Andreas Gursky_
 
 İzlediğiniz eser meşhur fotoğraf sanatçısı Andreas Gursky'ye ait. Gursky'nin bu fotoğrafı birkaç ay önce bir açık artırmada 4.3 milyon dolara satılarak dünyanın en pahalı fotoğrafı unvanını kazandı. Muhtemelen bir kısmınız "bu fotoğrafın nesi 4.3 milyon dolar" diye düşünüyor.
 
@@ -60,13 +55,8 @@ Fakat Gursky'nin saygın bir fotoğrafçı olmasıyla fotoğrafına ödenen mikt
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-02.png" alt="" border="0" /><br class="break" /><small>© <em>Ansel Adams</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-02.png)
+© _Ansel Adams_
 
 İzlediğiniz kare fotoğraf tarihinin en önemli isimlerinden Ansel Adams'a ait. Fotoğraftan önce Ansel Adams'ın fotoğraf tarihindeki önemine değinmek istiyorum.
 
@@ -80,13 +70,8 @@ Fakat bu bir kenara, ABD İçişleri Bakanlığı'nın 70 yıl önceki tutumuna 
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-03.png" alt="" border="0" /><br class="break" /><small>© <em>Sebastião Salgado</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-03.png)
+© _Sebastião Salgado_
 
 İzlediğiniz muazzam siyah beyaz fotoğraf Sebastião Salgado isimli fenomen fotoğrafçının giriştiği uzun soluklu fotoğraf projelerinden birin olan ve Salgado'nun 2004'ten bu yana üzerinde çalıştığı 'Genesis'ten bir kare.
 
@@ -100,13 +85,8 @@ Fotoğrafçının sosyal sorumluluk sahibi olanı, şüphesiz bir başka oluyor.
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-04.png" alt="" border="0" /><br class="break" /><small>© <em>Chris Jordan</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-04.png)
+© _Chris Jordan_
 
 İzlediğiniz fotoğraf Chris Jordan'ın Pasifik Okyanusu'nun tam ortasında, en yakın kıtaya uzaklığı 3,200 kilometre olan Midway Adası'nda yürüttüğü bir belgesel projesinden.
 
@@ -120,13 +100,8 @@ Ansel Adams "fotoğraf ifadenin ve iletişimin güçlü bir ortamı olarak sonsu
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-05.png" alt="" border="0" /><br class="break" /><small>© <em>Philippe Halsman</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-05.png)
+© _Philippe Halsman_
 
 İzlediğiniz fotoğraf Philippe Halsman'ın meşhur Dali Atomicus eseri. Fotoğrafta yer alan kişi de sürrealist ressam Salvador Dali'den başkası değil. Bu fotoğrafa dair birkaç şey söylemeden evvel, mühendislik eğitimi almış Halsman'ın yaşamından bir kesit aktarayım.
 
@@ -138,13 +113,8 @@ Salvador Dali'nin fotoğrafa yansıyan çocuksu ifadesi de, Halsman'ın hipotezi
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-06.png" alt="" border="0" /><br class="break" /><small>© <em>Anonim</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-06.png)
+© _Anonim_
 
 İzlediğiniz fotoğraf 1900'lü yılların başında, Belçika Kralı II. Leopold'un Afrika'daki sömürgelerinden biri olan Kongo'da, bir din adamı tarafından gizlice çekilmiş.
 
@@ -158,13 +128,8 @@ Dünya üzerinde benzer haksızlıkların hiç yaşanmamış olduğu bir karış
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-07.png" alt="" border="0" /><br class="break" /><small>© <em>Elliott Erwitt</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-07.png)
+© _Elliott Erwitt_
 
 Elliott Erwitt izlediğiniz fotoğrafı 1950 yılında Kuzey Karolayna'da çekmiş. Soldaki çeşmenin üzerinde "Beyaz", sağdakinin üzerinde ise "Renkli" yazıyor. Beyazlara mahsus olan çeşmenin sağdakinden farkını gözden kaçırmak imkansız.
 
@@ -176,13 +141,8 @@ Irkçı duyguların insan evriminin tatsız bir sürprizi olduğunu düşünüyo
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-08.png" alt="" border="0" /><br class="break" /><small>© <em>Andrea Bruce</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-08.png)
+© _Andrea Bruce_
 
 Bu fotoğraf Washington Post muhabiri Andrea Bruce'un Türkiye'de yaptığı bir foto-röportajdan. Aktörler İran'dan Türkiye'ye sığınmış, Türkiye Cumhuriyeti Devleti tarafından sığınmacı olarak kabul edilerek Isparta'ya yerleştirilmiş olan eşcinseller ve muhalif aktivistler.
 
@@ -196,13 +156,8 @@ Bir azınlık ne kadar küçük ise insan hakları ihlallerinden ve ötekileşti
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-09.png" alt="" border="0" /><br class="break" /><small>© <em>James Nachtwey</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-09.png)
+© _James Nachtwey_
 
 İzlediğiniz fotoğraf son yılların en önemli fotojurnalistlerinden biri olarak kabul edilen James Nachtwey'den. Nachtwey'in fotoğrafladığı kişi, 1994 yılında Ruanda'da gerçekleşen ve sadece bir ay içerisinde Hutu'ların 1 milyondan fazla Tutsi'yi öldürüldükleri soykırımdan sağ kalan bir Tutsi.
 
@@ -216,13 +171,8 @@ Günün birinde bir Hutu olmamak için ne yapıyorsunuz?
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-10.png" alt="" border="0" /><br class="break" /><small>© <em>Randy Rasmussen</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-10.png)
+© _Randy Rasmussen_
 
 Randy Rasmussen'in yerel bir gazete için Ekim 2011'de Oregon'da çektiği bu fotoğraf, "[Wall Street İşgali](http://meren.org/blog/2011/10/halkin-kendine-yakisani-giymesi-occupy-wall-street/)" eylemi ile başlayan, ABD'de gelir adaletsizliği başta olmak üzere işsizlik, siyasi çürüme gibi sıkıntılara odaklanan halk tepkisini dile getiren hareketinin Portland ayağından.
 
@@ -232,13 +182,8 @@ Bu fotoğrafa bakarken, ABD'de gelir adaletsizliğini eleştirdiği için ağzı
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-11.png" alt="" border="0" /><br class="break" /><small>© <em>Sezay Özbal</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-11.png)
+© _Sezay Özbal_
 
 1991 Körfez Savaşı'nın ardından Kuzey Irak'taki Kürt'lerin büyük bir kısmı Saddam'ın zulmünden kaçmak üzere göç yollarına düştü. Bu fotoğraf, Kürt Göçü'nü fotoğraflamak için bölgede gazetecilik yapan Sezay Özbal'a ait.
 
@@ -250,13 +195,8 @@ Sezay Özbal'ın fotoğrafı benim için fakirliğin ve çaresizliğin hakim old
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-12.png" alt="" border="0" /><br class="break" /><small>© <em>Bob Strong</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-12.png)
+© _Bob Strong_
 
 Bob Strong'un 2010 yılında Afganistan'da çektiği fotoğraf, insan olma deneyimini katlanılmaz hale getiren bir olayı resmediyor.
 
@@ -270,13 +210,8 @@ Bununla beraber onu vuran askere lanet edip geçmek, ismi dahi anılmayan bu Afg
 
 * * *
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/13-fotograf-13-yorum-13.png" alt="" border="0" /><br class="break" /><small>© <em>Yevgeny Khaldei</em></small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/13-fotograf-13-yorum-13.png)
+© _Yevgeny Khaldei_
 
 İzlediğiniz fotoğraf 2 Mayıs 1945'te Rus fotojurnalist Yevgeny Khaldei tarafından çekilmiş. İki Rus askerini Nazi parlamento binasının tepesine bayraklarını dikerken izlediğimiz bu fotoğraf, İkinci Dünya Savaşı'nda faşizme karşı kazanılan zaferin sembolü haline gelmiş fotoğraflardan birisi.
 

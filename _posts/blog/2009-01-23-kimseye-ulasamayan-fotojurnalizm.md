@@ -14,13 +14,8 @@ categories:
 ---
 Takip ettiğim günlüklerden birisi olan [Magnum günlüğü](http://blog.magnumphotos.com/)'nde Alessandra Sanguinetti'nin, İsrail'in Gazze'ye girmesine ilişkin bir The New York Times haberinde kullanılan fotoğraf ile ilgili "Editöryal Sorumluluk" değerini sorgulayan bir yazısına rastladım. Tahmin ettiğiniz gibi NYT en gözde ve en çok okunan gazetelerden birisi Amerika'da. Dolayısıyla yaptığı haberlerle kamuoyu vicdanı üzerinde büyük etkisi var. Savaşı anlatan, kimilerine göre muazzam derecede İsrail taraflısı haberinde kullandığı ve Sanguinetti'yi olan biteni sorgulamaya iten fotoğraf bu:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kimseye-ulasamayan-fotojurnalizm-gaza-Moises-Saman.jpg" alt="" /><br /> <em><small>"Çarşamba günkü 3 saatlik ateşkes esnasında askerler sınırın İsrail tarafında dinlendiler." <span class="gphoto-photocaption-caption">©</span> Moises Saman</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kimseye-ulasamayan-fotojurnalizm-gaza-Moises-Saman.jpg)
+_"Çarşamba günkü 3 saatlik ateşkes esnasında askerler sınırın İsrail tarafında dinlendiler." © Moises Saman_
 
 Sanguinetti, "_Bu fotoğraf çekildiği esnada Gazze'de bombalanmış bir binadan 30'a yakın ceset çıkarılıyor, açlıktan kırılan 4 çocuk ölü annelerinin başında bekleşiyorlardı, bir gazete yaşanan savaşı aktarmak için neden böyle bir fotoğraf seçer?_" minvalinde bir soru soruyor yazdığı yazıda. Tahmin edebileceğiniz bir süre sonra 2'li, 3'lü polemiklere dönen yorumlar ile dolu yazının altı.
 
@@ -40,12 +35,7 @@ Lütfen bu acıya bilinçli bir şekilde tanıklık edin. [James Nachtwey](http:
 
 Bu konuyu açan Alessandra Sanguinetti'nin 2003 yılında çektiği bir fotoğraf ve ana görüş çizgisinde olmayan bir haber sitesinin bağlantısı ile bu yazıya son veriyorum:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kimseye-ulasamayan-fotojurnalizm-mohammed-al-zughayr-sanguinett.jpg" alt="" /><br /> <em><small>"Mohammed, babası ve ikiz kardeşi" <span class="gphoto-photocaption-caption">©</span> Alessandra Sanguinetti</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kimseye-ulasamayan-fotojurnalizm-mohammed-al-zughayr-sanguinett.jpg)
+_"Mohammed, babası ve ikiz kardeşi" © Alessandra Sanguinetti_
 
 <http://www.informationclearinghouse.info/>

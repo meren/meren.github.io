@@ -20,9 +20,7 @@ categories:
 ---
 Yalan söylemişler efendim.
 
-<div style="text-align: center;">
-  <img src="{{ site.baseurl }}/images/senin-icin-gitti-gelmeyecek-demislerdi-d.jpg" alt="" />
-</div>
+![]({{ site.baseurl }}/images/senin-icin-gitti-gelmeyecek-demislerdi-d.jpg)
 
 Bunca zamandır nerelerde olduğuma, neden fotoğrafla ilgili yazmadığıma dair bir çok bahane üretebilirim. Fakat kendimi son zamanlarda mütemadiyen çeşitli günlüklere yazamıyor olmamla ilgili bahaneler üretiyor vaziyette bulduğum için, bu seferlik kendimi bu baskıdan azat ediyorum siz -belki de hiç kalmamış- sevgili okurlarımın yüksek müsaâdeleri ile.
 

@@ -28,80 +28,26 @@ Efendim, geçtiğimiz Cumartesi New Orleans'ta her yıl içkinin yağmur olup ya
 
 Nasıl olsa kimse benden bir şey beklemiyor diyerek kendi beklentilerime kulak vardim. Duydum ki kendimden oraya çok deneysel bir ışık yapılandırması ile gitmeyi bekliyormuşum. Tamamdı. İstediğim bu olsundu. Daha sonradan ispat icap eder diyerek, yürüyüşe başlamadan evvel son hazırlıkların yapıldığı hangar içerisinde kendimin şöyle bir fotoğrafını çektim (elimde [şuradaki yazıdan](http://meren.org/blog/2010/01/sb-900-sb-600-ve-strobist-nagmeler/) tanıyacağınız SB-900 ve SC-28 C kablo ve henüz hakkında yazmadığım Nikon 20mm f/2.8 lensim var):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-09.jpg" alt="meren" />
-    </td>
-  </tr>
-</table>
+![meren]({{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-09.jpg)
 
 Sonra dışarı çıkıldı, yürüyüş başladı. Hava muazzam soğuktu bu arada; şemsiyeyi tutan ellerim eldivenlere filan rağmen dondu. Gücümün tükendiğini hissettiğim anlarda "_şimdi burada olmasaydım sunuma hazırlanıyor olacaktım_" diyerek kendimi rahatlatmaya çalıştım. Öyle olunca soğuk, yürümek filan vız gelip tırıs gitti.
 
 Dün geceden bir kaç fotoğraf:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-05.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-05.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-25.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-25.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-30.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-24.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-30.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-22.jpg)
 
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-24.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-22.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-34.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-procrastination-hikayesi-krew-du-vieux-Krewe-du-Vieux-34.jpg)
 
 Bu deneyim bana siyah/beyaz fotoğraf çekmeyi, belgesel çalışmalar yapmayı ve gece fotoğraf çekmeyi ne çok sevdiğimi hatırlattı. Daha fazlasını [Facebook'taki sayfama](http://www.facebook.com/album.php?aid=144157&id=162300595674) gönderdim bu arada.
 
 Şimdi müsaade ederseniz sunum üzerinde çalışmak yerine yapacak başka bir şeyler bulmaya gidiyorum :(
-
-<br class="blank" /><br class="blank" />
 
 _* Procrastination: İngilizce geciktirme, ağırdan alma, sürüncemede bırakma, erteleme anlamına gelen, anlamının dışına taşıp popüler kültürün bir parçası haline de gelmiş olan bir kelime. "__Her şey son 3 güne bakar felsefesi" olarka da adlandırılabilir. Ama sonra adlandırırız, dursun şimdi._

@@ -25,33 +25,15 @@ Hemen bu akşam çektiğim iki fotoğrafı buraya koyarak açılışı yapayım 
 
 New Orleans'ın güzide salsa dansçılarından [Tümay](http://tumaytunur.com/blog/) az sonra büyük bir talihsizlik eseri kaybedeceğinden habersiz olduğu oyunu kazanmaya çalışıyor:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-DSC_0260.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-DSC_0260.jpg)
 
 [Düygü](http://biyolokum.com) başarılı bir vuruşun arefesinde konsantre olmakta (bu arada en sağ taraftaki hatun kişi de Amanda Davis, kendisi yeni ev arkadaşımız, bir kaç yılını Japonya'da geçirmiş, Japonca bilen, [Miyazaki](http://en.wikipedia.org/wiki/Hayao_Miyazaki) filan seven müthiş tatlı bir insandır):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-DSC_0270.JPG" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-DSC_0270.JPG)
 
 Bu arada lensin kendisi de şöyle bir şey:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title=" Nikon 10.5mm f/2.8G ED AF DX Fisheye Nikkor Lens" src="{{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-105mmfisheye.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-105mmfisheye.jpg " Nikon 10.5mm f/2.8G ED AF DX Fisheye Nikkor Lens")
 
 Balıkgözü lens kullanmanın zor olduğunu, öyle her yiğidin harcı olmadığını defalarca duymuştum. Elime alır almaz da gerçekten layığı ile kullanmaya başlamanın biraz pratik ve sabır istediğini hemen hissettim.
 
@@ -67,75 +49,33 @@ Koskoca internette aynı yerin Sigma 10-20 ile ve Nikon 10.5 ile çekilmiş foto
 
 Bu Sigma lens ile olan:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Sigma 10-20mm lens ile (f = 10mm iken)" src="{{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-DSC_0211.JPG" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-DSC_0211.JPG "Sigma 10-20mm lens ile (f = 10mm iken)")
 
 Bu da Nikon lens ile:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Nikon 10.5mm ile" src="{{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-DSC_0210.JPG" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-DSC_0210.JPG "Nikon 10.5mm ile")
 
 Görüş açılarındaki muazzam fark ortada. Elbette görüş açısı deyince bir lensin sadece bir görüş açısından değil, düşey, yatay ve köşegen (diagonal) olmak üzere üç tip görüş açısından bahsedilebiliriz:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Yatay, düşey ve diagonal görüş açıları" src="{{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-425px-Angle_of_view.svg.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/nikon-10-5mm-fisheye-lens-425px-Angle_of_view.svg.png "Yatay, düşey ve diagonal görüş açıları")
 
 Lens ve içerisinde kullanılan optikler "dikdörtgen" olmadığı halde bizim açılarından bahsettiğimiz görüntünün daire ya da kare değil de dikdörtgen olmasının sebebi aslında doğrudan makinenin sensörünün -ya da kullanılan filmin- geometrisi ile ilgili. Dolayısıyla bir lensin görüş açısından bahsederken onun odak uzaklığı ile olduğu kadar o lensin takılı olduğu makinenin görüntü saklama işlevini yerine getiren medyasının boyutları ile de ilgilenmemiz gerekiyor. Hatta biraz düşününce görüş açısı ile odak uzaklığı arasında "ters", sensör/film boyutu ile "doğru" bir orantı olduğu sonucuna varmak da mümkün.
 
 Yukarıdaki şekle bir daha şöyle alıcı gözle bakacak olursanız (sensör boyutunu ve lensin odak uzaklığını bildiğimiz durumlarda) herhangi bir lensin bize sağlayacağı görüş açısını bulmanın aslında çok basit bir trigonometri problemi olduğunu görebilirsiniz. Hatta formülü de şöyle olur (lensin odak uzaklığı _f_, seçtiğimiz sensör uzunluğu _d_ ise):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Radyan cinsinden görüş açısı" src="http://lh6.ggpht.com/_x7Afx6WcB1c/Sn0RhIIMksI/AAAAAAAAGHk/hUfPGQdI7iw/s800/gorusacisiradyan.gif" alt="" />
-    </td>
-  </tr>
-</table>
+![](http://lh6.ggpht.com/_x7Afx6WcB1c/Sn0RhIIMksI/AAAAAAAAGHk/hUfPGQdI7iw/s800/gorusacisiradyan.gif "Radyan cinsinden görüş açısı")
 
 Yukarıda makineden çıkıp görüntünün köşelerine giden herhangi iki doğrunun arasındaki açıyı yukarıdaki bağıntı ile bulmak mümkün. Formülün yukarıdaki hali ile sonuç radyan cinsinden olacağından yaklaşık açı değerini bulmak için şu şekilde genişletebiliriz:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Derece cinsinden görüş açısı" src="http://lh3.ggpht.com/_x7Afx6WcB1c/Sn0Rgx26x7I/AAAAAAAAGHg/D2IX2R9bDFs/s800/gorusacisiderece.gif" alt="" />
-    </td>
-  </tr>
-</table>
+![](http://lh3.ggpht.com/_x7Afx6WcB1c/Sn0Rgx26x7I/AAAAAAAAGHg/D2IX2R9bDFs/s800/gorusacisiderece.gif "Derece cinsinden görüş açısı")
 
 Bu durumda uzun kenar (_x_) ve kısa kenar (_y_) uzunluğunu bildiğimiz bir sensöre sahip olan makinemize taktığımız _f_ odak uzaklığına sahip bir lensin bize sağlayacağı diagonal görüş açısını da şöyle hesaplayabiliriz:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Derece cinsinden görüş açısı" src="http://lh4.ggpht.com/_x7Afx6WcB1c/Sn0UUMGO61I/AAAAAAAAGHo/klIJK_MTM8k/s800/gorusacisidereceuzunkisa.gif" alt="" />
-    </td>
-  </tr>
-</table>
+![](http://lh4.ggpht.com/_x7Afx6WcB1c/Sn0UUMGO61I/AAAAAAAAGHo/klIJK_MTM8k/s800/gorusacisidereceuzunkisa.gif "Derece cinsinden görüş açısı")
 
 Benim [D300](http://meren.org/blog/2008/12/nikon-d300/)'üm üzerindeki sensörün kısa kenarı 15.8mm, uzun kenarı ise 23.6mm. Bu durumda Sigma 10-20mm lensimin odak uzaklığı 10mm'de iken bana sağlayacağı diagonal görüş açısı şu şekilde bulunabilir:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Nikon D300 üzerindeki Sigma 10-20mm lensin maksimum diagonal görüş açısı" src="http://lh4.ggpht.com/_x7Afx6WcB1c/Sn0VYDgiduI/AAAAAAAAGHs/ewqkr-5HfwM/s800/sigmadiagonalgorusacisi.gif" alt="" />
-    </td>
-  </tr>
-</table>
+![](http://lh4.ggpht.com/_x7Afx6WcB1c/Sn0VYDgiduI/AAAAAAAAGHs/ewqkr-5HfwM/s800/sigmadiagonalgorusacisi.gif "Nikon D300 üzerindeki Sigma 10-20mm lensin maksimum diagonal görüş açısı")
 
 Bu hesabın da sonucu 109.6 derece çıkıyor.
 

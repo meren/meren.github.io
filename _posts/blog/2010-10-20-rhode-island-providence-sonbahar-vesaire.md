@@ -59,13 +59,7 @@ Bu tür el değiştirmelerde çıkabilecek anlaşmazlıkları tahmin edersiniz. 
 
 Gidince oturup güzelce plan yaptık. Maça operasyonu hazırdı. Ayşe tatile çıksındı. Burada kendisi ile peynir yiyor, bira içiyoruz (Ayşe tatile çıkıyor):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-02-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-02-jpg-small_.jpg)
 
 * * *
 
@@ -75,65 +69,29 @@ Bu yürüyüşte deneyimlediğim şeylerden birisi New Orleans'ta geçirdiğim y
 
 Fakat [Arpat'ın bizi götürdüğü park](http://tinyurl.com/37syhu3)ta insan şöyle bir zemin üzerinde yürüyordu:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-48-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-48-jpg-small_.jpg)
 
 Yukarıdaki harita bağlantısına tıklayanlarınızın görmüş olduğu gölün etrafında yürüyecektik.
 
 O sırada Arpat düşünceli düşünceli park haritasına bakıyordu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-50-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-50-jpg-small_.jpg)
 
 Arpat'a "_tamamız di mi? başımıza bir iş gelmeyecek_" diye sorduğumda aldığım yanıt ise bir Kadir İnanır kahkahası idi (sanki bu parkta bir tokat vardı ve Serpil o tokadı yiyecekti ve biz hepimiz aslında Serpil idik):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-57-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-57-jpg-small_.jpg)
 
 Ania ile Arpat önden önden yürümeye başladılar. Aşağıdaki fotoğrafta Arpat ufka doğru kısık gözleri ile bakıyor, çok az kıpırdayan dudakları arasından sadece Ania'nın duyabileceği bir fısıltı "_Merak etme. Maça'yı nasıl kaybettiysem öyle geri alacağım, dört dörtlük bir plan yaptım_" diyordu. Belki de yani. Belki de öyle oluyordu o anda. Ya da belki de çok fiktif bir insandınız Merenbey. Teşekkürler Maçabey, ben de sizi sevdim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-60-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-60-jpg-small_.jpg)
 
 Ormanın ve Sonbahar'ın büyüsüne kapılmamak elde değildi gerçekten. Hava filan da müthişti. Nerede su birikintisi görsem kendimi ortamın bir parçasıymışım gibi hissedebileceğim fotoğraflar filan çekiyordum.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-61-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-61-jpg-small_.jpg)
 
 Yaprakların üzerinde yürümek garip bir tatmin ve mutluluk veriyor insana. En son [Smoky Mountains](http://meren.org/blog/2009/09/smoky-mountains/) gezisinde buna yakın bir şeyler hissetmiştim, fakat Sonbahar yoktu orada da. Dolayısıyla bu biraz eşsiz oldu o bakımdan.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-66-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-66-jpg-small_.jpg)
 
 Yalnız bir noktada, yürüyüş boyunca sağımızda olması gereken gölün görünürlerde olmadığını fark ettik.
 
@@ -141,93 +99,40 @@ Arpat cebinden bir harita çıkarıp bakmaya filan başladı böyle.
 
 Belli ki birazcık kaybolmuştuk fakat Arpat'ın elinde haritayı görünce "_adam bu işi biliyor beyler_", "_cCc Arpat cCc_" moduna girdik hemen. Zira bizde harita da yoktu. Hayatı "_aa mantar!_", "_aa çizgili sincap_" vurdumduymazlığında yaşıyorduk. Arpat eninde sonunda bulduracaktı bize gölü. Bize neydi. Bunca yıllık mağaracı idi, filan.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-72-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-72-jpg-small_.jpg)
 
 Arpat uzun bir incelemeden sonra "_şuradan devam ediyoruz_" dedi. Artık patika filan yoktu. Böyle ağaçların arasından filan gitmeye başladık.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-74-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-74-jpg-small_.jpg)
 
 Zaman zaman karşımıza aşılması güç engeller çıkmıyor değildi (hehe). Fakat Arpat'ın dediğinden çıkmıyor, onun önderliğinde ilerliyorduk.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-75-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-75-jpg-small_.jpg)
 
 Arada bir durup haritaya bakmak, sonra tekrar devam etmek filan tamamdı. Doğa müthişti, yapraklar, vesaire (amma takmışsınız bu yaprak olayına Merenbey. Evet evet, farkındayım, fakat pişman değilim).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-76-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-76-jpg-small_.jpg)
 
 Ümitsizliğe yer yoktu. Zira Arpat'ın yüzündeki güven dolu ifade de hepimizin yüreğine su serpiyordu (haha).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-77-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-77-jpg-small_.jpg)
 
 Neyse ki sonunda göle ulaşmayı ve yeniden nihayetinde bizi arabamıza geri götürecek bir patikanın üzerine çıkmayı başardık. Oturup biraz dinlendik filan. Bu arada ben Arpat'ın Canon'ı ile oynarken Arpat da benim makinem ile oynuyordu. O sırada aşağıdaki fotoğrafı çekmiş. Hastası oldum. Bu da böyle.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-89-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-89-jpg-small_.jpg)
 
 Bir ara çok uzun araştırmalardan sonra aldığı üç ayağı kurup klasik uzun pozlamalı fotoğraflarından birisini çekti (o sırada "_uzun pozluyor ki Maça ile görüşmemiz geciksin; faydasız çırpınışlar_" diye iç geçiriyordum ben).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-97-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-97-jpg-small_.jpg)
 
 Yukarıda çektiği fotoğraf ise bu:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-aaaa-44.jpg" border="0/" alt="" /><br /> <small>© Arpat Özgül</small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-aaaa-44.jpg)
+© Arpat Özgül
 
 Arpat'ın bu muhteşem uzun pozlamalı fotoğrafına birkaç dakika sonra bir panorama ile yanıt verdim (tıklayınca büyüğü açılacak):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a rel="lightbox" href="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-pano-2-1600px.jpg"><img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-pano-2-800px.jpg" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-pano-2-800px.jpg)]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-pano-2-1600px.jpg)
 
 Böyle şeyler işte. Neyse.
 
@@ -237,33 +142,15 @@ Yüz binlerce yıllık geçmişimizi hesaba katınca bunlardan aldığımız key
 
 Bu anlamdaki bir çeşitliliğin de doğanın bir parçası olduğu fikrini kabullenmek ne kadar zor diğer taraftan.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-112-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-112-jpg-small_.jpg)
 
 Eve dönüş yolunda Arpat hâlâ uzun pozlamaları ile ayak sürüyordu. Maça ile aramdan çekil Arpat. Kedim ile aramdan çekil. Bak beyim, sana iki çift lafım var. Koskoca adamsın. Yakışır mı sana Maça ile beni ayırmak ... ama nasıl yakışmaz ... sen değil misin öz kızına bile acım[YAŞAR USTA](http://www.youtube.com/watch?v=ZUkXwPKjYnI)! SEN DE ÇIK ARTIK KAFAMDAN 20 YIL OLDU, İNSAF! :(
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-120-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-120-jpg-small_.jpg)
 
 Arada ben de bir panorama çektim. Bu da günün benim için son fotoğrafı oldu (bu fotoğraf ile sizi tamamen beceriksizliğim yüzünden icat etmiş olduğum "_panoramik fotoğraflarda pozlama değerinin gradual değişimi tekniği_" ile tanıştırayım (daha kısa bir isim bulur bulmaz bu konuda bir yayın yapacağım (kiki))):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a rel="lightbox" href="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-pano-4-1600px.jpg"><img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-pano-4-800px.jpg" border="0/" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-pano-4-800px.jpg)]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-pano-4-1600px.jpg)
 
 * * *
 
@@ -275,13 +162,7 @@ Maça bizi bekliyordu.
 
 Benim kedim :(
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-121-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-121-jpg-small_.jpg)
 
 Çok sevdim kendisini. Fakat alıp buralara getirmeye gönlüm razı olmadı. Çünkü Arpat'ın planı işe yaramıştı işte. Maça'yı alıp götürme kararlılığımı Sonbahar ve renkleri ile yumuşatmıştı. Kendime güvenim sarsılsın diye arada kayıp bile olmuştuk parkta. Nice hain planlar Arpat bey.
 
@@ -289,12 +170,6 @@ Ama kedi benimdi yani. Orada bir pürüz yoktu. Aslı ADAR deneyimi ile bu mevzu
 
 Sessizce yapılan "_Maça'yı götürme_" çağrılarına kayıtsız kalamayıp "_peki_" dedim ben de. Hiç belli olmuyor fakat çok söz dinleyen bir insanmışsınız Merenbey. O sizin güzelliğiniz Maçacığım. İltifattan ziyade bir istihfaf olarak addetseydiniz daha yerinde olmaz mıydı Merenbeyciğim? Öyle yaptım, öyle yaptım, güzelliğiniz de oradan geliyor zaten Maçabeyciğim. Mır mır. Kedim tam bir ukâlâ ve kesinlikle hastasıyım.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-123-jpg-small_.jpg" border="0/" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/rhode-island-providence-sonbahar-vesaire-ri-123-jpg-small_.jpg)
 
 Bu da böyle bir anımdır.

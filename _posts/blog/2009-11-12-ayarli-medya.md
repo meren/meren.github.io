@@ -17,13 +17,7 @@ categories:
 
 Bu günlüğü takip edenler bir kaç hafta evvel yazdığım [Mehmet Turgut eleştirisi](http://meren.org/blog/2009/09/mehmet-turgut/)ni hatırlaycaklardır. Milliyet Gazetesi'ndeki yazının da benzer bir içeriğe sahip olduğu, kullanılan görsel materyalin benzerliğinden belli idi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/ayarli-medya-caddeeki.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/ayarli-medya-caddeeki.png)
 
 Sağ olsun, Tuba Tahça gazetenin yüksek çözünürlüklü fotoğraflarını çekip gönderince yazının kendisini de okuma fırsatım oldu. Yazı şöyle:
 
@@ -35,13 +29,7 @@ Bu konuda söylenmeye başlamadan önce Cem Mumcu'ya bir mesaj atarak bu konudak
 
 Konuya girmeden evvel tekrar döneceğim küçük bir açıklama iliştirmek istiyorum: dışarıdan bakan bir göz için benim bu konudaki rahatsızlığımın kaynağına ve bu konuyu gündeme getiriş gerekçeme dair akla gelebilecek ilk şey, Mumcu'un yazısında bana ya da [Bilir Kişi Raporu](http://bilirkisiraporu.blogspot.com/)'na bir referans vermemiş olması olabilir. İkna edici duyulmasının güç olacağının farkındayım, fakat referans verilmesi ile ilgili _bu tip_ bir kaygım yok (hatta kendi adıma konuşacak olursam her şeyin kontrolü elimde olsa idi bile bu kadar ironik bir mevzuya şahit olmayı, Milliyet Gazetesi'nin Cadde ekinden gelecek bir referans ile seve seve değişebilirdim) (ayrıca benim bu olayın tümü karşısındaki tepkimin sebebini analiz etmeme ve neden rahatsız olduğumu daha iyi anlamama yardımcı olan bakış açısını [paylaştığı](http://meren.org/blog/2009/09/mehmet-turgut/#comment-6984) için Alp Esin'e de teşekkürü borç bilirim).
 
-<br class="blank" />
-
-<p style="text-align: center;">
-  __
-</p>
-
-<br class="blank" />
+\_\_
 
 Gelinen nokta itibarı ile görünen o ki Mehmet Tugut'a, -nedenini az sonra netleştirmeye çalışacağım- bir **özür** borçluyum.
 
@@ -67,22 +55,13 @@ Eğer birileri bu yazıda yazanları okuyup kendi gazetesinde Cem Mumcu'nun Mehm
 
 Ayıbı birisi yapar, utancı döner dolaşır başkasına kalır.
 
-<div class="yorumlardan">
-  Yorumlardan:
-</div>
+Yorumlardan:
 
-<div class="yildizliyorum">
-  Hasan ÇOLAK<br /> <a href="http://meren.org/blog/2009/11/ayarli-medya/comment-page-1/#comment-7157">November 13th, 2009 at 00:49</a></p> 
-  
-  <p>
-    Aslında sanırım burada tartışılması gereken konu; toplumca nereye gittiğimiz ya da yönlendirildiğimiz.. M.Turgut ticari kaygılarla ve yeni bir kurgu, konsept üretme sancısı yaşamak istemediğinden olsa gerek -yumuşatarak- "esinlenme" adı altında değerlendirdiğimiz bu kopya işleri yapmış. Murat bey de ondan yola çıkarak aslında öznel olmayan, sadece onu örnek gösterip bu sağlıksız zihniyeti, gidişatı sorgulayan bir yazı yazmış..
-  </p>
-  
-  <p>
-    Daha sonrasında ise Cem Mumcu – aslında belki de sadece fotoğrafların içeriklerinden dolayı- bunu magazin boyutuna indirgeyen bir yazıyla ele almış (Ele almayı bırakın avucunu bile dolduramamış o ayrı). Ne orjinal kurgunun sahibi fotoğrafçıların adı var yazıda, ne de konuya ait bir değerlendirme. Mahalle dedikodusu gibi "Duydunuz mu Mehmet bu fotoğrafları turgutlamış.." deyip başka bir konuya atlamış..
-  </p>
-  
-  <p>
-    Netice itibarıyla asıl sorun şu ki, gitgide algıda ve ifadede sığlaşan bir toplum oluyoruz maalesef. Üretmek yerine kopyalamayı, araştırmak yerine kulaktan dolma konuşmayı, anlamaya çalışmak yerine duyduğu kadarıyla yetinmeyi ve düşünüp muhakeme etmek yerine her duyduğumuza inanmayı kabullendiğimiz ve hoş gördüğümüz sürece olduğumuz yerde saymamız bile başarı sayılır..
-  </p>
-</div>
+> Hasan ÇOLAK\\
+> [November 13th, 2009 at 00:49](http://meren.org/blog/2009/11/ayarli-medya/comment-page-1/#comment-7157)
+>
+> Aslında sanırım burada tartışılması gereken konu; toplumca nereye gittiğimiz ya da yönlendirildiğimiz.. M.Turgut ticari kaygılarla ve yeni bir kurgu, konsept üretme sancısı yaşamak istemediğinden olsa gerek -yumuşatarak- "esinlenme" adı altında değerlendirdiğimiz bu kopya işleri yapmış. Murat bey de ondan yola çıkarak aslında öznel olmayan, sadece onu örnek gösterip bu sağlıksız zihniyeti, gidişatı sorgulayan bir yazı yazmış..
+>
+> Daha sonrasında ise Cem Mumcu – aslında belki de sadece fotoğrafların içeriklerinden dolayı- bunu magazin boyutuna indirgeyen bir yazıyla ele almış (Ele almayı bırakın avucunu bile dolduramamış o ayrı). Ne orjinal kurgunun sahibi fotoğrafçıların adı var yazıda, ne de konuya ait bir değerlendirme. Mahalle dedikodusu gibi "Duydunuz mu Mehmet bu fotoğrafları turgutlamış.." deyip başka bir konuya atlamış..
+>
+> Netice itibarıyla asıl sorun şu ki, gitgide algıda ve ifadede sığlaşan bir toplum oluyoruz maalesef. Üretmek yerine kopyalamayı, araştırmak yerine kulaktan dolma konuşmayı, anlamaya çalışmak yerine duyduğu kadarıyla yetinmeyi ve düşünüp muhakeme etmek yerine her duyduğumuza inanmayı kabullendiğimiz ve hoş gördüğümüz sürece olduğumuz yerde saymamız bile başarı sayılır..

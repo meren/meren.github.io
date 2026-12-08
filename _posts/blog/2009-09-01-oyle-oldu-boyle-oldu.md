@@ -18,13 +18,7 @@ Son zamanlarda pek ilgilenemedim caanım günlüğüm ile. Bu hafta sonu Duygu i
 
 Geçen süreçte gerçekleşen ve size bahsetmek istediğim bir kaç hadise var. Öncelikle "[In the Neighborhood of French Quarter](http://meren.org/2009/08/in-the-neighborhood-of-french-quarter/)" serisini yavaş yavaş genişletiyorum; öyle hiç fotoğraf çekmiyor filan değilim yani. Sadece yazı yazacak fırsatı bulamıyorum. Yazı yazma arzumun belirli bir eşiğin üzerine çıkamamasında [FriendFeed](http://friendfeed.com/meren)'in de payı yok değil bu arada, benim bir suçum yok. Bana inanmalısınız.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/oyle-oldu-boyle-oldu-16.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/oyle-oldu-boyle-oldu-16.jpg)
 
 Evet.
 
@@ -36,18 +30,16 @@ Bu bağlantı da bizi bahsetmek istediğim diğer bir şeye götürüyor: [The D
 
 Dergi deyince aklıma geldi, yine lafın dergilerden açıldığı bir günlük girdimin altında [bizans](http://bizantin.blogspot.com/) (Sümer Omay) bir kaç dergi önermişti, onların bağlantılarını da yeniden yazayım, belki göz atmak istersiniz:
 
-> Çok güzel dergiler çıkıyor, bazılarının kapaklarını çerçeveletip duvara asmak istiyorum (<a rel="nofollow" href="http://www.lacan.com/covers2.htm">http://www.lacan.com/covers2.htm</a> veya <a rel="nofollow" href="http://www.foto8.com/home/content/blogcategory/20/171/%29">http://www.foto8.com/home/content/blogcategory/20/171/</a>)
-> 
+> Çok güzel dergiler çıkıyor, bazılarının kapaklarını çerçeveletip duvara asmak istiyorum (<http://www.lacan.com/covers2.htm> veya [http://www.foto8.com/home/content/blogcategory/20/171/](http://www.foto8.com/home/content/blogcategory/20/171/%29))
+>
 > (...)
-> 
-> Bir de çok beğendiğim OjodePez var: <a rel="nofollow" href="http://www.ojodepez.org/cgi/php/index.php?lg=en">http://www.ojodepez.org/cgi/php/index.php?lg=en</a>
-> 
-> Imago'yu unutmayayım, dolu dolu bir dergi: <a rel="nofollow" href="http://www.fotofo.sk/imago/">http://www.fotofo.sk/imago/</a>
-> 
-> Exit dergisi (bir keresinde Nazif Topçuoğlu'nun bir işini kapak yapmıştı): <a rel="nofollow" href="http://www.exitmedia.net/prueba/eng/index.php">http://www.exitmedia.net/prueba/eng/index.php</a>
+>
+> Bir de çok beğendiğim OjodePez var: <http://www.ojodepez.org/cgi/php/index.php?lg=en>
+>
+> Imago'yu unutmayayım, dolu dolu bir dergi: <http://www.fotofo.sk/imago/>
+>
+> Exit dergisi (bir keresinde Nazif Topçuoğlu'nun bir işini kapak yapmıştı): <http://www.exitmedia.net/prueba/eng/index.php>
 
 Hadi bakalım.
-
-<br class="blank" />
 
 _* Bu arada "fotoşapta sivilceleri yok etmek" yazdım ya, Google'da sivilce-fotoğraf arayan buraya gelecek şimdi. Fotoshop ile fotoğraflarını sivilcelerden arındırmak için yanıp tutuşan sevgili arkadaşlarım, inanmayacaksınız ama sizin için böyle bir kaynak var mıdır diye aradım, şaşkınlık içerisindeyim ama gerçekten de varmış: <http://www.youtube.com/watch?v=RgBzjaTjAHo>._

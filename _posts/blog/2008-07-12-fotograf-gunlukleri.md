@@ -14,13 +14,7 @@ categories:
 ---
 Bir süredir fotoğraf ile ilgili günlükleri bir arada toplamak gibi bir gayem vardı. Biraz vakit ayırıp [fotograf-gunlukleri.com](http://fotograf-gunlukleri.com) isimli bir siteyi hayata geçirdim. Bu sitenin temelinde basit olarak kendisinden takip etmesi istenmiş olan kişilerin günlüklerini düzenli olarak kontrol eden, yeni bir günlük girdisi olduğunda ana sayfasını bu girdi ile güncelleyen bir uygulama mevcut.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-gunlukleri-fotogunlukleri.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-gunlukleri-fotogunlukleri.jpg)
 
 Bir çok yazarı tek bir siteye toplayıp onları yazmaya ikna etmeye çalışmak yerine bir çok yazarı takip edip onların yazdıklarını bir araya getiren bir site hazırlamak hem daha az zahmetli, hem uzun vadede daha verimli, yazarların siteye karşı bir sorumluluğu olmadığı için de daha uzun ömürlü olacağına inanıyordum. Zamanla göreceğiz.
 

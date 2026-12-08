@@ -20,33 +20,15 @@ Bu gün Şükran Günü idi. Bu "_gün_", ertesinde insanların deliler gibi al�
 
 Eric giller bu evde yaşıyorlardı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Eric's place" src="{{ site.baseurl }}/images/sukran-gunu-Thanksgiving-01.jpg" alt="Yet Another New Orleans House.." />
-    </td>
-  </tr>
-</table>
+![Yet Another New Orleans House..]({{ site.baseurl }}/images/sukran-gunu-Thanksgiving-01.jpg "Eric's place")
 
 Eric ve babası böyle görünen insanlardı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sukran-gunu-Thanksgiving-03.jpg" alt="Thanksgiving" />
-    </td>
-  </tr>
-</table>
+![Thanksgiving]({{ site.baseurl }}/images/sukran-gunu-Thanksgiving-03.jpg)
 
 Yemeğimizi bize bu masada yedirdiler:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sukran-gunu-Thanksgiving-02.jpg" alt="Thanksgiving" />
-    </td>
-  </tr>
-</table>
+![Thanksgiving]({{ site.baseurl }}/images/sukran-gunu-Thanksgiving-02.jpg)
 
 Klasik bir New Orleans evinde sıradışı bir Amerikan ailesi ile yemek yemek pek keyifli idi. Öyle ki 11:30'da geldiğimiz bu evden 18:00 civarında ayrıldık.
 

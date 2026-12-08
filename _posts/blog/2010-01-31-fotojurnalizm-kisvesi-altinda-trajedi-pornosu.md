@@ -19,13 +19,8 @@ tags:
 ---
 Haiti depreminin ardından medyanın bu olayı ele alışına dair o kadar çok şey birikti ki kafamda bu konudaki düşüncelerimi yazmak ve bu mevzuyu kendimce bağlamak istedim. Yazı rahatsız edici iki adet fotoğraf içeriyor, baştan uyarayım.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotojurnalizm-kisvesi-altinda-trajedi-pornosu-haiti.jpg" alt="" /><br /> © <a href="http://www.bearguerra.com/">Roberto Bear Guerra</a> (bu çalışmanın da içinde olduğu video haber yazının sonunda)
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotojurnalizm-kisvesi-altinda-trajedi-pornosu-haiti.jpg)
+© [Roberto Bear Guerra](http://www.bearguerra.com/) (bu çalışmanın da içinde olduğu video haber yazının sonunda)
 
 Susan Sontag, yaşadığı en korkunç görsel deneyimin 12 yaşında iken Nazi kamplarında öldürülmüş ve toplu mezarlara doldurulmakta olan insanların fotoğraflarını görmek olduğunu söylüyordu bir yerde. Bir röportajında mevzu bundan açıldığı zaman tanık olduğu görüntülerin ardından yaşadığı kişisel deneyimi "_bir şeyler öldü, bir şeyler ise halâ ağlıyor_" sözleri ile niteliyordu. Sontag'dan bu mevzu ile ilgili düşüncelerine dair bir alıntı:
 
@@ -67,17 +62,7 @@ Batı kültürü olan biten her şeyi stereotiplere uydurup, üstüne de sembol 
 
 Fabienne Cherisma'nın da (aşağıdaki fotoğraflar) Neda'nın Haiti'de depremin ardından çıkan tatsızlıkları sembolize eden bir kan kardeşi olması an meselesi olabilir. Birçok yerde rastladım bu fotoğrafa. Kendisi yıkılmış iş yerlerinden bir şeyler kapmaya çalışan kalabalığın içinde polis tarafından vurulmuş 15 yaşında bir genç, şans eseri olay mahallinde fotoğrafçılar da varmış, Fabienne'in babası cesedi kucaklayıp götürene kadar fotoğraflarını çekmişler:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="right">
-      <img src="{{ site.baseurl }}/images/fotojurnalizm-kisvesi-altinda-trajedi-pornosu-fabienne-02.png" alt="" />
-    </td>
-    
-    <td align="left">
-      <img src="{{ site.baseurl }}/images/fotojurnalizm-kisvesi-altinda-trajedi-pornosu-fabienne-01.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotojurnalizm-kisvesi-altinda-trajedi-pornosu-fabienne-02.png) ![]({{ site.baseurl }}/images/fotojurnalizm-kisvesi-altinda-trajedi-pornosu-fabienne-01.png)
 
 Dediğim gibi, bu fotoğrafı daha önce de görmüştüm, fakat bu gün severek takip ettiğim günlüklerden birisinin yazarı olan [Pete Brook](http://prisonphotography.wordpress.com/)'un iki farklı fotoğrafçı tarafından kısa bir süre içerisinde çekilmiş olan bu iki fotoğraftaki farka dikkat çektiği bir yazısına rastladım. Dikkat ederseniz ikinci fotoğrafta* Fabienne'in vücudu çevrilmiş. Belli ki birilerinin gönlü o çiçekli tablonun görünmemesine razı olmamış..
 
@@ -96,7 +81,5 @@ Tüm bunlar olurken Bear Guerra ve [Ruxandra Guidi](http://ruxandraguidi.com/)'n
 Video Haiti'deki hayata dair çarpıcı fotoğraflarla aslında depremden önce de bir afet içinde yaşamakta olan Haiti'yi göstermenin yanında Haiti'nin deprem sonrasında toparlanmasının neden neredeyse imkânsız olduğunu da gösteriyor:
 
 Aslında ödevini yapmayan fotojurnalizm değildi belli ki.. Tıkanıklık başka bir yerdeydi..
-
-<br class="blank" /><br class="blank" />
 
 * _Küçük bir not: Yazıya gelen yorumlardan birisinde birinci fotoğrafın ikinci, ikinci fotoğrafın ise ilk çekilen fotoğraf olduğu söylenmiş. Ben de başta öyle sanmıştım, fakat kan izlerine bakınca ikinci fotoğrafın birinci fotoğraftan önce çekilmiş olmasının imkansız olduğu anlaşılabilir._

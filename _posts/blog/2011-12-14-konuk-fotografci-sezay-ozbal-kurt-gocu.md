@@ -67,33 +67,18 @@ Yazının kalan kısmını Özbal'ın hatırına fotoğraflara bakıp metinleri 
 
 Delk'i biraz araştırınca Kuzey Irak'ta Türkiye sınırına epey yakın olan Duhok civarında görevli bir albay olduğunu öğrendim. Göç sonrası bölgenin güvenliğini sağlamakla görevli Birleşmiş Milletler askeri tugaylarından birisinin başında imiş. Hatta o dönemden kalma gazete haberlerinde olan bitene dair açıklamalarına [rastlamak](http://tinyurl.com/co8r2jk) mümkün. Tek bir fotoğraf ile belgelenen detayların her biri üzerinde saatler harcamaya değer.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-01.jpg" alt="" border="0" /><br /> <br class="break" />01, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-01.jpg)
+01, © Sezay Özbal
 
 Saddam'ın güçleri tarafından evleri başlarına yıkılan insanların manzarası. Kalıp yıkıma şahit olanların çaresizliği de en azından göçenler kadar iç karartıcı görünüyor. Fakat yaşadığı toprakları terk etmek zorunda kalmanın sıkıntısı, geride kalanların sıkıntısından biraz daha ağır olabilir.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-02.jpg" alt="" border="0" /><br class="break" />02, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-02.jpg)
+02, © Sezay Özbal
 
 Zap Suyu Köprüsü, kâh traktörlerin ve kamyonların arkasında, kâh yürüyerek gerçekleşen göçün önemli dar boğazlarından birisi olmuş. Kalabalık bir insan grubunu taşıyamayacak durumda olan tehlikeli köprüyü ancak beşerli-onarlı gruplar halinde geçmek mümkün olduğundan Özbal'ın fotoğrafının ana temasını bekleyen insanların oluşturduğu büyük kuyruk teşkil ediyor.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-03.jpg" alt="" border="0" /><br class="break" />03, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-03.jpg)
+03, © Sezay Özbal
 
 Fakat bekleyişin ve yığılmanın vardığı asıl nokta yukarıdaki fotoğraftan sadece birkaç saat sonra çekilmiş olan aşağıdaki fotoğrafla ortaya çıkıyor.
 
@@ -101,53 +86,28 @@ Bu kadar kalabalık topluluklara bakarken insan o kalabalığı meydana getiren 
 
 Halbuki o yuvarlanıverilen küsuratlar hayatta olsalar da hayatta olmamak ne demek bi' anlatsalar.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-10.jpg" alt="" border="0" /><br class="break" />04, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-10.jpg)
+04, © Sezay Özbal
 
 Bu yazı üzerinde çalışırken göç esnasında sınırları geçenlerin en büyük problemlerinden birisinin de kara mayınları olduğunu şaşırarak öğrendim. Göç esnasında mayınlar yüzünden çok can kaybı yaşanmış. Özbal'ın fotoğrafı topraktan patlamadan çıkarılmış kara mayınlarının yanından yürümekte olan insanları belgeliyor.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-04.jpg" alt="" border="0" /><br class="break" />05, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-04.jpg)
+05, © Sezay Özbal
 
 İnsanların çadır kurup kamp yaptıkları alanlardan birisi. Battaniye ile, çarşaf ile kurulmuş çadırlar.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-05.jpg" alt="" border="0" /><br class="break" />06, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-05.jpg)
+06, © Sezay Özbal
 
 Ne kadar sağlıklı olduğu renginden tahmin edilebilecek bir su birikintisinin çevresine doluşmuş kadınlar sudan istifade ediyorlar. Kimisi çamaşır yıkıyor, kimisi bulaşık. Özbal e-postasında sol alt köşede bağırsak temizleyen kadına dikkat çekmiş. Temiz su sıkıntısı bakteriyel enfeksiyonların özellikle çocuklar arasında yayılmasına ve her gün onlarca çocuğun dizanteri yüzünden hayatını kaybetmesine neden olmuş..
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-07.jpg" alt="" border="0" /><br class="break" />07, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-07.jpg)
+07, © Sezay Özbal
 
 Aşağıdaki çocuğun giydiği kazak bu trajedinin aslında ne kadar yakın bir geçmişe ait olduğunu hatırlattı bana. Aşağı yukarı 10 yaşında olduğunu tahmin ettiğim bu çocuk neden bir parçası olduğu hakkında muhtemelen hiçbir elle tutulur fikir üretemediği bu keşmekeş içinde hayatta kalma mücadelesi verirken, benim bu anlardaki en önemli problemim Ankara'daki sıcak evimde sevmediğim bir yemeğin pişiyor olması ihtimali filan idi büyük olasılıkla. Eğer hayatta ise, aşağıdaki kardeşim ile dertlerimizin bugün de çok farklı olduğunu tahmin ediyorum. Bambaşka hayatlar yaşamış olmamız ikimizin de suçu değilken, onun açıkça bir özrü hak ediyor olması ve fakat bu tip haksızlıkların telafisi ile ilgilenen hiçbir merci olmadığı gerçeği bu evrenin kabullenmesi güç bir fenomeni.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-08.jpg" alt="" border="0" /><br class="break" />08, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-08.jpg)
+08, © Sezay Özbal
 
 Aşağıdaki fotoğrafta yer alan her bir yüz ayrı bir karamsarlığın ifadesini taşıyor. Daha genç yaşlarımda şu an çok utandığım bir konformizm ile zor yaşam koşulları içerisindeki insanların neden çok çocuk sahibi olduğunu sorguladığım, suçu biraz da o insanlarda aramaya çalıştığım günler oldu. Yaşlandıkça görüşlerim değişti, fakat utancım baki.
 
@@ -157,23 +117,13 @@ Hasbelkader dünyanın savaşlar ve açlığın kol gezmediği bir köşesinde, 
 
 Fakirliğin ve çaresizliğin kol gezdiği coğrafyalarda nüfus artışının daha hızlı olmasına anlam veremiyorsanız, belki siz de olaya bu açıdan bakmayı denemelisiniz.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-09.jpg" alt="" border="0" /><br class="break" />09, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-09.jpg)
+09, © Sezay Özbal
 
 Yardım malzemeleri taşıyan bir kamyonun etrafına doluşmuş insanlar. Yine kalabalık.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-13.jpg" alt="" border="0" /><br class="break" />10, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-13.jpg)
+10, © Sezay Özbal
 
 Aşağıdaki fotoğraf Özbal'ın dijital ortama aktararak bana gönderdiği fotoğraflar arasında beni en çok etkileyen fotoğraflardan birisi oldu.
 
@@ -181,13 +131,8 @@ Bu koşullar içinde yaşam mücadelesi veren, kış ve çamur içinde yalın ay
 
 Ne olursa olsun insan canlısını o kadar da küçümsememek lazım işte.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-12.jpg" alt="" border="0" /><br class="break" />11, © Sezay Özbal
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/konuk-fotografci-sezay-ozbal-kurt-gocu-12.jpg)
+11, © Sezay Özbal
 
 * * *
 

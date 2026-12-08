@@ -59,7 +59,7 @@ Bu yaşıma geldim, hâlâ arada bir düşünüyor, madem benim için bu kadar e
 
 Anlayacağınız, benim için sizlerden fotoğraf makinesi istememin, sizlerin de bana "_hayır_" dememiş olmasının beni bu kadar derinden etkilemesinin bir tarihçesi var. Bu işe girişirken hiç hesap etmemiştim, fakat dediğim gibi, insan yolculuğu boyunca kendisi ve diğerleri ile ilgili en enteresan cevaplara hep en beklenmedik yerlerde denk geliyor. Mevzu ile ilgisi yok, ve bir Reebok Pump değil, fakat fotoğraf makinem ne kadar cici görün diye koyuyorum, bu Woods Hole'daki eviminin önünde Sonbahar:
 
-<img class="aligncenter size-full wp-image-2980" alt="d610-test-1" src="{{ site.baseurl }}/images/merenin-tesekkurleri-d610-test-1.jpg" width="900" />
+![d610-test-1]({{ site.baseurl }}/images/merenin-tesekkurleri-d610-test-1.jpg)
 
 * * *
 
@@ -83,10 +83,10 @@ Yaz kızım. Bir. Mithat Çalışal. Ankara Eryaman'da komşumuzdu Mithat amca. 
 
 Bu yolun bir tarafı:
 
-<img class="aligncenter size-full wp-image-2983" alt="d610-test-3" src="{{ site.baseurl }}/images/merenin-tesekkurleri-d610-test-3.jpg" width="900" />
+![d610-test-3]({{ site.baseurl }}/images/merenin-tesekkurleri-d610-test-3.jpg)
 
 Bu da diğer tarafı:
 
-<img class="aligncenter size-full wp-image-2981" alt="d610-test-2" src="{{ site.baseurl }}/images/merenin-tesekkurleri-d610-test-2.jpg" width="900" />
+![d610-test-2]({{ site.baseurl }}/images/merenin-tesekkurleri-d610-test-2.jpg)
 
 Böyle.

@@ -21,7 +21,7 @@ categories:
 ---
 Hayvanat bahçelerini oldum olası sevmedim.
 
-<img style="margin: 0pt 10px 10px 0pt; float: left;" src="{{ site.baseurl }}/images/audobon-zoo-fl-799581.jpg" border="0" alt="" />
+![]({{ site.baseurl }}/images/audobon-zoo-fl-799581.jpg)
 
 Aklı başında herhangi bir kimsenin de, -bu güne kadar yapmamış dahi olsa- üzerinde biraz düşündüğünde sevebilecek bir şey bulabileceğini zannetmiyorum.
 

@@ -14,17 +14,8 @@ categories:
 ---
 Buluşma işleri hep çok karışıktı. Telefonu kapattıktan sonra aldığı talimatlar doğrultusunda işlek olmayan caddenin sol tarafında durup arabasının dörtlülerini yaktı. Arkadaşı birazdan gelecek, kucaklaşıp eski günlerden konuşacaklardı. _Ya konuşacak bir şey bulamazsak? Ya adam sıkılırsa?_ Yaz kızım: "_Hayat işte böyle stresli bekleyişlerin arasına sıkışıp kalmıştı_".
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kalsiyum-potasyum-ve-cesitli-mineraller-brick.jpg" alt="" border="0" /><br /> 
-      
-      <center>
-        <em>Kalsiyum, potasyum ve çeşitli mineraller.</em>
-      </center>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kalsiyum-potasyum-ve-cesitli-mineraller-brick.jpg)
+_Kalsiyum, potasyum ve çeşitli mineraller._
 
 Belki gelişini uzaktan görürüm ümidi ile arabadan indi. Kaldırımda etrafa bakınmaya başladı. İn-cin top oynuyor. _Madem yürümeyecektiniz ne diye bu kadar kaldırım yaptınız arkadaşım?_ Hiç yani. _Bunu da yazayım mı?_ Yazma bunu. Ya da yaz hadi. Bu kadar yazdık, bunu mu sakınacağız.
 
@@ -42,27 +33,26 @@ Direğin etrafında istikrarla dönerken göz ucuyla arabanın kapısının aç�
 
 __Dönmeyi durdurdu. Direkten aşağı inmeden bir işyeri sahibi ciddiyetine bürünüp artık yanına gelmiş olan kadına ilgi ile sordu:
 
-<p style="padding-left: 30px;">
-  <em>– Merhaba. Nasıl yardımcı olabilirim size?</em><br /> <em> – Bilmem. Ne satıyorsun?</em>
-</p>
+> _– Merhaba. Nasıl yardımcı olabilirim size?_\\
+> _– Bilmem. Ne satıyorsun?_
 
 Yüzündeki işyeri sahibi ciddiyeti yerini bir uyuşturucu satıcısının ihtiyatı ve karanlığına bıraktı. Gözlerini kısarak cevap verdi:
 
-<p style="padding-left: 30px;">
-  <em>– Ruhumu satıyorum.</em>
-</p>
+> _– Ruhumu satıyorum._
 
 Ruhunu satıyormuş. Kadın kendisinde yarım metre yukarıdan bakan adamı taklit etti, gözlerini kısıp aynı ihtiyatla sordu:
 
-<p style="padding-left: 30px;">
-  <em>– Ne kadar istiyorsun ruhun için?<br /> </em><em>– Fiyatın pek önemi yok.</em>
-</p>
+> _– Ne kadar istiyorsun ruhun için?_\\
+> _– Fiyatın pek önemi yok._
 
 Fiyatın gerçekten bir önemi yoktu. Ama karşılığında bir şey istemeyince de insanlar kıymet bilmiyordu işte. Yine de bir fiyat biçmek istemedi. Kendisinin de karşılığında ne istemenin makul olacağına dair pek fikri yoktu zaten. Genel olarak bilgili bir insan olsa da cahilliği hep önemli hususlar etrafında yoğunlaşmıştı.
 
-<p style="padding-left: 30px;">
-  <em>– Evvela bir deneme süreci olsun.</em><br /> <em> – Hm.</em><br /> <em> – Sahiplik işlerine şimdi başlayalım, memnun kalıp tutmaya karar verdiğiniz taktirde borcunuzu uygun gördüğünüz bir şekilde ödersiniz. Olur mu?</em><br /> <em> – Tamam. Anlaştık.</em><br /> <em> – Yani bir uyum problemi filan olursa şimdi ödemeyi iade etme külfeti filan olm...</em><br /> <em> – Tabi tabi.</em>
-</p>
+> _– Evvela bir deneme süreci olsun._\\
+> _– Hm._\\
+> _– Sahiplik işlerine şimdi başlayalım, memnun kalıp tutmaya karar verdiğiniz taktirde borcunuzu uygun gördüğünüz bir şekilde ödersiniz. Olur mu?_\\
+> _– Tamam. Anlaştık._\\
+> _– Yani bir uyum problemi filan olursa şimdi ödemeyi iade etme külfeti filan olm..._\\
+> _– Tabi tabi._
 
 Bir şey daha söyleyip bu anın büyüsünü bozmak istemedi. Gözlerini kadından ayırıp kaldırım çizgilerinin buluştuğu uzak köşeye doğru çevirdiğinde bakışları bu kez kendilerine doğru yürümekte olan eski dostunun bakışları ile buluştu. _Bazen. Hayat. Ne kadar. Sevimli._ Yalnız aynen böyle yaz kızım bunu. Aralara nokta koy ki bir solukta okunacak beyhude bir klişe sanmasınlar. Hayat bazen öyle gerçekten. Ama şımarmadan, sakince karşılamak lazım.
 
@@ -71,17 +61,17 @@ Bir şey daha söyleyip bu anın büyüsünü bozmak istemedi. Gözlerini kadın
 _2 gün sonra._
 
 > İnsanlar "haftasonun nasıldı" diye sordular. Ne desem olmayacaktı. Utancımdan "eh işte" dedim. Kimi zaman mutluluk ile utanç arasındaki çizgi ne kadar da inceliyor.
-> 
+>
 > Yollardaydım.
-> 
+>
 > Harika insanlarla karşılaştım. Yeni ve eski.
-> 
+>
 > 3 gece harika birisinin yanında uykuya daldım. 3 güne aynı kişinin yanında uyandım.
-> 
+>
 > Hayat eksiksiz idi. Ben o hayatı yaşadım. Ve ruhumu sattım.
 
 > Yazdıklarını tekrar tekrar okudum.
-> 
+>
 > Kelimeleri istediğim şekilde bir araya getiremiyorum, beni affet.
 
 * * *
@@ -96,6 +86,4 @@ Titreyen alevlere bakarken yabancı diyarlardan gelen bilge düşünceler belird
 
 Buluşma işleri hep çok karışıktı. _Ya beni camın önünde görürse? Ya bu adamın benden başka yapacak işi yok mu derse?_ Yaz kızım: "_Hayat işte böyle stresli bekleyişlerin arasına sıkışıp kalmıştı_". _Bunu zaten yazmıştık efendim_. Çok iyi etmişiz, isabet olmuş. Panikle koltuğa oturdu. Bilgisayarını kucağına aldı. _Bilgisayar dünyası_. Vazgeçti. Panikle ayağa kalktı. Pencereden baktı. _Park ediyor._ Dışarı çıktı. Evin kapısı usulca kapanırken kadın da kamyonetinin kapısını kapatıyordu. Birbirlerine doğru yürüdüler. Yeterince yaklaştıklarında kadın durup elinde tuttuğu kırmızı tuğlayı takdim etti:
 
-<p style="padding-left: 30px;">
-  <em>– Borcum.</em>
-</p>
+> _– Borcum._

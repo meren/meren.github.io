@@ -32,25 +32,13 @@ Artık yola çıkmadan önce kendimi telkin edip ne yapmak istediğimi düşün�
 
 Chicago'ya giderken de aklımda bir fotoğraf projesi vardı. Toplum buna henüz hazır olmadığı için bu yazı ile paylaşmayacağım, bir başka sefere erteliyorum şimdilik.. Gündelik fotoğraflardan kastım da şöyle cici fotoğraflar:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1348.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1348.jpg)
 
 Mesela yukarıdaki fotoğrafta daha önce [couchsurfing](http://www.couchsurfing.org/) ile evimize bir hafta misafir olan ve bizi kendisine hasta eden Una isimli arkadaşımız ile [Millennium Park](http://en.wikipedia.org/wiki/Millennium_Park)'tayız (Duygu ile Una'nın arka tarafta neden "_çak dostum!_" moduna girdiklerini ise gerçekten bilmiyorum).
 
 Işığı yakaladığım yerde de hiç acımayıp, çatır çutur çektim üzerinize afiyet (5 günlük ziyaret boyunca 207 fotoğraf çekmişim):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1320.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1320.jpg)
 
 Gündelik fotoğraflar çekmenin de bir hazzı var en nihayetinde. Her yemekte de Ali Nazik yenilmez ki. Hem Ali Nazik'in tadını çıkaran öncesinde ve sonrasında yenilen makarnalar, pilavlar değilse nedir.
 
@@ -60,13 +48,7 @@ Chicago gezisi Duygu'nun ayrıntılı planları sayesinde dolu dolu geçti. Kend
 
 Çağdaş Fotoğraf Müzesi'nin beni heyecanlandırmasının en önemli sebebi kendimi bu müzenin uzman olduğu konuda çok yetersiz hissetmem. Ne yazık ki çağdaş sanatı (contemporary art) pek takip edemiyorum ve fotoğraf da bundan payını alıyor. Öyle günlük fotoğraflar çekmek, kendimce bir şeyler yapmak filan güzel de dünyada neler olduğunu da bilmeli insan. Bir ton fotojurnalist, bir o kadar da güzel sanatlarda nam salmış fotoğrafçı ile karşılaşıyorum, fakat yeni yetişen nesil içerisindeki güçlü isimler hakkında hiç bir fikrim yok..
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1733.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1733.jpg)
 
 [MoCP](http://www.mocp.org/) 1984 yılından beri faaliyet gösteren bir müzeymiş ve çok meşhur isimlerden ziyade kariyerinin ortalarında olan, sivrilen isimlerin eserlerini sergilemeyi tercih ediyormuş.
 
@@ -80,33 +62,15 @@ Ayrıca Shanghai, henüz fazla uzaklaşılmamış olan komünizm ile geç gelen 
 
 Örneğin aşağıdaki çalışma [Isidro Blasco](http://www.isidroblasco.com/)'ya ait. Kendisi mimari ve fotoğrafçılık ile algının ve gözlemin, fiziksel deneyime öykünen temalarını irdeleyen üç boyutlu eserler hazırlayan birisi. Aşağıdaki eseri de bir çok fotoğrafın ahşap bir iskelet üzerine oturtulması yoluyla hazırlamış. Etrafından dolaşıp üçüncü boyutu deneyimleyebiliyordunuz filan.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1726.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1726.jpg)
 
 Aşağıdaki sergideki fotoğrafların altta olanları Xu Xixian'a, üstteklieri ise Xu Jianrong'a ait. 70'li-80'li yıllarda fotoğraflar çeken babanın yıllar sonra fotoğrafların çekildiği mekânlara giderek şehrin aynı perspektiften, günce portrelerini çeken oğlu. Fotoğraflar şehrin yapısının ne kadar değiştiğini gösteriyor. Son derece sıradan bir fikir aslında. Fakat rastlantı eseri sosyal ve mimari açıdan kıymetli bir kıyas olmuş. Pek etkilendiğimi söyleyemeyeceğim (bu arada bu eleştiri yazma hadisesi insanı bir anda "_şu karşıdaki dağları da ben yarattım bu arada, saygılar_" ruh haline sokuvermiyor mu, hastasıyım).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1727.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1727.jpg)
 
 Aşağıdaki fotoğraf da çok çok başarılı idi. [Zhou Xiaohu](http://www.photography-now.com/artists/K14946.html)'ya ait. Eser tamamen dijital olarak inşa edilmiş bir eser (uzunluğu 5 metre civarında idi). Xiaohu çeşitli fotoğrafları dijital olarak birleştirmek sureti ile eski ve çağdaş mimarinin farkını belirginleştirmiş. Fotoğraf, geleneksel olanı yutmak üzere olan büyük şehrin yemeğinden bir lokmayı ağzına götürürken resmedildiği bir suç üstü komplosu fotoğrafı gibi olmuş. Hadise gerçekten olup bitmekte olan bir hadise, sadece Xiaohu, kurgusu ile soyutlamaya yeni bir kat çıkmış. İşin güzel tarafı ise bu eserin "_fotoğraf_" olarak anılması ve fotoğraf müzesinde çatır çatır sergileniyor olması. Kapak bu, döner dolaşır, hak edeni bulur.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1729.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1729.jpg)
 
 Aşağıdaki fotoğraf [Yang Fudong](http://www.g1expo.com/artists.php?id=34)'a ait. _The First Intellectual_ ("ilk entelektüel"), takım elbiseler içinde, elinde bir tuğla tutuyor.
 
@@ -118,23 +82,11 @@ Slavoj Žižek can sıkıcı derecede mantıklı bir çözümleme sonucunda "_re
 
 Yang Fudong ablanın diğer fotoğrafları da çok güçlü.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1731.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1731.jpg)
 
 Aşağıdaki sergi Zhang Qing'e ait. Sağ taraftaki monitörler, bir evin içerisine yerleştirilmiş kameralar ile kaydedilmiş videoları oynatıyorlardı. Soldaki fotoğraflar ise bu videolardan yakalanmış görüntüler. Videoda küçücük bir evin içerisinde bam-güm futbol oynayan 6 kişiyi izliyorsunuz. Yatak odasından mutfağa girdiklerinde oradaki monitörlerin birisinden diğerine geçiyorlar. Çok hızlı ve plansız gelişen şehirlerin yaşam kalitesini sekteye uğratan en büyük sonuçlarından birisi de parklar ve spor tesislerinin _daha verimli işlerde_ değerlendirilmesi... Kibrit kutusu gibi evleri ile 500 kişiyi barındırabilecek iki tane apartman kompleksini barındırabilecek bir arsayı basketbol sahası yapmak elbette kimsenin işine gelmiyor. Shanghai'daki durumun da pek farklı olmadığı o kırılgan ev içerisinde topa büyük bir nefretle vuran gençlerin anlamsız ciddiyetinden anlaşılıyordu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1732.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1732.jpg)
 
 Çağdaş Fotoğraf Müzesi beni bir kaç noktada şaşırttı, fakat genel olarak tatmin etti. Tüm açık fikirliliğime rağmen ortaya konulan eserlerin çeşitliliği karşısında [fotoğrafın ne olduğuna dair kafamda oturttuğum tanım](http://meren.org/blog/fotografi-anlamak/#htoc5)ı yeniden gözden geçirme ihtiyacı hissettim. Onların açık görüşlülüğünü kıskandım, kendi dar görüşlülüğüm konusunda hayrete düştüm. İnsan bu hayatta her gün yeni bir şey öğreniyor.
 
@@ -142,10 +94,4 @@ Aşağıdaki sergi Zhang Qing'e ait. Sağ taraftaki monitörler, bir evin içeri
 
 Chicago'nun geri kalanından ise çok keyif aldık. Havası ile Ankara'ya, sayfiye şehri hissi İzmir'e, güzelliği ile İstanbul'a benzeyen bir değişik şehirmiş.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1785.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/chicago-ve-cagdas-fotograf-muzesi-chicago-trip-1785.jpg)

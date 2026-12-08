@@ -49,116 +49,46 @@ Evet. Kısa bir süredir modellerle çalışmaya başladım. "Model" derken her 
 
 Bu tür çekimlerde hava şartlarının, çekimin kaçta yapıldığının, kullanılan lensin filan çok fazla önemi var. Elsa ile çalıştığımız gün hava kapalı idi. Hava kapalı iken bulutlar gökyüzünü kocaman bir softbox'a çeviriyor ve ortalığı nereye gideceğini şaşırmış olan fotonların sebep olduğu yumuşak bir ışık kaplıyor. Elimde ise bu tip ışık koşullarında çok başarılı olduğunu söyleyemeyeceğim Nikon 85mm f/1.4 vardı, fakat iyi idare ettiğimi düşünüyorum ("_Eh, lens süper tabi, maymun bile çeker onunla, ya biz ne yapalım?_" demeyin. İyi fotoğraflar çekmek için pahalı ekipmanlara sahip olunması gerekliliği, duymaktan ve ima ediyor gibi olmaktan en çok rahatsız olduğum şehir efsanelerinden birisi. Eğer şuradaki fotoğraflara bakıp yazıyı okursanız ne demek istediğimi anlayacağınızı tahmin ediyorum: <http://meren.org/blog/2009/11/dogal-isikta-caz/>. "Ekipmanım yok ki" diye kendinizi kandırmayın, alın fotoğraf makinenizi çıkın dışarıya, olacak iş değil (o elim kazadan sonra böyle aniden sinirlenen bir insan oldum, mazur görün)).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-elsa-07.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-elsa-07.jpg)
 
 Çocukluğumdan beri hayalini kurduğum türden bir fotoğraf çekmek de o güne nasipmiş (evet, benim çocukluğum babamın "şirketin yaptığı inşaatları çekmek için" aldığı ve bu yüzden çok çok önemli olan bu yüzden de bana hiç dokundurtmadığı Canon AE-1 fotoğraf makinesine bakıp fotoğraf hayalleri kurarak geçti, fırsatını yakaladıkça çekiyorum):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-elsa-04.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-elsa-04.jpg)
 
 Diğerlerinden farklı olarak bu fotoğraf 24-70 f/2.8 ile çekilmişti, aradaki farkı hemen görebileceğinizi tahmin ediyorum (iyi ya da kötü bir fark değil de, farklı bir fark, kontrast, renk, her şey bir anda değişiyor):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-elsa-08.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-elsa-08.jpg)
 
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-elsa-01.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-elsa-01.jpg)
 
 Hepsinin ötesinde, Elsa ile çalışmak yapabileceğim en iyi başlangıç idi sanırım. Zira kendisi elbise tasarımcısı olduğu için etrafında bir çok model var. Elsa'nın fotoğraflarını görenler "bunları kim çektiyse ben de onunla çalışmak istiyorum" diye bağlantı bilgilerimi almaya başlamışlar ondan. Ben de böylece "kızların teklif ettiği" bir noktada buluverdim kendimi.
 
 İlk isim beni sadece fotoğraf çekerken değil bana arkadan bir kamyon çarparken de görme şerefine nail olacak olan Jamie idi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-1.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-1.jpg)
 
 French Quarter'da yaptık çekimlerin hepsini. Işık koşulları rezaletti açıkçası. Saat ikide başladığımız için tepede olan, ama kış olduğu için tepede de olamayan böyle sokakların içindeymişcesine ortalıkta gezen, çok yüksek kontrastlar yaratan yüzsüz bir güneşimiz vardı.
 
 Bu işe başlamadan önce TFP usulü çekimlerde çalıştığım modele 10 fotoğraftan fazla fotoğraf vermemeye karar vermiştim (TFP: Time for Photography/Time for Prints, basit olarak bir para alışverişinin olmadığı, fotoğrafçının istediği fotoğrafları çektiği, modelin istediği fotoğraflara sahip olduğu keyifli çalışma şekli). Zaten ben olsa olsa 1, bilemedin 2 tanesini daha sonra kullanacak kadar beğenecektim, benim o kadar beğenmediğim fotoğrafların da elden ele dolaşması fikri hoşuma gitmiyordu (10 tane sınırını da bu yüzden koymuştum). Fakat Jamie'ye göndermek için hazırladığım seçkiyi 27 fotoğraftan daha fazla daraltamadım. "_Bu fotoğrafların benim ismim ile orada burada dolaşmasında bir sakınca yok_" dedim resmen.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-9.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-9.jpg)
 
 Bir noktada kötü olan ışık koşulları ile kaçamak dövüşmek yerine yumruklarımı konuşturmaya, ters ışığı çok seven birisi olarak bu durumu lehime çevirmekte karar verdim (o elim kaza sonrası böyle cesur bir insan oldum):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-14.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-14.jpg)
 
-Bu fotoğrafı çok beğenmiştim:<br class="blank" />
+Bu fotoğrafı çok beğenmiştim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-20.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-20.jpg)
 
-Jamie fotoğrafları gördükten sonra yazdığı e-postasında "_daha önce hiç bu kadar 'ben' olan fotoğraflarım olmamıştı_" demiş. Çok sevindim önce, sonra "_iyi de bunun tamamı benim marifetim değil ki_" dedim. Kızcağızın önünde trafik kazası geçirince aramızdaki bütün sosyal bariyerler kalktı tabi, rahat rahat kendisi olabildi.<br class="blank" />
+Jamie fotoğrafları gördükten sonra yazdığı e-postasında "_daha önce hiç bu kadar 'ben' olan fotoğraflarım olmamıştı_" demiş. Çok sevindim önce, sonra "_iyi de bunun tamamı benim marifetim değil ki_" dedim. Kızcağızın önünde trafik kazası geçirince aramızdaki bütün sosyal bariyerler kalktı tabi, rahat rahat kendisi olabildi.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-21.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-21.jpg)
 
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-18.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-Jamie-18.jpg)
 
 Her seferinde bu kadar şanslı olmayabilirim elbette fakat küçükken hayalini kurduğum fotoğrafları çekmeye çalışma çalışmalarım devam edecek.
 
 Bu arada bu da bana çarpan arkadaş ve kamyonu (kapanışı tuzlu yapayım da kendinize gelin dedim):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-amca.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/trafik-kazasi-gecirip-modellerle-calismak-amca.jpg)

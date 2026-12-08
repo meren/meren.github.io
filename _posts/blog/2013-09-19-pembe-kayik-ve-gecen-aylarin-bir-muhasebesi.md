@@ -60,7 +60,7 @@ Buna paralel bir diğer gelişme de 2 yıldır doktora sonrası araştırmacı o
 
 Bu da yeni ofisim:
 
-<img class="aligncenter size-full wp-image-2920" alt="," src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-yeni-ofis.jpg" width="900" />
+![,]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-yeni-ofis.jpg)
 
 Eğer biyoenformatik, makine öğrenimi ya da hesapsal biyoloji alanlarında çalışan ve mikrobiyal ekoloji alanında deneyim sahibi olmak için ücretli izne filan çıkmayı düşünen bir bilim insanı iseniz, masanın sol tarafını sizin gibi ziyaretçiler otursun diye hususi olarak boş bırakıyorum; haberiniz olsun.
 
@@ -80,7 +80,7 @@ Yukarıdaki videoda dikkat ettiyseniz kayık orası burası yıpranmış mavi bi
 
 Eğer bu kayığı suya indireceksem, ilk etapta bu boyayı temizlemem ve kayığı efendi gibi sıfırdan boyamam gerekiyordu. Birgün işten kaytarıp teknenin başına geçtim ve 8-9 saat çalıştıktan sonra yukarıdaki videoda gördüğünüz arkadaşı aşağıdaki hale getirdim:
 
-<img class="aligncenter size-full wp-image-2896" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-01.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-01.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-01-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-01.jpg)
 
 Bana olanlar da tam olarak bundan sonra oldu.
 
@@ -98,7 +98,7 @@ Madalyamı lütfen posta ile gönderin.
 
 Ben eve gitmeye hazırlanırken, Lois de kayığın üzerini (çok uzun süre boyunca açılmayacağını bilmeksizin) komando desenli, çirkin bir müşamba ile örtüyordu.
 
-<img class="aligncenter size-full wp-image-2897" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-02.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-02.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-02-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-02.jpg)
 
 Eve doğru araba sürerken yola sis çökmeye başladı. Sisin aslında yola değil, gözlerime çöktüğünü ise arabanın kadranının da sisli olduğunu fark edince idrak ettim. Kâbus böyle başladı işte. Eve vardığımda ateşim epey yükselmiş, üstüne epey tatsız bir öksürük rutinine bağlamıştım bile. Anoush ise aynen Yellowstone'daki bakteriyel enfeksiyon maceramda olduğu gibi beni hastanelere taşıyordu. _Tarih ne kadar da tekerrürden ibaretmişti_. Sonraki birkaç günü çok iyi hatırlamıyorum üzerinize afiyet.
 
@@ -118,19 +118,19 @@ Tekrar kayık üzerinde çalışabilir hissettiğimde aradan bir buçuk aya yak�
 
 Velhasılı kayığı pembeye boyadım. Bence çok da güzel oldu. Hawai'i'deki pirefösere kapak olsun.
 
-<img class="aligncenter size-full wp-image-2898" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-04.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-04.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-04-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-04.jpg)
 
 Şimdi MBL'in kenarındaki Eel Pond'da diğer kayıklarla beraber takılıyor. Kendisini görmemek mimkin değil.
 
-<img class="aligncenter size-full wp-image-2899" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-05.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-05.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-05-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-05.jpg)
 
 İç kısmı ahşabın ömrünü uzatmak adına yağlarla işlendiği için katran karası olan, dışı ise sosyal tabulara meydan okumak için cart pembe olan kayığımız ile Woods Hole çevresindeki adalara korsan çıkartmalar yapıyor, akşam güneşinin tadını çıkarıyoruz.
 
-<img class="aligncenter size-full wp-image-2911" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-10.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-10.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-10-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-10.jpg)
 
 Gördüğünüz gibi sapasağlamım.
 
-<img class="aligncenter size-full wp-image-2901" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-11.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-11.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-11-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-11.jpg)
 
 * * *
 
@@ -146,34 +146,32 @@ Gitmek isteyip de gitmediğim yerler o kadar çok ki. Hemen aciliyet sırasına 
 
 Cumartesi sabahı Anoush ile beraber arabaya atladığımız gibi Lois ve tayfasının demirlediği koya doğru sürmeye başladık. Zenginleri ile ünlü oluşu yüzünden adını hep ekşi bir yüz ifadesi ile andığım Chatham'da gün dünyanın dört bir yanındaki çilelere nispet huzurla doğuyordu.
 
-<img class="aligncenter size-full wp-image-2902" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-14.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-14.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-14-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-14.jpg)
 
 Vardığımızda Lois giller Chatham koyunun tenha bir yerine demir atmış, tekneleri birbirine bağlamıştı bile. Ortak arkadaşımız Victor teknesi ile gelip bizi otoparkın kenarındaki iskeleden alıp olay mahaline götürdü.
 
-<img class="aligncenter size-full wp-image-2905" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-27.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-27.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-27-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-27.jpg)
 
 Tüm günü kâh o Victor'un, kâh Lois'in yelkenlisi üzerinde sohbet ederek filan geçirdik.
 
-<img class="aligncenter size-full wp-image-2904" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-24.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-24.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-24-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-24.jpg)
 
 Akşam yemeğinden sonra 6 erişkin Victor'ın yelkenlisinin küçük kokpitindeki bir masanın çevresinde sessiz sedasız oturuyorduk. Muhtemelen diğerleri de benim gibi sakin sakin sallanan yelkenliden işi artık iyice yüzsüzlüğe vurmuş dolunayı seyrediyordu.
 
-<img class="aligncenter size-full wp-image-2910" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-61.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-61.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-61-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-61.jpg)
 
 Ertesi gün Lois giller bizi tekrar iskeleye bırakıp, sabahın ilk ışıkları ile Woods Hole'a doğru yelken açacaklardı.
 
 Erkenden uyanıp dışarı çıktığımda muhtemelen bu güne kadar gördüğüm en kızıl gün doğumu ile karşılaştım. [Haritada bakınca](http://goo.gl/maps/P19Vh) Chatham'ın doğusunda Atlantik Okyanusu dışında hiçbir şey yok. Muhtemelen gündoğumunun bu kadar heybetli olmasının sırrı bu idi. Bilemiyorum.
 
-<img class="aligncenter size-full wp-image-2906" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-38.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-38.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-38-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-38.jpg)
 
 Victor'ın yelkenlisi olay mahallinden yavaş yavaş uzaklaşırken aşağıdaki fotoğrafı çektim (daha yüksek çözünürlüklüsü [burada]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-NlxpYEu.jpg)).
 
-<img class="aligncenter size-full wp-image-2907" alt="" src="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-39.jpg" srcset="{{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-39.jpg 900w, {{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-39-300x168.jpg 300w" sizes="(max-width: 900px) 100vw, 900px" />
+![]({{ site.baseurl }}/images/pembe-kayik-ve-gecen-aylarin-bir-muhasebesi-chatham-39.jpg)
 
 * * *
 
 _Amerikalara fotojurnalist olsun diye gönderdik, adam kartpostal fotoğrafçısı oldu çıktı._ Evet. Eski günlerimden pek eser kalmadı. Günlüğe de, fotoğrafa da yavaş yavaş döneceğim.
 
 Hatta aklımda bir yaprak analojisi var, ama onu da sonraki yazıya bırakıyorum.
-
-<p class="blank">

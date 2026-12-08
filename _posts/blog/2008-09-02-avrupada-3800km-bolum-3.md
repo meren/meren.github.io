@@ -45,13 +45,7 @@ Hikaye kısmını geçip biraz Barcelona'dan bahsetmek istiyorum. Barcelona orad
 
 Tüm seyahat boyunca beni en çok etkileyen hadise de Barcelona'da gerçekleşti. Duygu yolculuk boyunca Barcelona konusu açıldıkça bir mimardan konuşmaya, hararetli hararetli bir şeyler anlatmaya başlıyordu. Ben ise büyük bir cahillikle ismini hiç duymadığım bu kişinin içerisinde geçtiği konuşmaları büyük bir ilgisizlik ile kulak arkası ediyordum. Her neyse, gelişimizin ertesi gününde sonunda Duygu'nun Barcelona'da görmeyi çok istediği ve bu mimara ait olan bir _eserine_ doğru yola çıkmıştık (kendisi benim de çok etikeleneceğimi düşünse de ben pek oralı değildim, garip bir şımarıklık ile yaşanan ve görülen onca şeyden sonra o kadar da etkileneceğim bir şey görmeyi beklemiyordum açıkçası). Yolun büyük bir kısmını yürüdükten sonra daha fazla yorulmamak adına metroya bindik. Bir kaç durak sonra indik ve metro çıkışının merdivenlerinden bir caddeye çktık. Duygu heyecanla arkamda kalan bir tarafı işaret ederek "_işte orada_" dedi. Arkamı döndüğümde Antoni Gaudi'nin yarım kalmış olan eseri Sagrada Familia tüm haşmeti ile karşımda idi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Sagrada Familia" src="{{ site.baseurl }}/images/avrupada-3800km-bolum-3-euro1DSC_9783.JPG.jpg" alt="Sagrada Familia" />
-    </td>
-  </tr>
-</table>
+![Sagrada Familia]({{ site.baseurl }}/images/avrupada-3800km-bolum-3-euro1DSC_9783.JPG.jpg "Sagrada Familia")
 
 Daha önce adını duymadığım Antoni Gaudi'nin hiç bir fotoğrafına rastlamadığım bu eserinin karşısında neler yaşadığımı tam olarak anlatmam pek mümkün değil. Öte yandan Sagrada Familia'nın karşısında dururken size hissettirdiklerini, kendisinin neye benzediğini fotoğraf ile filan anlatmak da mümkün değil ne yazık ki. Gidip görmek, karşısında dikilmek lazım. Barcelona'yı Barcelona yapan şeylerin en başında Gaudi'nin geldiğini duymuştum daha önce, şimdi bunun ne demek olduğunu anladım ve tamamen katılıyorum. Gaudi'nin -mimar olmayan bir kişi için bu kadar da büyüleyici olmayan- diğer eserlerini, trajik ölümünü, Barcelona üzerindeki etkisini ve Sagrada Familia'nın hikayesini araştırma işini size bırakıyorum (dayanamadım, Gaudi hakkında yazılan Türkçe metinler arasından fena olmayan bir tanesini sizin için aradım buldum, [burada](http://www.fikiratolyesi.com/2008/06/08/antoni-gaudi/) kendisi). Her neyse. Sagrada Familia şoku ile ilk kez cahilliğin mutluluk getirdiğini pratik olarak deneyimlemiş oldum bu arada.
 

@@ -25,40 +25,16 @@ Bu gün uyandığımda bu günün aslında kendimi standartlardan sıkılmış b
 
 Fotoğraflar üzerinde nerede ise hiç bir müdahale yok (Nikon D300'ün süper Siyah/Beyaz kipi sağ olsun). "_Peki ışığı nasıl bu şekilde ayarlayabildin_" diye sormayı planlıyorsanız önce durun ve biraz düşünün bakalım ;) Sizin için bir kaç tane seçtim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sinemaskop-pontchartrain-03-03.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sinemaskop-pontchartrain-03-03.jpg)
 
 * * *
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sinemaskop-pontchartrain-02-02.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sinemaskop-pontchartrain-02-02.jpg)
 
 * * *
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sinemaskop-pontchartrain-08-08.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sinemaskop-pontchartrain-08-08.jpg)
 
 Duygu'nun daha sonradan bakınca çok beğendiğim bir fotoğrafı da bu seri içerisinde kendine yer buldu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sinemaskop-pontchartrain-09-09.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sinemaskop-pontchartrain-09-09.jpg)

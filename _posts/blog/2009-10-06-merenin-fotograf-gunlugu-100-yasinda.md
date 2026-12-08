@@ -59,12 +59,6 @@ Bir adet herkesin okumasını dilediğim **yazı**:
 
 Yazıları okurken beni nasıl hatırlamanızı istediğim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-gunlugu-100-yasinda-meren.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/merenin-fotograf-gunlugu-100-yasinda-meren.jpg)
 
 (_SB-900 flash sahibi oldum da, onun havasını atıyorum ;) bir kaç gün sonra "beni böyle hatırlamasalar çok daha iyi olurmuş aslında" diye düşünerek bu fotoğrafı değiştirebilirim_).

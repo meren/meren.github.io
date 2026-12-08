@@ -25,9 +25,7 @@ tags:
 ---
 Eğer mevzuya doğa gözlüklerimiz ile bakacak olursak Dünya gezegeninin tarihi boyunca geçirdiği en keyifsiz dönemlerinden birisine şahitlik ediyor olabiliriz. Şehirleşme, muazzam boyutlardaki karbon emisyonun rol oynadığı düşünülen ani iklim değişiklikleri, yok olmakta olan ormanlar, nesli tükenmekte olan hayvanlar, madenler, hidroelektrik santraller... Bildiğimiz anlamdaki doğal yaşamın çanına ot, gözümüzün önünde tıkanıyor.
 
-<p style="padding: 10px; padding-left: 40px; margin-top: 30px; margin-bottom: 30px; border-bottom: 1px solid #DDDDDD; border-top: 1px solid #DDDDDD;">
-  <em>Not: Bu yazıdaki nihai amacım sizleri Evren Özesen'in, hidroelektrik santral inşaatına direniş gösteren yöre halkını olay yerinde ziyaret edip fotoğraflayarak hazırladığı günlüğüne yönlendirmek. Eğer vaktiniz dar ise burada yazanlar yerine Özesen'in günlüğünde yazanları okumanızı tercih ederim açıkçası. Günlük <a href="http://yuvarlakcayhesnobeti.blogspot.com/">burada</a>.</em>
-</p>
+> _Not: Bu yazıdaki nihai amacım sizleri Evren Özesen'in, hidroelektrik santral inşaatına direniş gösteren yöre halkını olay yerinde ziyaret edip fotoğraflayarak hazırladığı günlüğüne yönlendirmek. Eğer vaktiniz dar ise burada yazanlar yerine Özesen'in günlüğünde yazanları okumanızı tercih ederim açıkçası. Günlük [burada](http://yuvarlakcayhesnobeti.blogspot.com/)._
 
 Bu yıkımın makul bir zaman içerisinde durmasını ummak pek mantıklı gelmiyor.
 
@@ -49,13 +47,7 @@ Deriner Barajı ile Artvin'in sesi kesildi. Yusufeli ve Barhal'da ise sesini gü
 
 Bu gün yaşanmakta olan bir hadiseden, Muğla'nın Köyceğiz İlçesi'nin Yuvarlakçay'ındaki hidroelektrik santral direnişinden bahsetmek istiyorum (bahsedeyim ki sonra henüz duymamış olanlarınızın yıllar sonra "_duymamıştık biz_" demeye yüzü kalmasın).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/hidroelektrik-santrallere-dur-demeyi-ogrenmek-evren_akfen_defol.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/hidroelektrik-santrallere-dur-demeyi-ogrenmek-evren_akfen_defol.jpg)
 
 Yuvarlakçay'ın köylüsü ile AKFEN arasında bir çekişme var. Evren Özesen Yuvarlakçay'a gidip hidroelektrik santral inşaatını durdurmaya çalışan halk ile vakit geçirmiş. Çektiği fotoğraflar ile direnen köylünün duruşunu açtığı bir günlükten kamuoyuna ulaştırmaya çalışıyor. Özesen'i [TEKEL direnişi belgeseli](../2010/02/konuk-fotografci-emre-ozesen-tekel-iscileri-ve-direnis/)ndeki muhteşem çalışmalarından hatırlayabilirsiniz. Bir fotoğrafçı olarak TEKEL direnişi karşısında takındığı tavrın bir rastlantı olmadığını göstermiş olduğunu düşünüyor ve kendisine buradan teşekkür etmek istiyorum.
 

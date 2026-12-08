@@ -45,13 +45,7 @@ Tekerlekli sandalye tam 27 numaralı koltukların hizasından geçerken Betsy bi
 
 Betsy'nin yanından geçerken göz göze geldiği ve David'e benzettiği kişi bendim sevgili okur. Bu satırları yazan, bu günlüğün sahibi olan, Betsy uçağı terk ettikten sonraki 4 saat boyunca onun yüzünden "_oturduğunuz sürece emniyet kemerinizi takınız_" yazısını izleyecek olan ben.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-1.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-1.jpg)
 
 Betsy ile göz göze geldiğimiz o kısa zaman diliminde onun aklından geçenler bunlardı. Bense Betsy'nin okuyamadığı yüz ifademin ardında aslında ona şunları söylüyordum: "_Merak etme, Amanda David'in kıçına tekmeyi bastıktan sonra David ile tekrar birleşeceksiniz. Safkan bir geri zekalılık ile neden olduğun bu olayı ilişkinizi kutsayan bir kudret-i ilahi olarak değerlendirip Hawaii'de evlenme planları dahi yapacaksınız. Fakat Hawaii'ye gidemeyip bunun yerine Starkville, Mississippi'de evleneceksiniz. David Amanda'yı hiç unutamayacak. Sen de David'in sana yaptığını. Kaltak Betsy. Geçmiş olsun_".
 
@@ -65,13 +59,7 @@ Başka koşullarda kalkışmayı aklımın ucundan bile geçirmeyeceğim bu seya
 
 Kendisine Betsy ismini uygun gördüğüm ve üç gün önce ameliyat olmasına rağmen uçağa binmekte sakınca görmeyen sarışın, kıvırcık saçlı, iri bir abla yüzünden Hawaii'ye 10 saat kadar geç vardığım için, Hawaii macerasına konferans alanına gitmek yerine hava limanında uyuklayarak başlamıştım (zira beni asıl gitmek istediğim ada olan Big Island'a götürecek olan uçağı kaçırmıştım ve sonraki uçağın kalkmasına saatler vardı).
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-6.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-6.jpg)
 
 Belki de Betsy'ye o kadar kızmamalıydım. Belki de her şeyin arkasında hayatımın teması haline gelmiş olan Meren Faktörü illeti vardı. Zira giderken 10 saat gecikmeli sona eren seyahatimin dönüşü daha da beter oldu. Farklı uçuşlarım farklı nedenlerle ertelendi. Toplam 33 saate tekabül eden gecikmeler nedeni ile dönüş yolculuğum 42 saat sürdü. "_Meğer burası benim evimmiş_" diyerek hava limanlarında yaşamaya başlayan bir derbeder olmama ramak kaldı. Vesaire.
 
@@ -81,23 +69,11 @@ Merak eden deliler için dönüş yolculuğunun ayrıntılarının bir kısmı [
 
 Konferans Big Island'ın Kona isimli şehrinin yakınlarındaki ökküzler gibi pahalı bir [otel](http://www.fairmont.com/orchid)de idi. Bir gecelik oda ücreti $500-$3500 arasında değişen, buna kahvaltının filan dahil olmadığı bir otel bu böyle. İçinde geçirdiğim her dakikadan tiksindim açıkçası. Ben otostop çeken, çadırda kalan, arabada uyuyan gillerden geliyorum. Dilerim hayatımın hiçbir döneminde böyle saçma bir otelde harcamakta sakınca görmeyeceğim kadar para kazanmam. Bilimsel bir konferans için neden burayı tercih ettiklerini bilmiyorum, oradayken organizatörlere sormak da gelmedi açıkçası aklıma. Plajı yüzündendir belki.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-20.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-20.jpg)
 
 Ya da belki konferans salonu çok güzel diyedir.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-pano-3-800px.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-pano-3-800px.jpg)
 
 Bilemiyorum.
 
@@ -113,13 +89,7 @@ Bu böyle.
 
 Saçma bir otelin, bilgisayar bilimleri ve biyoloji nehirlerinin karıştığı bir delta halini almış konferans salonunda hiç dışarı çıkmadan 4 gün geçirip oturumları takip etmiş olan Meren kişisi konferansın son günü, otelden dışarı çıkıp sahilde yürümeye başlar ve bu müthiş gezegenin neredeyse hiçbir karşılık beklemeden vaat ettiği güzelliklerle karşılaşır.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-40.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-40.jpg)
 
 İnanın bilseydim konuşmamı yaptıktan sonra bir dakika bile durmazdım o konferans salonunda. Neyse.
 
@@ -127,39 +97,15 @@ Saçma bir otelin, bilgisayar bilimleri ve biyoloji nehirlerinin karıştığı 
 
 Hawaii'nin en güzel taraflarından birisi sahil şeridinin kamuya ait olması. Yani adayı boydan boya sahil şeridinden yürüyebiliyorsunuz ve kimse size "burası benim arazim" diyemiyor. Ben de bunu fırsat bilip sahil şeridinden yürüdüm biraz. Gerçekten çok leziz idi (ayrıca kamp yapılabilecek yerler olduğunu da keşfettim).
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-34.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-34.jpg)
 
 Ben deniz/okyanus/havuz/plaj seven bir insan değilim. Fakat oralara kadar gidip de suya girmezsem kesin kafamı kıracak birileri çıkar diyerek şöyle bir güzellik yaptım kendime:
 
-<table width="100%" border="0" cellpadding="5">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-35.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-35.jpg)
 
-<table width="100%" border="0" cellpadding="5">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-37.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-37.jpg)
 
-<table width="100%" border="0" cellpadding="5">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-39.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-39.jpg)
 
 Fazlası zarar :)
 
@@ -167,13 +113,7 @@ Fazlası zarar :)
 
 Konferansta Jannis isimli Alman bir kardeşimiz ile tanıştım. Paris'te INRIA'da doktora öğrencisiymiş. Konferansa yalnız başına ve benim gibi _NIH sponsorluğunda_ gelmiş.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-48.jpg" alt="" border="0/" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/big-island-hawaii-birinci-kisim-betsynin-hikayesi-hawaii-48.jpg)
 
 "_Araba kiralayıp ada içerisinde rasgele oraya buraya gitmeyi düşünüyorum, gelmek ister misin?_" dedim. "_Olur_" dedi.
 

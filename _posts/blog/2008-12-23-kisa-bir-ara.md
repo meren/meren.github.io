@@ -14,13 +14,7 @@ categories:
 ---
 15-20 gün boyunca buralarda görünmeyeceğim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kisa-bir-ara-snow-5-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kisa-bir-ara-snow-5-small.jpg)
 
 Siz bu arada <http://www.fotograf-gunlukleri.com> adresindeki günlüklere ilgi göstermeye devam edebilirsiniz.
 

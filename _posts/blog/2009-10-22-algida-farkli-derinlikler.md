@@ -18,40 +18,10 @@ tags:
 ---
 Bu sefer yazı yok..
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/algida-farkli-derinlikler-01-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/algida-farkli-derinlikler-01-small.jpg)
 
-<br class="blank" />
+![]({{ site.baseurl }}/images/algida-farkli-derinlikler-02-small.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/algida-farkli-derinlikler-02-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/algida-farkli-derinlikler-03-small.jpg)
 
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/algida-farkli-derinlikler-03-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/algida-farkli-derinlikler-04-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/algida-farkli-derinlikler-04-small.jpg)

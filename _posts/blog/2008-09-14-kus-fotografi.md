@@ -15,10 +15,4 @@ categories:
 ---
 Eğer "_ah, [Leica M8](http://en.wikipedia.org/wiki/Leica_M8) çıkmış, meren'e hemen bir tane hediye alalım_" filan derseniz diye söylemek istedim: lütfen zahmet etmeyin ama eğer illa ki alacaksanız da Leica M3'ü M8'e tercih ederim. Çok naziksiniz, çok teşekkürler.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="12/07, New York" src="{{ site.baseurl }}/images/kus-fotografi-The_Bird__by_evreniz.jpg" alt="gang" />
-    </td>
-  </tr>
-</table>
+![gang]({{ site.baseurl }}/images/kus-fotografi-The_Bird__by_evreniz.jpg "12/07, New York")

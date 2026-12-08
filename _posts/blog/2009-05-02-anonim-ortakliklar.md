@@ -28,108 +28,54 @@ Herkesin benim gibi hissetmesini beklemiyor olsam da ben fotoğraflarımın bir 
 
 Mesela fotoğraf gidiyor, bir edebiyat sitesindeki yazıya materyal oluyor:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/anonim-ortakliklar-ehk.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/anonim-ortakliklar-ehk.png)
 
 Benim çekmeye ve paylaşmaya değer gördüğüm bir fotoğrafı gören birisinin onu bambaşka bir bağlamda değerlendirip kullandığına şahit olmak çok keyifli. Tabi keşke insanlar haber verse, en azından gidip dolaylı olarak bir parçası olduğum bu yeni ürünü görsem diyorum. Fakat insanlar fotoğrafları kim bilir nerelerden buluyorlar, ya da belki Internet konusundaki deneyimsizlikleri onları orijinal sahibine ulaşmaktan alıkoyuyor. Fotoğrafın üzerine e-posta adresi isim yazmayı başka sebeplerle hoş bulmuyorum, EXIF içerisinde e-posta adresim var, fakat insanların EXIF'in ne olduğunu bilmelerini beklemek anlamsız.
 
 Ayrıca çok nadir de olsa [Oğuz Dinç](http://www.oguzdinc.com/) gibi haber verenler de çıkıyor, üstüne bir de fotoğrafını [misler gibi bir hikaye](http://oykulerimle.blogspot.com/2009/04/cift.html)nin tamamlayıcı öğesi olarak görünce insan, daha da bir seviniyor:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/anonim-ortakliklar-lie.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/anonim-ortakliklar-lie.png)
 
 Bazen aşağıdaki gibi çalışmalara bakıp "_acaba bu çalışmanın sahibi fotoğrafı bulduktan sonra mı bu şiiri yazmış, yoksa şiiri yazdıktan sonra mı fotoğraf aramaya başlamış_" diye merak ediyorum:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/anonim-ortakliklar-ehk2.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/anonim-ortakliklar-ehk2.png)
 
 Ya da birisinin bir fotoğrafımı "hayırlı" bir takım amaçların görsel tamamlayıcısı olarak değerlendirdiğine şahit oluyorum (böylesine canım feda, "bize şöyle bir fotoğraf lazım, çeker misin" deseler çıkar çekerim, o derece anlamlı buluyor ve seviniyorum):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/anonim-ortakliklar-me.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/anonim-ortakliklar-me.png)
 
 Ya da mesela gidiyor aynı fotoğraf, "komiklik, şakalar" [oluyor](http://icanhascheezburger.com/2009/02/26/funny-pictures-photo-result-fanks/) (zaten [lolcats](http://icanhascheezburger.com/)'in ailecek hastasıyız, bir gün ana sayfasında bu fotoğrafı görünce o kadar hoşuma gitti ki altında "_kaynağı bilinmiyor_" demesi umurumda bile olmadı açıkçası):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/anonim-ortakliklar-me2.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/anonim-ortakliklar-me2.png)
 
 Ya da bir başka fotoğraf birisinin profil fotoğrafı oluyor. Şimdi bu kişi gelip bana "fotoğrafını profil fotoğrafı yapabilir miyim?" mi desin? Ya da bir copyright ibaresi koyayım üzerine başka bir fotoğraf mı arasın? Mesela bir fotoğraf onu bu kadar beğenen birisinin değilse kimindir, bilemiyorum (öyle gibi görünse de forum mesajının fotoğraf ile ilgisi yok bu arada :) başka bir kişiyi tebrik ediyor, başka bir şey için harika olmuş diyor):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/anonim-ortakliklar-soph.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/anonim-ortakliklar-soph.png)
 
 Ya da dünyanın başka bir yerinde insanların günlüklerine paylaştıklarına rastlıyorum, altında da anlamadığım muhabbetler dönmüş oluyor (fakat "art" diye imlemiş, bundan güzel hediye olabilir mi, ismimi yazmış yazmamış ne fark eder):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/anonim-ortakliklar-te.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/anonim-ortakliklar-te.png)
 
 Ya da bir fotoğraf gidiyor Çekçe, yalnızlık üzerine bir şiiri tamamlıyor, yine isim yok, bağlantı yok, ama dediğim gibi, afiyet olsun:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/anonim-ortakliklar-ymi.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/anonim-ortakliklar-ymi.png)
 
 Yukarıdakilere benzer bir diğer örnek olan ve bu yazıyı yazmamın asıl sebebi de aşağıda:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/anonim-ortakliklar-ehk3.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/anonim-ortakliklar-ehk3.jpg)
 
 Geçen gün [Anıl Eraslan](http://midiyez.blogspot.com/) bana "_Beşiktaş'ta bir sergin var!_" konulu bir e-posta attı. Olay şu: misafir kaldığı evde Internet bağlantısı ile ilgili bir takım problemler yaşayınca yakınlardaki bir Internet kafeye gitmiş kendisi. Kafenin bir duvarında 30x40 boyutlarında basılmış bir fotoğrafımı görmüş ve şaşkınlıkla kasadaki amcamıza gitmiş, e-postası şöyle devam ediyordu:
 
 > Gidip sordum, "bu fotoğrafı nereden aldınız" diye.
-> 
+>
 > – Valla işte bütün bu resimler internette dolaşıyo, Google'dan resim yazıp arayıp buluyosun
-> 
+>
 > – Peki bu fotoğrafçının haberi var mı?
-> 
+>
 > – Yok da biz nereden bilelim kime ait olduğunu, her yerde geziyo bu fotoğraflar. Geçen bi arkadaşın msn resmi olarak bile görmüştüm.
-> 
+>
 > – O zaman size ben söyleyim kim olduğunu, en azından ismini yazın.
-> 
+>
 > dedim ve siteni gösterdim.
 
 Sonra da ekliyordu:

@@ -20,13 +20,7 @@ Efendim, bu serinin [1](http://www.meren.org/blog/2008/08/avrupada-3800km-bolum-
 
 Barcelona'dan çıktıktan sonraki ilk hedefimiz Valencia. Valencia'ya vardığımızda hakkında değişik kaynaklardan bir çok hırsızlık hikayesi dinlediğimiz için korkudan arabaları ücretli otoparka park ediyor ve kendimizi şehrin sokaklarına vuruyoruz. "Valencia da ne kadar sıradan bir şehirmiş kardeşim" diyerek sıkılma belirtileri göstermeye başlamamız pek sürmüyor, o kadar şımarmışız ki artık hiç bir şey bizi etkileyemiyor kolay kolay. Ama Valencia da hakikaten biraz sıradan (hatta şehri biraz dolaştıktan sonra "bizim futbolcular gelip bu şehri gezseler bir daha hayatta Valencia'ya yenilmezler" dediğimi hatırlıyorum, fisbaldan ne kadar anladığımı da böylece itiraf etmiş olayım bari). Ben de bu sıradan şehrin muazzam katedrali önünde bir ekip fotoğrafı patlatıyorum hemen (ne zaman sıkılsam insanları çekiyorum zaten):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Zyariz, Salih, Myvzın, Cansın, Düygü" src="{{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro1DSC_9863.JPG.jpg" alt="gang" />
-    </td>
-  </tr>
-</table>
+![gang]({{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro1DSC_9863.JPG.jpg "Zyariz, Salih, Myvzın, Cansın, Düygü")
 
 Valencia'da bir marketten karnımızı doyurup yeterince vakit geçirdiğimize karar verdikten sonra şehirden çıkıyor ve daha önce gitmeyi kararlaştırdığımız (daha önce dediğim de bir kaç saat önce filan) kamp yerine doğru yola koyuluyoruz (en azından biz ona doğru yola koyulduğumuzu sanıyoruz). Tam 4 saat boyunca kamp yeri arıyoruz. Kendisini bulduğumuzda ise dolu olduğunu öğreniyoruz filan. Neyse ki Olivia dolaylarında, başka bir kamp yerinde çadırlarımızı kurup Sangria'larımızı içip gece karanlığında denize bile girdikten sonra leziz bir uyku çekiyoruz da ertesi sabah yola "boyun devrilsin Valencia" hisleri ile devam etmiyoruz. Bir sonraki hedefimiz Granada. Şanlı Granada.
 
@@ -34,13 +28,7 @@ Granada'ya 20:00 dolaylarında varıyor ve şehrin göbeğindeki kamp yerine var
 
 Granada tarihte çok önemli bir yere sahip olan bir şehir. 400 yıl boyunca Avrupa'ya korku salan Emevilerin İspanya'daki en son kalesi, İslami mimarinin en dehşet ve en heybetli yapısı olan Elhamra kalesi de bu şehirde. Görmek farz. Fakat biletleri çok erken almak gerekiyor, biz tatil boyunca spontane ilerlediğimiz ve anlık planlarla hareket ettiğimiz için biletimiz filan yok tabi (Internet'ten bakınca 10 gün sonrasına filan bilet bulabiliyoruz ancak). Yine de kaleye gidiyoruz, haliyle giremiyoruz içeriye (hehe). Ben "ama biz Türk'üz bak" filan diyorum, sökmüyor. Bu Avrupalıların Türklere yaptığı kaçıncı haksızlık oluyor, bilemiyorum. Bu beklendik hayal kırıklığı ile şehrin tepesine inşa edilmiş kaleden aşağıya doğru yürüyoruz, kalenin bulunduğu tepenin karşısındaki tepenin eteklerindeki eski Arap yerleşimini ve beyaz beyaz evlerini görünce hedefimiz de kendi kendine ortaya çıkıyor.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Arap Mahallesi'nden Elhamra" src="{{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro1DSC_9987.JPG.jpg" alt="gang" />
-    </td>
-  </tr>
-</table>
+![gang]({{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro1DSC_9987.JPG.jpg "Arap Mahallesi'nden Elhamra")
 
 Bu fotoğrafı çektiğim yerden şu görünen kiliseye doğru yürümeye karar veriyoruz. Kilisenin hemen yanında bizim Türkiye'de alıştığımız, plastik masa ve sandalyeli, biraz salaş görünen, sokak kahvesi kılıklı bir yer görünce, tadı Amerika'da leş gibi olan ve Avrupa seyahati boyunca her fırsatta içtiğim Fanta'lardan bir tane daha götürmek için "hadi oturalım" diyorum. Herkes dünden razı. Biralar filan söyleniyor. Kafeci amca 6 kişi için fanta, bira, sangria dolu tepsisini indirdiğinde bize içeceklerle beraber koca bir tabak dolusu etli-safranlı pilav ve 6 tane çatal getirdiğini görüyoruz. -çok afedersiniz- "Oha" filan oluyoruz. Ortam müthiş. Pilavı afiyetle yeyip 2 tur daha içiyoruz (mevzu Fanta olduktan sonra, çok pis içtiğimi herkes bilir. Üzerinize afiyet, 10 tur içer bana mısın demem). İkinci turda tapa olarak zeytinyağlı haşlanmış patates, üçüncü turda da kızarmış patates ile kavrulmuş dana eti geliyor. Her şey çok lezzetli, her şey çok güzel. Yıllardır karnı ilk kez doymuş çocuklar gibi şeniz. Fakat sırada hesap ödeme faslı var, şenliğimiz hemen yerini tedirgin bir beklemeye bırakıyor. O sırada hesap geliyor. 18€! Ben o noktada Granada'yla aşkımı tazeliyorum. Henüz kararsız olanlar ise aşık oluyorlar... Bu güzelim sokak kafesinin adı Horro de Paquito, giderseniz bulup vakit geçirmelisiniz.
 
@@ -50,21 +38,9 @@ Ertesi sabah Kübra'cığım ile beraber sabah 6:30 gibi Elhamra'ya gidiyoruz. V
 
 İnsanların Elhamra için "İslami sanat ve mimarinin en muhteşem örneğiymiş" dediğini duydukça "fazla heveslenmeyin, biz Topkapı Sarayı görmüş, Anadolu'da büyümüş insanlarız, bir Avrupalı, Amerikalı kadar etkilenmeyebiliriz" filan diyerek olası hayal kırıklıklarını önlemeye çalışıyordum. Fakat saraya girdiğimde Türkiye'deki hiç bir eserde görmediğim bir işçilik, estetik ve yoğunluk ile karşılaştım. Çektiğim tüm fotoğrafları buraya koymayacağım ama neden bahsettiğimi anlamanız için Elhamra'dan bir kaç örnek vermek istiyorum (her ne kadar fotoğrafların bu güzelliğin belki %20'sini taşıyabiliyor olduğuna inansam da):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Elhamra" src="{{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro3DSC_0087.JPG.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro3DSC_0087.JPG.jpg "Elhamra")
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Elhamra" src="{{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro3DSC_0037.JPG.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro3DSC_0037.JPG.jpg "Elhamra")
 
 Elhamra'da Duygu'nun çektiği yakın plan fotoğraflara bakarsanız duvarların nasıl bir işçiliğe maruz kaldığını görebilirsiniz bu arada, size bir kaç bağlantı: [1](http://picasaweb.google.com/dozpolat/VropasyonKomastiqueSpainAndFrance#5237536745590677954), [2](http://picasaweb.google.com/dozpolat/VropasyonKomastiqueSpainAndFrance#5237536806480119730), [3](http://picasaweb.google.com/dozpolat/VropasyonKomastiqueSpainAndFrance#5237536825468800050) ve [4](http://picasaweb.google.com/dozpolat/VropasyonKomastiqueSpainAndFrance#5237536847670385858).
 
@@ -74,23 +50,11 @@ Zor da olsa yola devam etmeliydik. Berrin ve Kübra da bize katılmaya karar ver
 
 Sabah Cordoba'ya doğru yola devam ettik. Vakitlice varıp şehrin içindeki güzel bir kamp yerine yerleştik.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Cordoba'da kamp" src="{{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro3DSC_0144.JPG.jpg" alt="kamp" />
-    </td>
-  </tr>
-</table>
+![kamp]({{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro3DSC_0144.JPG.jpg "Cordoba'da kamp")
 
 Ne yazık ki bizim Cordoba'ya vardığımız Pazar günü yerel bir festival yüzünden her yer tatildi. Sanırım festival evden çıkmama festivali filandı, zira ortada bir kişi dahi yoktu, açık hiç bir mekan bulamadık. Fakat neyse ki bu şehrin içerisinde küçük bir tur atmamıza ve Emevilerin bir diğer şaheseri Mezquita'ya gitmemize engel olmadı. Mezquita Emeviler tarafından inşa edilmiş, dünyanın en büyük ikinci camisi. Daha sonra İspanyollar Emevileri topraklarından şutlayınca, çok derin bir karar vermiş ve bu camiyi yıkmak yerine onu bir katedrale dönüştürmüşler. Bu anlamda Ayasofya'nın tam tersi bir durum söz konusu bir anlamda. İspanya ve kültürüne duyduğum saygı Granada'nın ardından bir daha katlanmıştı. Gerçekten çok etkileyici idi içi, fakat ne yazık ki en güzel yerleri tadilatta idi. Bununla beraber görebildiğim kadarı bile bana yetti ve arttı. Mesela İsa'nın etrafındaki İslami figürlere bakın:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Cordoba'da kamp" src="{{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro3DSC_0245.JPG.jpg" alt="kamp" />
-    </td>
-  </tr>
-</table>
+![kamp]({{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro3DSC_0245.JPG.jpg "Cordoba'da kamp")
 
 İspanya, özellikle Endülüs dinlerin kardeşçe ve bir arada yaşadığı bir yer (Hristiyan ve Müslüman'ların yanında Yahudi bir topluluk da var). Yaşanan onca üzücü hadise ile beraber Anadolu'nun kaybettiğine tanıklık ettiğim hoşgörüsünün ardından anlayışın ve toleransın hala var olduğunu görmek benim için çok sevindirici bir deneyim idi (zira biz küçükken bize dünyanın en hoş görülü milleti biziz denmişti ve biz de inanmıştık, Anadolu'nun hatırı sayılır bir kısmı gerici muhiti olunca da hoş görü tüm dünyayı terk etti sanmıştık). Granada'daki Arap mahallesinde kiliseye sırtını yaslayıp hat yapan Müslümanlar, Hristiyanlığın Cordoba'da eski bir caminin içerisinde onun tarihi ve kültürü ile uyum içerisinde yaşayan simgeleri.. Eşsiz. İnsan kendi memleketini düşünüp üzülürken Madrid'e doğru yola devam etmesin de ne yapsın.
 
@@ -102,20 +66,8 @@ Bundan sonra ise olaylar yaklaşık olarak şöyle gelişti:
   * El Escorial'de 3 gün kaldık, ben 1750 metre yüksekliğe çıktığım bir hiking aktivitesine giriştim tek başıma.
   * Madrid'e geri döndük, kalan bir günümüzü Toledo'da değerlendirdik. Gördüğümüz muhteşem kılıçlar ve kalkanlardan kuşanıp İspanya'yı içeriden kuşatmayı düşündük, vazgeçip küçük bir duvar süsü aldık (Toledo Yüzüklerin Efendisi'nin çekimlerinde kullanılan tüm aksesuarların üretildiği yer, adamlar ciddi ciddi blacksmith'lik yapıyorlar, sorunca "3. dünya savaşından sonra köpeğimiz olacaksınız" diyorlar, değişik insanlar vesselam).
 
-    <table border="0" width="100%">
-      <tr>
-        <td align="center">
-          <img title="Toledo'da bir tükkan" src="{{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro4DSC_9090.JPG.jpg" alt="kamp" />
-        </td>
-      </tr>
-    </table>
+![kamp]({{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro4DSC_9090.JPG.jpg "Toledo'da bir tükkan")
 
-    <table border="0" width="100%">
-      <tr>
-        <td align="center">
-          <img title="Toledo'da bir tükkan" src="{{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro4DSC_9136.JPG.jpg" alt="kamp" />
-        </td>
-      </tr>
-    </table>
+![kamp]({{ site.baseurl }}/images/avrupada-3800km-bolum-4-euro4DSC_9136.JPG.jpg "Toledo'da bir tükkan")
 
   * New Orleans'a geri döndük.

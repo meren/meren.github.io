@@ -34,23 +34,11 @@ Saçlarımı keserken boş durmadım ve geçirdiğim evrimi sizin için belgeled
 
 Evet. Gaz ve toz bulutu:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/sac-bagisi-step1.jpg" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sac-bagisi-step1.jpg)
 
 Kullanılabilir saçların kesilmesinin ardından ikinci lig futbolcusu ara formu ("_madem evrim teyorisi gerçek, ara formlar nerede?_" diyenler için gelsin):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/sac-bagisi-step2.jpg" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sac-bagisi-step2.jpg)
 
   * Nasılsa birisi sorar diye önceden aydınlığa kavuşturayım istedim; T-Shirt'ün üzerinde "_Genghis Khan and his Mongol Horde, Jin Dynasty Tour, 1211-1215_" yazıyor.
   * Fotoğraf çekimi esnasında bana yardım etmek için lab'daki deneylerini yarım bırakıp gelen [Duygu](http://biyolokum.com) kişisine bir kez de huzurlarınızda teşekkür etmek isterim.

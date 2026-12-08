@@ -78,23 +78,11 @@ Ben orada muhtemel bir cinsel taciz davasını masam ile örtmeye çalışıyoru
 
 Bu arada evet, buradaki Fransız bir arkadaşla kafa kafaya verip yelkenli almaya karar verdik. Tam istediğimiz gibi bir tanesini de bulduk; hem de tam tamına 1 dolara (burada insanlar kullanmayacakları yelkenlilerin kış barındırma masrafı ile uğraşmamak için bedavaya veriyorlar böyle). "_Durumu iyi, ama biraz bakıma ihtiyacı var_" demişti yelkenlinin sahibi, biz de "_ne olacak, bakıma ihtiyacı varsa bakımını yapıveririz_" diyerek 150 kilometre uzaktaki yelkenliye bakmaya gitmiştik. Fakat yelkenliyi gördüğümüzde hayallerimiz suya düşmüştü. Zira "_biraz bakıma ihtiyacı var_" denilen yelkenlinin içinde biriken yağmur suyu altından sızıyordu. Durumun vahametini Loïs'in "_abi o ayağındaki köpek kakası mı?_" dercesine bakan mahzun gözlerden okuyabilirsiniz (adam geleceği görmüş):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/siradan-bir-pazar-gunu-photo-5.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/siradan-bir-pazar-gunu-photo-5.jpg)
 
 Çok fazla bakıma ihtiyacı olması dışında yelkenli tam istediğimiz gibiydi aslında..
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/siradan-bir-pazar-gunu-photo-4.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/siradan-bir-pazar-gunu-photo-4.jpg)
 
 [Enstitü](http://mbl.edu)deki biçok kişi gibi Victor da bir Fransız ve bir Türk'ün giriştiği fıkra gibi yelkenli macerasından haberdardı. Dolayısıyla yelkenliyi sorması son derece mantıklı idi, ama zamanlama konusunda çok ciddi sıkıntılarımız vardı.
 

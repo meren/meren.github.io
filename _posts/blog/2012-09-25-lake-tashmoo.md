@@ -30,37 +30,19 @@ Burada çok sevdiğim Fransız bir çift var. Hatta bu çiftin oğlan olanı (Lo
 
 Lois Perşembe günü "_bu hafta sonu Lake Tashmoo'ya gidip teknede kalacağız, sen de gelsene_" diye sorunca, artık bu tip davetlere hayır dememe kararı almış bir Meren kişisi olarak peki dedim. Yoksa aslında üzerinize afiyet bir depresyon hırkası giyip kafelerde pipo içesim, rüzgârlı iskelelerde gizemli adam olasım, ellerimi arkamda bağlayıp her şeyi sanki ilk kez görüyormuşçasına aval aval inceleyesim filan vardı. Ama efendiliği elden bırakmayan, bıraktığında da hemen geri alabileceği yerlere bırakmayı tercih eden bir mizacım olduğu için öyle şeyler yapmaktan imtina ediyorum (hehe).
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-6.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-6.jpg)
 
 * * *
 
 Aşağıdaki Lois.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-9.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-9.jpg)
 
 Zehir gibi bir mikrobiyal ekolog. Kendisi yeni bir ortamı istila eden bakterilerin kompozisyonunu belirleyen ekolojik dinamikleri araştırıyor. Misal bir domates bitkisinin gövdesinden çıkan yaprağı istila eden bakteri topluluğunun bireyleri havadaki meta-topluluğun bireyleri arasından deterministik olarak açıklanamaycak, rasgele seçilmiş görünen bir alt popülasyondan mı geliyor, ya da domates yaprağının sunduğu yüzey özelliklerinin yarattığı seçilim baskısı ne zaman devreye giriyor türünden sorulara yanıt arıyor.
 
 Aşağıdaki de Lois'in eşi Julie.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-4.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-4.jpg)
 
 O da okyanuslardaki süngerler ile karşılıklı çıkar ilişkileri içerisinde olan bakteri toplulukları süngerlerin filogenetik dağılımına benzer bir dağılım gösteriyor mu diye araştırıyor. Mesela filogenetik ağaçta bir sünger türü olan A diğer bir sünger türü olan B'ye ağaçtaki diğer sünger türlerinden daha yakınsa, A ve B süngerleri üzerinde yaşayan bakteri toplulukları da birbirlerine diğer sünger türleri üzerinde yaşayan bakteri topluluklarından daha mı yakındır, öyle ise neden öyledir, öyle değilse neden öyle değildir türünden sorulara yanıt arıyor.
 
@@ -70,49 +52,33 @@ Cici insanlar işte.
 
 Bütün yiyecek/içecek alşverişini önceden yaptıkları için hiçbir şey getirmeme gerek olmadığını söylemişler, fakat akşam yemeğine renk katmak istersem balık tutabileceğimi eklemişlerdi. Ben de "_tutamazsam rezil olurum_" demedim, akşam yemeğinde balık sözü verdim. [İlk balık tutma maceram](http://meren.org/blog/2010/09/balik-tutarak-kuculmek/)ın üzerinden epey zaman geçti. Artık neredeyse usta bir balıkçı oldum ben. Söz verdiğimde tutuyorum filan. Akıntının yemi derinlere doğru çekeceğinden emin olduğum stratejik bir noktada demirledik. Ve bir:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-11.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-11.jpg)
 
 Ve iki:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-13.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-13.jpg)
 
 Ve üç:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-16.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-16.jpg)
 
-<p style="padding-left: 30px;">
-  – Sıra bana da gelecek, ben de bir gün bütün bunları iade edeceğim.<br /> – Yavşak Meren. Bu mudur özrün? Bununla mı teselli olayım?<br /> – Sen ölüyorsun. Ben ise bununla yaşayacağım. Teselli nafile, ama kimin teselliye ihtiyacı oluduğu da bir muamma bence.<br /> – Ben öleyim. Ve sen de bununla yaşa Meren. Ve sıra sana geldiği an tuttuğun bütün balıkları hatırla.<br /> – Hepinizi, her birinizi hatırlayacağım.<br /> – Evren de <em>bunların</em> hesabını versin, ızdırabı altında ezilsin.<br /> – Ah balık, ne ironik, sen zaten tam olarak evrenin <em>bunların</em> hesabını verdiği deneyimisin.<br /> –<br /> – Ben de öyleyim...<br /> –<br /> – :(
-</p>
+> – Sıra bana da gelecek, ben de bir gün bütün bunları iade edeceğim.\\
+> – Yavşak Meren. Bu mudur özrün? Bununla mı teselli olayım?\\
+> – Sen ölüyorsun. Ben ise bununla yaşayacağım. Teselli nafile, ama kimin teselliye ihtiyacı oluduğu da bir muamma bence.\\
+> – Ben öleyim. Ve sen de bununla yaşa Meren. Ve sıra sana geldiği an tuttuğun bütün balıkları hatırla.\\
+> – Hepinizi, her birinizi hatırlayacağım.\\
+> – Evren de _bunların_ hesabını versin, ızdırabı altında ezilsin.\\
+> – Ah balık, ne ironik, sen zaten tam olarak evrenin _bunların_ hesabını verdiği deneyimisin.\\
+> –\\
+> – Ben de öyleyim...\\
+> –\\
+> – :(
 
 * * *
 
 [Lake Tashmoo](https://maps.google.com/maps?q=Lake+Tashmoo,+Martha's+Vineyard&hl=en&ll=41.467428,-70.633593&spn=0.086826,0.124197&sll=37.6,-95.665&sspn=88.566431,127.177734&oq=lake+tashmoo,+martha&t=h&hnear=Lake+Tashmoo&z=14)'ya vardığımızda yavaş yavaş akşam oluyordu.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-20.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-20.jpg)
 
 * * *
 
@@ -120,57 +86,27 @@ Aşağıdaki Ava. Bizim Fransız çiftin iki kızından birisi. Düne kadar birl
 
 Büyüklerin birbirlerini sevişleri çoğunlukla açıklanabilir temellere dayanıyor. Fakat bir çocuğun sevgisinin gizemli bir tarafı var bence.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-22.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-22.jpg)
 
 "_Meren, pembe emziğimi mavi olanından daha çok seviyorum_". "_Meren, beni biraz sırtında taşıyabilirsin_". "_Anoush bana prenses demişti. Sanırım iki kere demişti. Yok, üç_". "_Çişim gelirse sana söyleyebilir miyim? Bazen çok çişim geliyor_". "_Kolyelerin çok güzel değil ama yine de güzeller_". "_Meren, bak bu deniz kabuğunu senin için buldum_". "_Meren, bak bu çiçeği senin için topladım, renk olarak mor, ve tam yedi yaprağı var_":
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-30.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-30.jpg)
 
 * * *
 
 Hava kararmaya başaldığında yemek hazırlıklarına başlıyoruz. Lake Tashmoo'da ışık muhteşem.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-41.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-41.jpg)
 
 Akşam yemeği menüsünde ise makarna, mantar ve sitemkâr balık var:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-42.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-42.jpg)
 
 * * *
 
 Gecenin bir kısmını hafif hafif sallanan teknenin dışında geçirdim. Tekne sallanınca ben de sallanmış sayıldım.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-43.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/lake-tashmoo-lake-tashmoo-43.jpg)
 
 Kalan her şeyle olan ilişkimizin kendimize neyi referans aldığımıza göre tanımlanıyor olmasında çok temel bir problem var bence.
 

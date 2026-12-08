@@ -31,7 +31,7 @@ Son zamanlarda insanların ağzından söylediklerini daha bir sıkça duyar old
 Ayrıca arada bir insanların Ara Güler'i referans göstererek "_Fotoğraf sanat değildir ki_" dediklerine de şahit oluyordum. Nereden geliyor bunun aslı diye bakmaya karar verdim. Sanırım Aramis Kalay ile yapmış olduğu ve bir günlük gazetede yayınlanan bir ropörtajına rastladım Internet'te. Ara Güler'in verdiği yanıtı okurken tüylerim diken diken oldu:
 
 > – Siz "fotoğraf sanat değildir" diyorsunuz, nedir sizce fotoğraf?
-> 
+>
 > – Bu kadar küçük bir şey sanat olmaz. İki adamı yanyana koydum, ben onları çektim biraz da estetik kattım diyelim... Bu sanat olur mu? Sanatçı Mozart'dır, Bethooven'dir, Picasso'dur. Bunların yaptığı sanattır, sanat bir mesaj verir.
 
 İnanılır şey değil. Verdiği yanıt Ara Güler'in sanat hakkındaki derin düşüncelerine ışık tutuyor; yaptığı bence tam anlamı ile cehalet ve cesaret dolu bir açıklama. Kendisinin söylediklerini okuyan birisi de estetiğin böyle fotoğrafın içine "_katılacak_", "_çıkartılacak_" filan bir şey olduğunu, iki adamı yanyana koyarak _sanat_ yapılamayacağını, fotoğrafın _küçük_ bir şey olduğunu filan sanır. Zaten belki biraz da Ara Güler yüzünden, Fotokritik gibi paylaşım siteleri başkalarının fotoğraflarına bakıp ağız dolusu ile "_estetik yok burada_", "_sanatsal bir tarafı yok_" demeyi iş sanan fotoğraf acizleri ile dolu.
@@ -46,12 +46,12 @@ Geçen haftasonu New Orleans Museum of Art'ta sergilenen Yosemite serisini izled
 
 Öte yandan bu gün **Liu Zheng**'in "_The Chinese_" isimli kitabını okuyordum. Kendisi Çinli bir fotojournalist. 7 yıl boyunca bir Hasselblad kamera ile Çin topraklarında dolaşıp geriye ülkesini anlatan 120 siyah beyaz fotoğaf ile dönmüş. Bir tanesi de bu örneğin:
 
-<img style="margin: 0px auto 10px; display: block; text-align: center; cursor: pointer;" src="{{ site.baseurl }}/images/ara-guleri-sevmiyorum-116.jpg" border="0" alt="" />
+![]({{ site.baseurl }}/images/ara-guleri-sevmiyorum-116.jpg)
 
 Fotoğraflar gayet doğrudan, gerçeğin ta kendisini işaret eden ve belgeleyen fotoğraflar. Zheng'in fotoğraflarında genel olarak gördüğünüz şey Çin'in mutsuz, bitkin ve depresif insanları, mekânları ile ilgili gerçekler, gerçeği yansıtmaktan fazlasını yapmayan kareler, Ara Güler'in deyimi ile Zheng de "_gördüğünü çekmiş_", bunu kendisi de kitabında aynen bu şekilde ifade ediyor. Öte yandan kitap içerisinde bir yerde kendisine sorulan soruya da şöyle yanıt veriyor:
 
 > – Sizi Çin'in sadece çirkin ve çarpıcı taraflarını göstermek ile suçlayan Çinli eleştirmenlere nasıl yanıt veriyorsunuz?
-> 
+>
 > – Açıkçası bir _sanatçı_ olarak eserlerim ile hiç ilgisi olmadığını düşündüğüm bu suçlamalara bir yanıt vermek gibi bir kaygım yok. Amacım kendi eserlerim ile deneylerime devam etmek. Elbette kendi sanatsal araştırmalarımı daha da geliştirmek için büyük bir yoğunlıkla ve nerede ise obsesif bir şekilde çalışmam gerekecek. Elbette devam edeceğim, bu benim stilim ve bu benim yapmaktan mutlu olduğum şey.
 
 Ara Güler'in tüm sözlerini derleyip toparladığımda görebiliyorum ki, ona göre ne Henri Cartier Bresson sanatçı, ne Liu Zheng sanatçı, ne Ansel Adams sanatçı ne de bu kişilerin çektikleri fotoğraflar sanat eseri. Düşündürücü olduğu kadar hayal kırıklığı ve üzüntü de yaratan bir yaklaşım bence.
@@ -61,13 +61,13 @@ Yıllardır fotoğraf ile iç içe olan bir insanın gördüğü onca şeyden so
 Mesela aşağıdaki cümlelerin hepsi Ara Güler'e aittir. Okurken, bu cümlelerin Türkiye'nin en büyük fotoğraf isminin ağzından çıkmış olduğunu düşünün:
 
 > Fotograf niye sanat değildir. Çünkü hakikatın parçasınını yakalayan bir şeydir. Hakikat olduğu için fotograf mevcuttur
-> 
+>
 > Aslında ben her zaman söylüyorum. Fotograf o kadar mühim bir şeydir ki... Yani sanat olsa da, olmasa da...
-> 
+>
 > Sanat olmasına lüzum yoktur fotografın. Fotograf tarih olayıdır. Tarihi zaptediyorsun. Bir makina ile tarihi durduruyorsun.
-> 
+>
 > Biz tarihçiyiz, aslında tarih yazıyoruz. Görsel tarih yazıyoruz. Devir görsellik devridir. Yazı edebiyat devri bitmiştir
-> 
+>
 > Öyle karanlık oda numaraları yapan herifleri de ... Bütün bunlar aslında fotografın mikroplarıdır.
 
 Ara Güler, sözleri onbinlere yüzbinlere ulaşsın istememiştir belki. Sadece fotoğrafları ile tanınsın ve anılsın istemiş olabilir kendisi, bilemiyorum. Fakat gerçekten böyle olması gerektiği ortada olduğu halde bunu başaramamış olduğu da bir gerçektir böyle olmasın istemişse bile.

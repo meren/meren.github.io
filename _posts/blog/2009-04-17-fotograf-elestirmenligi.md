@@ -57,10 +57,4 @@ Benim iki kuruşum bu yönde.
 
 Her neyse, fotoğrafsız yazı olmaz. Resimlerine bakmak için gelenlere ayıp olmasın. Hadi bakalım.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <a href="http://www.meren.org/blog/2006/08/photo-essay-n-villere-new-orleans/"><img src="{{ site.baseurl }}/images/fotograf-elestirmenligi-03-03.jpg" alt="" border="0" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/fotograf-elestirmenligi-03-03.jpg)](http://www.meren.org/blog/2006/08/photo-essay-n-villere-new-orleans/)

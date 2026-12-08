@@ -16,9 +16,7 @@ categories:
   - blogpost
   - Süper Olay
 ---
-<div class="tag_list">
-  Lübnan'da yaşananlara tepki göstermek, eğer elinden gelirse biraz olsun yardım etmek isteyen bir grup fotoğrafsever Fotokritik'in <a href="http://www.fotokritik.com/forum_goster.php?konu_id=35941">bir forumunda</a> ne yapılabileceklerini düşünürken içlerinden birisi, <strong>Birol Üzülmez</strong>, şunları söyledi:
-</div>
+Lübnan'da yaşananlara tepki göstermek, eğer elinden gelirse biraz olsun yardım etmek isteyen bir grup fotoğrafsever Fotokritik'in [bir forumunda](http://www.fotokritik.com/forum_goster.php?konu_id=35941) ne yapılabileceklerini düşünürken içlerinden birisi, **Birol Üzülmez**, şunları söyledi:
 
 > Ortak sergi organize edelim. Herkesden 30x40 ebadında birer fotoğraf. 40x50 ebadında fotoblok ya da dukato üzerine yapıştırlmış olarak teslim edilsin. Camsız olsun sergileme kolaylığı olsun. Sergiden elde edilecek geliri gönderelim. Bence en anlamlısı bu olur. Bu iş için en uygun yer İstanbul. Önce İstanbuldan başlatalım.
 
@@ -28,14 +26,14 @@ Bu mesajın ardından konusu "**Çocuk**" olan ve **Lübnan halkıyla dayanışm
 
 Ben de bu dayanışmaya, daha önce değerli dostum **Oğuz Dinç**'e ithaf ettiğim şu fotoğrafım ile destek olmaya karar verdim:
 
-<img style="display:block; margin:0px auto 10px; text-align:center;" src="{{ site.baseurl }}/images/lubnan-ile-dayanisma-sergisi-hayaller-ve-kurabiyeler-792458.jpg" border="0" alt="" />
+![]({{ site.baseurl }}/images/lubnan-ile-dayanisma-sergisi-hayaller-ve-kurabiyeler-792458.jpg)
 
 Elbette fotoğrafı bastırmam, sergi alanındaki görevlilere vaktinde ulaşması için kararlaştırılan yere vaktinde götürmem Amerika'da yaşadığım için mümkün değildi. Bu noktada imdadıma **Handegül Koçak** yetişti ve bu işlerin hepsini benim adıma halletti. Kendisine ne kadar teşekkür etsem azdır.
 
 Öte yandan Faika Berat Pehlivan, serginin ilk gününün sonunda foruma şu mesajı gönderdi:
 
 > İlk günün satılan fotoğrafları...
-> 
+>
 > A. Murat Eren
 
 > Rotha Karatay
@@ -45,7 +43,7 @@ Elbette fotoğrafı bastırmam, sergi alanındaki görevlilere vaktinde ulaşmas
 > Yaban Türk
 
 > Ahmet Berber
-> 
+>
 > Devamı yarın... :)
 
 Serginin ilk gününde satılan ilk fotoğraflardan birisinin benim fotoğrafım olduğunu öğrendiğimde ilkel, ve şu anda utandığım bir sevinç duyduğumu da itiraf etmek istiyorum. Benim gözümde o sergiye giden hiç bir fotoğrafın bir diğerinden farkı yok, fakat bu gerçekten hoş bir sürpriz oldu.
@@ -56,6 +54,4 @@ Bence **bu serginin duyurulmasına destek olun**, insanların çabaları karşı
 
 Sergi alanından bir fotoğraf ile bu günlük girdimiz burada bitsin:
 
-<p align="center">
-  <img class="aligncenter" style="margin: 0pt 10px 10px 0pt;" src="{{ site.baseurl }}/images/lubnan-ile-dayanisma-sergisi-konuklarbm5-725486.jpg" border="0" alt="" />
-</p>
+![]({{ site.baseurl }}/images/lubnan-ile-dayanisma-sergisi-konuklarbm5-725486.jpg)

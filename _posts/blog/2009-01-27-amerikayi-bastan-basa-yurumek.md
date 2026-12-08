@@ -24,7 +24,7 @@ categories:
 
 Evet. CS sayesinde çok çeşitli insanlarla tanıştık. Bu çeşitli insanları bir kaç günlüğüne hayatımıza dahil edip, birkaç günlüğüne onların hayatlarına ve yolculuklarına dahil olduk, düşünce, kültür alış-verişi yaptık. Tabi her önümüze geleni evimize almıyor, Duygu'nun, posta kutusuna gelen isteklerden bize de bir şey katacağına inandığı insanları seçmekteki itinasına güveniyoruz.
 
-Türkiye'de de CS'e üye olmuş ve evini, kanepesini gezginlere açmış olanlar var; her ne kadar 7-8 ay önce incelediğimde bir çoğu "Erkek, Bekâr, 1 turist bağyan ağırlamak <span style="text-decoration: line-through;">ihtiyacında</span> arzusunda" tipler gibi görünse de CS'yi kişisel gelişimine ve dünya görüşüne katkıda bulunabilecek bir araç olarak kullanma akıllılığını gösterebilen insanlar da muhakkak vardır. Siz öyle bir insan olduğunuzu düşünüyorsanız bence durmayın ve üye olun.
+Türkiye'de de CS'e üye olmuş ve evini, kanepesini gezginlere açmış olanlar var; her ne kadar 7-8 ay önce incelediğimde bir çoğu "Erkek, Bekâr, 1 turist bağyan ağırlamak <del>ihtiyacında</del> arzusunda" tipler gibi görünse de CS'yi kişisel gelişimine ve dünya görüşüne katkıda bulunabilecek bir araç olarak kullanma akıllılığını gösterebilen insanlar da muhakkak vardır. Siz öyle bir insan olduğunuzu düşünüyorsanız bence durmayın ve üye olun.
 
 Bir kaç gün öncesine kadar CS yolu ile evimizde misafir ettiğimiz ve tanıma şansı yakaladığımız insanların bir listesi şöyle:
 
@@ -56,42 +56,18 @@ Ben en verimli düşünme seanslarını yürürken gerçekleştiren bir insan ol
 
 Bu arada beni çok üzen bir ayrıntıyı es geçmek istemiyorum: Skip'in çok büyük bir şanssızlığı var. O da fotoğraftan anlamıyor oluşu. Eğer fotoğrafla ilgileniyorsanız bunun ne kadar ciddi bir talihsizlik olduğunu hemen anlayabilirsiniz herhalde.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/amerikayi-bastan-basa-yurumek-skip_01_c.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/amerikayi-bastan-basa-yurumek-skip_01_c.jpg)
 
 Hepinizin merak edeceğini tahmin ettiğim için "_göster bakayım şu bacağın ne alemde_" diye sormayı ihmal etmedim, 2500 kilometre yürüyünce böyle bir bacak kasınız oluyormuş:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/amerikayi-bastan-basa-yurumek-skip_02_c.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/amerikayi-bastan-basa-yurumek-skip_02_c.jpg)
 
 Skip New Orleans'a ulaştığında henüz Mississippi Nehri'ni görmemiş bir insandı. Ben de onu alıp Mississippi kenarındaki gizli yerime götürdüm. Önce biraz oradan buradan konuştuk, sonra nehrin dinginliği konuşma isteğimizi bastırdı ve beraberce sessiz sakin uzun uzun oturup konuşmadan nehri seyrettik.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/amerikayi-bastan-basa-yurumek-skip_03_c.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/amerikayi-bastan-basa-yurumek-skip_03_c.jpg)
 
 Seyahat eden insanların bir şekilde mıknatıslandığını ve enteresan insanları kendilerine çekme özelliği göstermeye başladıklarını düşünüyorum. Biz kendi halimizde otururken çıkagelen ve "_ee gençler ne yapıyonuz bakalım_" şeklinde sohbete başlayan, Skip'in hikayesini duyunca -haliyle- şok olan ve aşağıdaki fotoğrafta onun küçük bir belgeselini çekmekte olan Ross bu düşüncemi doğrular derecede değişik bir insandı. Çünkü şu anda 50'li yaşlarında olan kendisi de gençken bir kaç bin kilometrelik benzer bir parkuru yürümüş Amerika'da .... Nasıl yahu. Elini sallasan, .. neyse.
 
 Onlar büyük bir aşkla birbirlerine hikayelerini anlatırken ben kendi kendime şunu soruyordum: "_Dünyada kaç tane vardır bu insanlardan ki? Bunlardan iki tanesinin 3700 kilometrelik Mississippi nehrinin aynı noktasında aynı anda bulunma olasılığı ne olabilir?_". Ama oldu işte (sırf bu yüzden şu saatten sonra bana "_moleküller bir araya gelecek de canlı bir organizma oluşturacak da, haydi oradan be, evrim aldatmacası lan_" diye gelenleri tokatlamaya başlıyorum; fırsattan istifade, kıymetli bilgilerinize arz olunur).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/amerikayi-bastan-basa-yurumek-skip_04_c.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/amerikayi-bastan-basa-yurumek-skip_04_c.jpg)

@@ -30,25 +30,13 @@ Günlüğü takip edenlerin önceki yazılardan (mesela [Petrol Sızıntısı Mo
 
 Sonra Mike'tan şöyle bir mail geldi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-01.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-01.jpg)
 
 "_Eğer senin için de mahsuru yoksa sabah 5'te gelip alıyorum seni, aeo, çav_" filan diyor ("_balıkları uykularında yakalayacağız demek_" diye düşünmedim değil).
 
 Saat 4:45'te dışarıda Mike'ın beni evin önünden alması için bekliyordum. Hava filan karanlık.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-02.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-02.jpg)
 
 Sakinlerinin büyük çoğunluğu uyumakta olan şehrin sesini dinlemek için evin önündeki merdivenlere oturdum (kabız yazar klişelerini kullanmaktan da hiç çekinmem; 'uyumakta olan şehrin sesi' filan). Neyse. Koca bir çöp kamyonu önümde durup dakikalarca çevredeki çöp bidonları ile uğraşınca yazar klişeleri olamadı tabi pek. Çöpçüleri, çöplerini temizledikleri insanları, o çöplerin nereden gelip nereye gittiğini, biyoenerji dönüşümünü, Güneş'i filan düşündüm ben de.
 
@@ -58,47 +46,23 @@ Vardığımızda hava aydınlanmıştı. Ama sabah saatlerinin soğuk renk sıca
 
 Kanoları suya indirdikten sonra Mike önden önden gidiyor. Ben de arkadan usul usul takip ediyorum.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-04.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-04.jpg)
 
 Mike balık tutma seremonisine aşık bir insan olduğu için kendisi ile balığa gitmek beni biraz geriyor aslında. Ben kâh yavaş geliyorum, kâh yoruluyorum filan, ya da börtü böceğe dalıyorum, fotoğraf çekiyorum; balık tutmayı beceremediğim için motivasyonum ve heyecanım da biraz sönük oluyor. Bu da Mike'ın mütemadiyen bir gözünün arkasında kalmasına sebep oluyor. Ayağına bağ olduğumu hissetmek beni çok korkutuyor, çünkü bu muhtemelen adamcağızın keyfinin içine ediyor, vesaire.
 
 O gün en son yine bir yerde durmuş benim yetişmemi beklediğini görünce kendisine "_bak, sen keyfine bak, sonra birbirimizi buluruz nasılsa_" dedim ve kendi başına gitmeye ikna ettim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-05.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-05.jpg)
 
 O da herhalde bunu bekliyormuş. Otların diğer tarafına geçince bir gitti, pir gitti. Uzun bir süre kendisinden haber alamadık.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-06.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-06.jpg)
 
 Böyle ayakta sürüyor bu arada Mike kanoyu. Balıkları görmeye çalışıyor. Oltasını balığı suyun içinde gördüğünde atıyor, filan. [Fly fishing](http://en.wikipedia.org/wiki/Fly_fishing) denen bir yöntemle balık tuttuğu için öyle bir şey denk gelene kadar atayım çekeyim olmuyor. Zaten yem de yok ucunda oltanın. Kendisinin bakır tel, kuş tüyü filan kullanarak dizayn ettiği -ve içinde bir kanca saklı olan- böcek imitasyonları var. Ben bu fly fishing hadisesini ilk kez Mike'tan öğrendim, sonra da [A River Runs Through It](http://www.imdb.com/title/tt0105265/) isimli filmde delisi olanların bu mevzuya dair motivasyonlarını birazcık anladım (Türkçe'si sinek oltacılığı sanırım, fakat eli yüzü düzgün bir kaynak bulamadım).
 
 Mike kim bilir nerelerde iken, bende vaziyet üzüntü ve muz kabuğu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-07.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-07.jpg)
 
 Ne yapmam gerektiğini bilmediğim için olta kanonun üstünde duruyor. Bir oraya bir buraya amaçsızca kürek çekiyorum.
 
@@ -108,55 +72,25 @@ Yine de arada bir rasgele atıyordum oltamı suya. Hiçbir şey olmuyordu tabi. 
 
 Bu arada arkadaki bulutlara bakıp "_önce yağmur yağar mı acaba_" diye düşünmüş, sonra da ukala ukala "_yok be ... onlar buraya nah gelir_" demiştim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-08.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-08.jpg)
 
 Böyle büyük konuşup ondan sonra da madara olmak bir spor olsa idi beni bu alandaki başarılarımla tanıyor olabilirdiniz. Gelmez dediğim bulutlar geldi. Hem de kahveden topladıkları öbür bulutlarla beraber...
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-10.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-10.jpg)
 
 Bende vaziyet aynı. Hâlâ üzüntü ve muz kabuğu. O noktada Mike'ı bulmaya karar verdim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-11.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-11.jpg)
 
 On dakika sonra buldum, yağmura aldırmadan balık tutuyordu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-12.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-12.jpg)
 
 Mike'ı dikkatle izlemeye koyuldum. Meğer bu işin sırrına mazhar olmak için evvela balık tutma olayının doğasını anlamam gerekiyormuştu. Eh dedim, anlayalım bakalım doğasını (deneyeyim yani en azından, benim doğamdan ne kadar farklı olabilirdi ki). Arkasından sessiz sessiz takip ettim Mike'ı. Onu izlerken anlatmam henüz mümkün olmayan, fakat çok tanıdık gelen bir şeyleri idrak ettiğimi hissettim.
 
 Hatta ben tam anladığımı filan hissederek aydınlanırken Mike gözümün önünde bir balık yakalamayı başardı. O anda Matrix'te kendisine dövüş sanatları uygulamaları yüklenen Neo'nun kendine geldiğinde "_I know jiu jitsu_" demesi gibi -ve tabi bana daha yakışır bir biçimde- "_hacı bu iş tamam yea_" dedim. Artık ben balık tutmayı biliyordum (teorik olarak).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-17.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-17.jpg)
 
 Yukarıdaki fotoğraftan sonra saatlerce kendi başıma bu işi kıvırmaya çalıştım (pratik denemeler yaparak).
 
@@ -172,23 +106,11 @@ Aynen dünyanın her yerinde devletlerin, bünyelerindeki azınlıklarına yapt�
 
 Açık konuşmak gerekirse dostlar, bunu ne kadar içgüdüsel bir şekilde yapabildiğimi görünce çok şaşırdım. Aşağıdaki arkadaş uzun sayılabilecek bir mücadelenin ardından kanonun yanından yüzcek noktaya getirdiğim bir  redfish. Bu aynı zamanda, Çanakkale'deki arkadaşlarımın boğazın kenarında "_al bi de sen tut_" diyerek elime tutuşturdukları oltaları saymazsak, bu dünya üzerinde tuttuğum ilk balık:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-22.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-22.jpg)
 
 Bir canlının davranış şeklini öğrendikten sonra onu avlamanın ne kadar kolay olduğunu, bu işin başta bir türlü aklımın ermediği matematik notasyonunun ne olduğunu keşfedişimin ardından her şeyin ne kadar içgüdüsel bir şekilde ilerlediğine kendim de şaşırdım (üzüldüm de biraz sanırım). Aşağıdaki de yakaladığım ikinci balık. Mike "_makineni ver de bir fotoğrafını çekeyim_" dedi. Eh dedim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-20.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-20.jpg)
 
 Gün boyunca 3 balık tuttum.
 
@@ -200,27 +122,15 @@ Bir benzerini de Türkiye basketbol takımı başardı dün. Hiçbir mücadeleni
 
 Eve eli boş dönmeyecektim. Yoksa bu başta hedeflediğim deneyim gerçekleşmeyecekti. Ben bir balık tutacak, eve götürecek, temizleyecek, pişirecek ve yiyecektim. 20. yüzyıl teknolojisi ile üretilmiş olan bir olta ile, bir kano üzerinde, işlenmiş petrol yakan bir araç vasıtası ile ulaştığım bir yerde balık avlayarak ne kadar hayvan gibi hissedebilirsem o kadar hayvan gibi hissetmek istiyordum. Dolayısıyla aşağıdaki 80 santimetrelik balık diğerlerinin aksine hayata gözlerini yumuyor ve benimle beraber eve geliyordu:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-23.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-23.jpg)
 
-Kimse bana balık temizlemenin bu kadar zor olduğunu söylememişti tabi. YouTube'de insanların iki dakikada bitirdiği işi 30 dakikada ancak <a rel="lightbox" href="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-24.jpg">bitirdim</a> (dikkat, kanlı fotoğraf). Bir 30 dakika da mutfağı temizlemek sürdü.
+Kimse bana balık temizlemenin bu kadar zor olduğunu söylememişti tabi. YouTube'de insanların iki dakikada bitirdiği işi 30 dakikada ancak [bitirdim](<{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-24.jpg>) (dikkat, kanlı fotoğraf). Bir 30 dakika da mutfağı temizlemek sürdü.
 
 Fakat değdi. İlk kez yaptığım için bir sürü et boşa gitse de, dirseğimden bileğime kadar iki adet fileto çıkarmayı başardım.
 
 Sonra da Çinli ev arkadaşımdan aldığım tüyoları kendi doğaçlama yeteneğimle birleştirip pişirdim (filetoları [yemek şarabı](http://http://images.google.com/images?q=white+cooking+wine)nda tuz ile terbiye et, tavada bir kaşık tereyağını nane ile kızdır, balıkları tavaya koy, bir tarafları pişince ters çevir, diğer tarafı pişerken tavaya zencefil tozu, defne yaprağı, keik, karabiber koy):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-27.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/balik-tutarak-kuculmek-fishing-27.jpg)
 
 Keşfettiğim, takip ettiğim, pusu kurup kandırdığım, sabırla yıldırdığım, ölümüne göz yumduğum, buz dolu bir kutuda eve getirdiğim, parça pinçik ettiğim ve pişirdiğim balıktan yedim biraz. Lezzeti beni bir gömlek daha küçülttü.
 

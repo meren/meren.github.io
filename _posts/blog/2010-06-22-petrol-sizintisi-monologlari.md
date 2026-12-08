@@ -56,33 +56,15 @@ Aşağıdaki fotoğraflar bu iki gezi esnasında çektiğim fotoğraflardan derl
 
 Grand Isle'ın tüm sahil şeridi kapatılmış durumda. Askeri araçlar ve temizlik görevlileri var ortamda fakat arada bir kıyıya vuran petrol parçalarını küreklerle toplamak ve torbalara koymak dışında bir şey yapmıyorlar.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-1f.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-1.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-1f.jpg)
 
 Sahil şeridinin geneline baktığınızda öbek öbek kum tepecikleri görüyorsunuz. Deniz de temiz sanki, görünürde petrolün bir etkisi yok. Eh, zaten haritaya baktıysanız Grand Isle petrolden o kadar da çok etkilenen bir bölge değil gibi. Fakat görünüme aldanmamak gerekli.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-1.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-1.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-1.jpg)
 
 Çünkü yukarıdaki fotoğrafta dalgaların kıyıya vurduğu yere gidip içine baktığınızda, BP'nin denize döktüğü kimyasallar yüzünden öbek öbek toplanmış petrol yumrularını görüyorsunuz suyun içinde. Bunların bu şekilde kilometrelerce devam ettiğini, denizin dibinin bunlarla dolu olduğunu düşünün. İşte bu, güya sızan ham petrolun etkilerinin minimum gözlendiği yerdeki durum.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-2f.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-2.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-2f.jpg)
 
 Şöyle bir durum var: İnsanlar, petrolün kendisini petrole bulanmış kuşlar, kıyıya vuran yunuslar, balinalar, kaplumbağalar ve ölmüş balıklar şeklinde gösterdiği bölgelere, petrol sızıntısının gözle görülen makro etkilerine odaklanıyorlar. Evet, bunlar hali hazırda yeterince üzücü ve can sıkıcı elbette. Fakat hemen her olayda olduğu gibi bu olayda da, petrol hadisesinin medyanın ilgi gösterdiği ve anlayabildiği kısmı, gerçek trajedinin çok küçük bir kısmı olabilirmiş gibi geliyor bana. Bu konuyu araştırmayı, bu mevzuya dair bir çalışmanın içerisinde olmayı çok istedim. En başta istediğim şekliyle olmasa da bir çalışmanın parçası oldum gibi.
 
@@ -94,13 +76,7 @@ Amacımız Grand Isle'a kadar gidip geri dönüş yolunda da iç kesimlerdeki ba
 
 Aşağıdaki fotoğraf Grand Isle'ın sahillerini terk etmeden önce çektiğim son fotoğraf. İnsan canlısı: kendi kendisini, kendi salaklıkları karşısnda çaresiz bırakmakta dünya birincisi. Hem de milattan sonra 30 yılından beri ("_o adamı çarmığa germeyecektiniz olm_").
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-2.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-2.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-2.jpg)
 
 Araba ile Grand Isle'dan iç kesimlere doğru giderken geçtiğimiz köprüden ufukta petrol rafinerilerini ve platformlarını görmek, hemen aşağıda ise şimdi o platformlardan birisi yüzünden tehdit altında olan bataklıkları görmek çok ironik (aşağıdaki fotoğraf). İnsan "_e elbette birgün bu olacaktı, ne bekliyordunuz ki_" diyor kendi kendine.
 
@@ -112,84 +88,36 @@ Amerikalılar da şu anda çok üzülüyorlar mesela. Ama bu olay yaşanmadan ev
 
 Yeni modellerinde salaklık hava yastığı ile beraber geliyor bir de. Kaza yapıyoruz ama ölmüyoruz. Ölsek de kurtulsak. Hayır. Sürüneceksiniz.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-3.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-3.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-3.jpg)
 
 Aşağıdaki pelikanın olan bitenden ne kadar haberi var bilemiyorum. Fakat kesinlikle az altında duran, güya petrolü durduracak diye suya konulmuş olan sarı "boom"lara şaşkınlıkla bakıyor. Denizin üzerinde yüzen o sarı şeyin adı 'boom', dostlar. İçinde saç, kuru ot gibi petrolü emen şeyler var. Bunlardan yeterince olursa petrol sızıntısının kıyılarımıza ulaşmasına engel olabiliriz düşüncesi ile şimdi bakınca son derece naif duyulan kampanyalar düzenlendi burada. O zaman insanlar felaketin boyutundan haberdar değillerdi tabi. Boru değil. 9.500.000 litre. Bir litre, iki litre, üç litre, çok litre. "_Çok boom yaparsak çok petrol ile başa çıkabiliriz_". Pelikan şaşkın. "_Lan_" diyor pelikan, ağzı açık, "_ne salak canlılarsınız :) salaklığınız benim de sonumu getirecek, iyi mi :)_".
 
 Pelikan en azından böyle şeylere üzülecek kadar salak değil.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-4.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-4.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-4.jpg)
 
 Birkaç kilometre sonra durup ilk örneklerimizi topluyoruz. O su ve bitki örnekleri laboratuvara gelecek. İçlerindeki DNA molekülleri çıkarılacak, o DNA'lar içerisinden bakterilere özgü bir takım molekülleri kodlayan kısımlar çoğaltılacak, o çoğaltılan DNA zincirleri pyrosquencing denen method ile ATCGATCG şeklinde metinlere dönüştürülecek, milyonlarca satırlık metin dosyaları bana gelecek, ben o metinleri alıp onları sınıflandıracağım, ait oldukları bakterileri isimlendireceğim, kümeleyeceğim, alfa ve beta dağılım analizlerini yapacağım, soyoluş ağaçlarına dzip o ağaçları birbiri ile kıyaslayacağım, neyin farklı, neyin ne kadar sıradışı olduğunu anlamaya çalışacağım. Bilimimiz, teknolojimiz bol çünkü. Çok şükül bunların hepsini yapabiliyoruz. Fakat denizin dibine açtığımız bir deliği kapatamıyoruz. Çok derindeymiş. Bizim o kadar derinde bir otoritemiz yokmuş. Bak. Örnek toplamayı biliyonuz ama.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-7.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-7.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-7.jpg)
 
 Bu Dr. Ferris. Bilgisayar bilimleri ve istatistik alanınlarından çözümler ile ona bakteri popülasyonlarını anlamasında yardımcı olmaya çalışıyorum (bu güne kadar hep klinik vakalarla ilgili çalışıyorduk, bu oil spill yüzünden çevresel vakalar ile ilgili de çalışacağız gibi). Ferris her fırsatta kanosunı bataklığa indirip akşama kadar balık tutmayı ve bataklığın sessizliğini yaşamayı çok seven bir insan. Ama bu ölye böyle bir sevgi değil. Bataklıktaki deneyimlerini anlatırken gözleri parlıyor. Bir süre öncesine kadar insanların bu bataklıklarda ne bulduğunu gerçekten anlamıyordum. Bir gün meğersem bu sırra mazhar olma vaktim gelmişti ve [anladım](http://meren.org/blog/2010/04/batakligin-gozune-bakip-hmm-demek/), o gün bu gündür bataklığın benim için ayrı bir yeri var. Fakat görünen o ki sevmek için çok yanlış bir zaman seçmişim. Ferris'in bu olanlara ne kadar üzüldüğünü anlatmam çok zor. O da anlatamıyor zaten. Sanırım gerek de yok.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-8.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-8.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-8.jpg)
 
 Örnek toplamak üzere daha önceden belirlediğimiz kontrol noktalarını ziyaret ederken bataklığın yaban hayata dair ne kadar muazzam bir çeşitliliğe ev sahipliği yaptığını bir kez daha gördüm. Zaten bildiğim bir şeydi de hani birisi hasta filan olunca onun tüm güzellikleri daha çok gözüne batar ya insanın, öyle bir durum idi muhtemelen.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-12.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-12.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-12.jpg)
 
 Denizden epey uzakta, Mississippi Nehri'nin suları ile beslendiği için tuz seviyesi düşük olan bir bataklık bölgesinde bir anda kapanmış olan gökyüzünü ve ufukta bir yerlere yağmakta olan yağmuru izlerken şunu gördüm:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-14.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-14.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-14.jpg)
 
 Bir yunus idi bu arkadaş (hatta 2 tanelerdi, hatta ve hatta birisi bana şov yapmak için sudan dışarı zıplayıp ters filan döndü). Birkaç hafta önce petrol sızıntısı yüzünden karaya vuran onlarca yunus olduğunu duyuyorduk balıkçılardan. Sonra yunus haberleri kesildi. Şimdi çoğunlukla nesli tükenmekte olan balinalar ve pelikanların kıyıya vurdukları haberlerini duyuyoruz. Ferris bu yunusların petrolün sebep olduğu kirliliğin az olduğu yerlere gitmeye çalışırken buralara kadar gelmiş olabilecekleri fikrini attı ortaya. Yazık tabi bu hayvanlara hep. Patır patır ölüyorlar.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-15.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-15.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-15.jpg)
 
 Bir ara bir yağmur yağdı. Sonra durdu. Ben de bizimkiler örnek toplarlarken bir taşın üstüne tüneyip bataklığı seyrettim. Tünediğim yerden aşağıdaki fotoğrafı çektim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-16.jpg" border="0/" alt="" /><!-- img src="{{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-16.jpg" alt="" border=0 -->
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/petrol-sizintisi-monologlari-grand-isle-16.jpg)
 
 :(

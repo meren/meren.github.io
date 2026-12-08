@@ -50,9 +50,7 @@ Ben sözümü tutuyorum ve çoğunlukla _beğendiğim_ fotoğrafları çekiyorum
 
 Tüm bunlar elbette benim naçizane tercihlerim. Her zaman da olmuyorlar. Kimi zaman konu ile ilgili kaygılar fotoğrafın estetiği ile ilgili kaygılarımın önüne geçebiliyor, fotoğraf çekerken ışık koşullarına dair bir söz söylemem söz konusu bile olmuyor, kimi zaman da sırf ışık yüzünden ve ışık uğruna fotoğraf çekilebiliyorum. Kimi zaman ışık kalitesi genel olarak istediğim gibi olmasa da kadrajı ona göre seçip ışığın yerel olarak kaliteli olduğu kesitleri seçip çıkarma yoluna gidiyorum, kimi zaman ise ortamın merhametsiz ışığını elimden geldiğince [yola getirmeye](http://meren.org/blog/2009/11/dogal-isikta-caz/ "mesela ev yapımı bir reflektör filan ile") çalışıyorum. Kanımın son damlasına kadar savaşıyorum yani, "_eh bu kadar oldu, kalanı da bilgisayar başında_" demiyorum. Bu böyle. Uzatıp kendimi tekrar etmeyeyim (insan yaşlandıkça o yönde bir eğilim böyle soldan soldan geliyor yalnız, onu da fark ediyorum yani). Biraz da histogram mevzusuna değineyim.
 
-<p style="text-align: center;">
-  <a name="histogram">***</a>
-</p>
+* * *
 
 Histogram, hemen her dijital fotoğraf makinesinde, aklınıza gelebilecek neredeyse her görüntü işleme uygulamasında bulunan çok basit bir fonksiyon. Gösterdiği şey ise fotoğraftaki ışık şiddetinin dağılımı. Bunu da "simsiyah" ile "bembeyaz" aralığını koyudan açığa doğru 256 gölgeye böldükten sonra bu gölge skaladasındaki her bir tona, fotoğraf içerisindeki kaç pikselin denk düştüğünü hesaplayarak yapıyor. Sonucunda Y ekseni piksel sayısı, X ekseni ise simsiyahtan bembeyaza doğru 256 adet gölge olan bir grafik çıkıyor. Eğer bu söylediklerimi güzelce okuduysanız az sonra örneklere bakarken her şeyin yerli yerine oturması lazım, fakat yine de iyice pekiştireceğini umduğum bir iki şey daha söyleyeyim:
 
@@ -66,53 +64,21 @@ Bir fotoğrafın histogramına baktığınız zaman görmek istediğiniz şey ç
 
 Aşağıdaki fotoğraf çok eskilerden çektiğim bir fotoğraf, histogramına, yani ışık şiddeti dağılımına baktığım zaman herkesin görmeyi çok istediği çan eğrisine pek güzel uyduğunu gördüm (bir de eskiden ne kadar yalnız hissedermişim onu gördüm (kikirt)):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-perfect-dist.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-perfect-dist.png)
 
 Bununla beraber ben yukarıdaki gibi harika çan eğrisi dağılımlarından ziyade daha düz, ışık şiddetinin daha eşit bir şekilde tüm skalaya dağıldığı ışık koşullarını seçmeyi daha çok seviyorum:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-balanced-dark-01.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-balanced-dark-01.png)
 
 Yukarıdaki gibi bir dağılım bulması pek kolay olan bir dağılım değil. Pozlamayı doğru yapmak gerekiyor en başta (pozlama değerleri zamanla oturuyor insanın kafasında). Ortamdaki ışık miktarı kadar seçilen kadrajın da pozlama değerinde ve dolayısıyla ışık dağılımında etkisi var tabi. Bu tip _nispeten_ düz ve eşit dağılımlar asal sayılar gibi geliyor bana hep, gördüğüm zaman "_aah ah_" diyorum.
 
 Örneğin renkli fotoğraflarda bu tür eşit dağılımlar tonların tüm güçleri ile ortaya çıkmasına vesile oluyor. İnsan gözü ile bakıldığı zaman görülemeyen ve fotoğrafı çekildiğinde neredeyse sentetik gelecek kadar huzur verici olan bu dengeyi yakalamak için histograma çektikten sonra değil, çekmeden önce bakmak lazım (bunun da iki yolu var, ya gördüğünüz her yerin fotoğrafını çekip ekrandan histograma göz atmalısınız, ya da bu mevzuya birkaç nöron tahsis edip bu işi içeride, görme işinin bir parçası haline getirmelisiniz (ilk kısımda anlatmaya çalıştığım biraz da bu idi: doğal ışık ile çalışmayı seviyorsanız ışık dağılımındaki kaliteyi fark edip onu doğru bir şekilde kaydetmek için uygun ışığı arıyor olmak gerekli)):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-dist-03.png" alt="" />
-    </td>
-    
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-dist-07.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-dist-03.png) ![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-dist-07.png)
 
 Tabi yukarıdaki eşit dağılımlar yaklaşımım en fazla herkesin en doğrusu olduğunu iddia ettiği çan eğrisi dağılımı kadar standart. Örneğin siyah beyaz fotoğraflar çekerken, yani ortamı siyah beyaz görürken, anlatımın en önemli boyutu ışığın dalga boyu değil tanecik özelliği oluveriyor. Böyle durumlarda canım low-key ya da high-key fotoğraflar çekmek de isteyebiliyor (son zamanlarda çok fazla istemiyor, o ayrı). Çok sevdiğim eski iki fotoğraftan low-key ve high-key örnekleri:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-extreme-blacks-01.png" alt="" />
-    </td>
-    
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-extreme-whites-01.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-extreme-blacks-01.png) ![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-extreme-whites-01.png)
 
 Peki. Şu ana kadar şunları iddia ettim:
 
@@ -122,13 +88,7 @@ Peki. Şu ana kadar şunları iddia ettim:
 
 Geriye bir tek histogramın hem en sağ hem en solda yoğunluk gösterdiği, ortada ise meydanın bir nebze boş kaldığı uç kalıyor, onlar da ışığın şiddetinin uçlarda olduğu, yüksek kontrastlı fotoğraflara denk geliyor (aşağıdaki histogramda çok belli değil fakat en sağ ve en solda kalın, uzun çizgiler var (gökyüzü ve sudaki yansımalar en sağda, ağacın siluetleri ise en solda, zaten geriye de çok fazla bir şey kalmıyor fotoğraf içinde, bu yüzden orta değerlere sahip ekstrem olmayan piksel sayısı nispeten düşük)):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-high-contrast-01.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-high-contrast-01.png)
 
 Bu arada yukarıdaki fotoğraf ile aşağıdaki fotoğrafları hızla bir karşılaştırın. Yukarıdaki fotoğrafta tonların ve ışığın huzurlu dağılımının yerini karşıtlık almış durumda. İşte tam da bu yüzden en başta yazdığım manifestonun ilk maddesi çok önemli. Çünkü yukarıdaki fotoğrafın tonal zenginliğini aşağıdaki fotoğraflara, aşağıdaki fotoğrafların karşıtlığını ise yukarıdaki fotoğrafa dönüştürmek mümkün değil.
 
@@ -136,41 +96,15 @@ Aşağıdaki fotoğrafların histogramlarına baktığınızda ikisinin birbirin
 
 Bu iki fotoğrafı (ve bir alttaki fotoğrafı da) ilk kısımda bahsettiğim, "sevdiğim ışık koşullarını nerelerde bulduğum" sorusuna verdiğim yanıttaki _kapalı gibi_ olan ve ışığın sıradışı sayılabilecek bir atmosfer yarattığı mekânlara örnek olmaları için seçtim. Fotoğraflar farklı makineler ve farklı lensler ile yaklaşık bir yıl ara ile çekilmişler. Fakat fotoğraflardaki gölgeler ve kontrast arasındaki benzerliği kolayca fark edebilirsiniz.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-dist-w-dark.png" alt="" />
-    </td>
-    
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-dist-w-light-02.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-dist-w-dark.png) ![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-dist-w-light-02.png)
 
 Aşağıdaki fotoğrafta bulutlar gökyüzünü kocaman bir soft-box'a çevirmiş durumda. Bu fotoğrafta gölge olmasını beklediğiniz yerde aslında hiç gölge olmamasına dikkat edin (histograma bakarsanız yukarıda sevdiğimi, gözümün seçtiğin söylediğim dağılıma sahip olduğunu da görebilirsiniz (bu arada elbette ben bunları çektikten sonra histograma bakıp "_aa işte bu aradığım histogram_" demiyorum, daha çok ben genellikle bu ışık koşullarını arıyorum, histogramlar arasındaki benzerlik de oradan geliyor)):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-dist-w-light-01.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-dist-w-light-01.png)
 
 Bunları da bildiğiniz öylesine koydum. Göz atıp histogram mevzusunu daha iyi kavramak için kullanabilirsiniz.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-plus-blacks.png" alt="" />
-    </td>
-    
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-plus-whites.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-plus-blacks.png) ![]({{ site.baseurl }}/images/merenin-fotograf-sirlari-normal-plus-whites.png)
 
 Özetle ben bir fotoğrafçı olarak ışığı görmeyi, onu arayıp bulmayı seviyorum. Estetik kaygılarımın çok büyük kısmını, neyin fotoğrafını neden çekeceğime, hatta hangi lens ve fotoğraf makinesi ile çekeceğim karar vermiş olduğum an ile vizörden bakara perspektif, kompozisyon ve kadrajı ayarladığım an arasındaki zaman diliminde arıyorum. Örneğin son zamanlarda nesnelerin gölgelerinin kaybolduğu ışık koşullarından keyif alıyorum, çünkü projesiz, yeteneksiz bir fotoğrafçı hayatı yaşıyorum, bu dönem estetik tercihlerimden birisi bu yönde. Fakat bu değiştiğinde işimi yine ışık ile görmeye devam edeceğim. İşin teknik kısmına nasıl yaklaştığıma dair sırlarım bunlar.
 

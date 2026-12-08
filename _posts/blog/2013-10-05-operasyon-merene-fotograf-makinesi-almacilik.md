@@ -34,7 +34,7 @@ Benim için [Artvin](http://meren.org/blog/2009/07/barhalda-7-gun/) ne ise [Anou
 
 Patika üzerinde hayatın basit bir rutini var. 6 ay boyunca her gün dağlarda 50-60 kilometre yürümek, akşam olunca ateş yakıp yemek pişirmek, gece ile beraber bir çadır, hamak ya da sığınakta uyku tulumuna sarılıp uyumak, sabahın ilk ışıkları ile uyanıp tekrar yola düşmek, ve bunu her gün yapmak, ve insanlar bu patikanın sağına soluna denk düşen şehirlerde şehirli olmanın gereklerine yoğunlaşırken, patikada geçen haftalar boyunca yağmur / çamur / ayı / soğuk / yokuş / dere / yemek / su dışında kalan her şeyin nasıl da önemini yitirdiğine şahit olmak elbette benzersiz bir deneyim olmalı. Dolayısıyla Anoush'un sık sık 2009'da her şeye 6 ay ara verip tamamını yürüdüğü bu patikadan bahsetmesi, ya da aynen benim herkesi Artvin'e götürmeye çalışmam gibi beni her fırsatta Appalachain patikasına götürmeye çalışması bana çok doğal geliyor. Bu nedenle -üç hafta kadar önce- "_bu kadar çalışmak yeter bence_" hisleri içinde olduğum bir anda Anoush ile beraber Appalachain patikasının geçtiği White Mountains bölgesine yürümeye gittik. Artvin hasretini elin dağlarıyla geçiştirmek maceralarımız kapsamında Appalachain Patikası ile yolum daha önce de Smoky Mountains dolaylarında [kesişmiş](http://meren.org/blog/2009/09/smoky-mountains/), tadı damağımda kalmıştı.
 
-<img class="aligncenter size-full wp-image-2937" alt="apa-8" src="{{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-apa-8.jpg" width="900" />
+![apa-8]({{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-apa-8.jpg)
 
 Arabamızı park ettik, sırt çantalarımızı sırtlandık, ve yürümeye başladık.
 
@@ -46,11 +46,11 @@ Sığınağa vardığımızda 4-5 kişilik bir kafile ile karşılaşıyoruz. Yo
 
 Ben ise ilk tanışmalarda çok asosyal bir insan olduğum için içimden "_e iyi o zaman madem ben de mesela çadırı filan kurayım di mi_" diyerek olay mahalinden uzaklaşıyorum.
 
-<img class="aligncenter size-full wp-image-2938" alt="apa-10" src="{{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-apa-10.jpg" width="900" />
+![apa-10]({{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-apa-10.jpg)
 
 Biraz yürüdükten sonra çadır için makul bir yer buluyorum. _Şehre biraz uzak, ama çadırın yeri çok güzel_ ('şehir' dediği de 'barınak' bu arada .. adam bildiğin hasta).
 
-<img class="aligncenter size-full wp-image-2945" alt="cad-1" src="{{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-cad-1.jpg" width="900" />
+![cad-1]({{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-cad-1.jpg)
 
 Çadırı kurduktan sonra ellerim cebimde sığınak alanına geri dönüyorum. Eski defterler açılmış, Anoush 2009 yılı maceralarından daha önce dinlemediğim birisini anlatıyor:
 
@@ -84,7 +84,7 @@ Patika hikaye dolu. Benim patikaya dair anlatacağım bir şey olmadığı için
 
 Fakat insanların asosyalliğe tahammülü yok. Onlar bana ufaktan soru sormaya başlıyorlar. Küçükten tanışaya başlıyoruz. Hepsi aylardır patikayı yürüyen, bambaşka geçmişlerden gelen genç insanlar. Bu gençlerden birisi "Lost".
 
-<img class="aligncenter size-full wp-image-2941" alt="apa-17" src="{{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-apa-17.jpg" width="900" />
+![apa-17]({{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-apa-17.jpg)
 
 Lost kişisi, habire bir şeylerini kaybettiği için bu lakaba layık görülmüş. Lakaplar patikanın bir geleneği (bu lakaplar için "trail name" diyorlar; Anoush'un lakabı da, sürekli düşmenin bir yolunu bulduğu için Miss Step olarak kalmış mesela, patikadan tanıdığı herkes onu öyle biliyor). Lost kişisini diğer kişilerimizden ayıran özelliği çok sürpriz: adam bildiğin Türkçe biliyor. Türkiye'den olduğumu öğrendikten sonra bana son derece düzgün bir Türkçe aksanı ile "_Türkiye'nin neresinden geliyorsunuz_" diye sorduğunda yüzümdeki ifadeyi az çok tahmin edebilirsiniz. Tek tük Türkçe kelime öğrenmiş Amerikalılar az rastlanır olmasa da, bir Amerikalının bu kadar düzgün Türkçe konuşuyor olması hiç sık rastlanır bir şey değil. Meğer babası Amerikalı olan Lost'un annesi Türkiyeli imiş, ve Lost kardeşimiz yazlarının hemen hepsini Türkiye'de geçirmiş. Lost'un gerçek adı lakabından da süper: "Reis". Belli ki anne olaya el koymuş. Çok iyi etmişsin teyzecim.
 
@@ -94,11 +94,11 @@ Gece oldu. Herkes uyku tulumlarına dağıldı.
 
 Yolumuz çok uzun olduğu için ertesi sabah erkenden yola düştük. Aşağıdaki, sadece kısa bir süre sonra başına geleceklerden habersiz olan ben kişisi:
 
-<img class="aligncenter size-full wp-image-2948" alt="apa-15" src="{{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-apa-15.jpg" width="900" />
+![apa-15]({{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-apa-15.jpg)
 
 Anoush ile yürümeye koyulduktan makul bir süre sonra karşımıza bir dere çıktı. Taşlardan seke seke karşıya geçeceğiz. Tam derenin ortasında iken Anoush "_ya çok güzel burası, bi fotoğraf çeksene_" dedi. Normalde Meren'den bu tür taleplerde bulunmak yasak. Fakat o gün özel bir durum söz konusu. Teybi bir gün geriye saralım. Arabayı geride bırakıp patikada yürümeye başladıktan birkaç kilometre sonra Anoush bas-çek tipi fotoğraf makinesini arabada unuttuğunu fark etti ve geri dönüp bir koşu makineyi almak istedi. Benim de hiç vakit kaybedesim yok bu arada. "_E benim fotoğraf makinem ile çekersin_" dedim. "_Ama sen siliyorsun onları hep_" dedi. Haklı kız :( "_O zaman_," dedim, "_önümüzdeki 5 gün için sana tam 20 fotoğraf kredisi veriyorum. İstediğin 20 fotoğrafı sorgusuz sualsiz çekeceğim, sonra da silmeden sana teslim edeceğim. Ne dersin?_". "_Anlaştık :)_". Medeni iki insan gibi tokalaştık ve yürümeye devam ettik. Bu yüzden dereyse dere, martıysa martı, kayıksa kayık. Çekeceğim. Bu yüzden Anoush'un "dere fotoğrafı" talimatı üzerine fotoğraf makinemi elime aldım ve aşağıdaki fotoğrafı çektim:
 
-<img class="aligncenter size-full wp-image-2949" alt="apa-20" src="{{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-apa-20.jpg" width="900" />
+![apa-20]({{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-apa-20.jpg)
 
 O an bilmediğim şey ise bu fotoğrafın bu makine ile çektiğim son fotoğraf olacağı idi.
 
@@ -108,13 +108,13 @@ Bu aşamada sol elimde fotoğraf makinesini tutuyorum, sağ elim ise epey ağır
 
 Bunları geçen gün arkadaşımdan ödünç aldığım makine ile çektim:
 
-<img class="aligncenter size-full wp-image-2950" alt="d700-1" src="{{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-d700-1.jpg" width="900" />
+![d700-1]({{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-d700-1.jpg)
 
-<img class="aligncenter size-full wp-image-2951" alt="d700-2" src="{{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-d700-2.jpg" width="900" />
+![d700-2]({{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-d700-2.jpg)
 
 Lensin diyaframı yerinden çıkmış durumda. Bütün yüzükler birbirine geçmiş, plastik hazne boydan boya çatlamış. Lens tamamen meftah. Fakat işin daha acısı elbette gövdenin akıbeti:
 
-<img class="aligncenter size-full wp-image-2952" alt="d700-4" src="{{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-d700-4.jpg" width="900" />
+![d700-4]({{ site.baseurl }}/images/operasyon-merene-fotograf-makinesi-almacilik-d700-4.jpg)
 
 Çarpmanın etkis ile ayna rayını kırmış. Dahası, makine On/Off düğmesine tepki vermiyor. Velhasılı dağ gibi Nikon D700 de sizlere ömür.
 
@@ -124,9 +124,7 @@ Fotoğraf makinesi kırıldıktan sonra oturdum, kara kara düşündüm. Ve akl
 
 Asıl siz sağ olun arkadaşlar!
 
-<p style="text-align: center;">
-   ***<a name="amanedenrok"></a>
-</p>
+* * *
 
 Neden fotoğraf makinesi konusunda günlüğün okurlarından destek istiyorum?
 
@@ -145,5 +143,3 @@ Başka lenslerim de olduğu için lensi yerine koymasam da olur. Dolayısıyla b
 Durum budur arkadaşlar.
 
 Hepinizi her koşulda öpüyor, şu ana kadar maddi veya manevi destek olmuş herkese teşekkür ediyorum.
-
-<p class="blank">

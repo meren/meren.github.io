@@ -32,116 +32,34 @@ Kendi başıma otururken bir ara dakikalardır bataklığın içine baktığım�
 
 İşte ben, bataklığa bakarken:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-me.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-me.jpg)
 
 * * *
 
 [French Quarter Dolaylarında](http://meren.org/2009/08/in-the-neighborhood-of-french-quarter/) isimli seriden bu yana panorama çekmiyordum. Hem canım istediğinden hem de bataklığa dair olanı diğer türlü aksetmenin mümkün olmadığını düşündüğüm için serinin tamamını panorama çekmeye karar verdim. Hayatımın çok geç bir döneminde keşfettiğim '_gerçek bira lezzeti_'ni nasıl ki her aldığımda şimdi Bolonya'da doktora sonrası araştırma yapmakta olan Murat Gündüz'ü hatırlıyor ve birkaç yudumu ona ithaf ediyorsam, bu fotoğrafları da "_bataklık_" deyince aklıma gelen Arpat, Hüseyin, Meryem ve [Jim Jarmush](http://www.imdb.com/title/tt0090967/) kişilerine ithaf ediyorum (Jim, lütfen fotoğraflara tıklamaktan çekinme, sevgiler, meren).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a title="02" rel="lightbox-swamp" href="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-02.jpg"><img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-02.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-02.jpg)]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-02.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-03.jpg)]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-03.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a title="03" rel="lightbox-swamp" href="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-03.jpg"><img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-03.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-08.jpg)]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-08.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-05.jpg)]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-05.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a title="08" rel="lightbox-swamp" href="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-08.jpg"><img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-08.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-06.jpg)]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-06.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-10.jpg)]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-10.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a title="05" rel="lightbox-swamp" href="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-05.jpg"><img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-05.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-07.jpg)]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-07.jpg)
 
-<br class="blank" />
+[![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-11.jpg)]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-11.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a title="06" rel="lightbox-swamp" href="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-06.jpg"><img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-06.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a title="10" rel="lightbox-swamp" href="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-10.jpg"><img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-10.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a title="07" rel="lightbox-swamp" href="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-07.jpg"><img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-07.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a title="11" rel="lightbox-swamp" href="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-11.jpg"><img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-11.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
-
-<br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <a title="01" rel="lightbox-swamp" href="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-01.jpg"><img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-01.jpg" alt="" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-800px-01.jpg)]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-panorama-1200px-01.jpg)
 
 * * *
 
 Aşağıdaki fotoğrafı ise ne zaman saçma bir şey yapsam "_aa bu günlüğe yazılır ki_" diyerek hatırladığım takipçilerime ithaf etmek isterim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-snake.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/batakligin-gozune-bakip-hmm-demek-swamp-snake.jpg)
 
 Kendisi bir cottonmouth yılanı. Ben böyle geniş açı lensle arkadaşın 20 santimetreden fotoğraflarını çekmeye çalışırken bilmiyordum tabi, ama güzel yerine denk getirip de sokarsa insanı 30 saniye ile 10 dakika arasında öldürebilen bir zehri varmış bu arkadaşın. Bunlardan haberim olmasa da bana doğru ağzını açtığında bir terslik olduğu içime doğmuştu. Ertesi gün Hürriyet Gazetesi'nin New Orleans muadilinin üçüncü sayfasında bir haber: "_Günlük takipçilerine cottonmouth yılanını göstermek isteyen Türk bilim insanı yılanın Allah yarattı demeyip ağzını yüzünü sokması neticesinde hayata gözlerini yumdu. Acılı eş gazetecilere 'bari [Darwin ödülleri](http://www.darwinawards.com/)ne aday gösterilse, çok severdi rahmetli' dedi. Sonraki haber: Meren'in ölümünden sonra ortaya çıkan bikinili fotoğrafları sevenlerini hayal kırıklığına uğrattı_".

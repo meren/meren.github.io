@@ -28,84 +28,34 @@ Dediğim gibi. Markete gidiş ve alışveriş yapış deneyiminin tamamı o kada
 
 Şimdi peynir görüyorum mesela. Peynir reyonlarının önünde at hırsızı bir ileri bir geri dolaşıyorum. "_Meğersem peynirler amma da evrenin en güzel şeyleriymiş di mi meren_" filan diyorum kendi kendime (bazen çok da kendi kendime diyemiyorum, Duygu da duyuyor "_al hangisini istiyorsan da gel hadi_" diyor).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0004.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0004.jpg)
 
 Eskiden annemin canına okurdum _tam yağsız_ beyaz peynir alsın diye. Kadıncağız elinde bir parça 'meren onaylı' beyaz peynir tutarken "_e evladım kireç gibi bu ne tadı var ne tuzu_" derdi tulum peynirlere doğru bir koyunun yeşil çimenleri süzdüğü gibi bakarak. Ben ise "_bak ağzım yara olur sonra_" diye tehdit eder başka bir peyniri ne aldırırdım ne de yerdim. Kadı gibi ketum idim peynir konusunda. Şimdi de öyle dikkate değer bir peynir kültürüm yok, ama keçi peyniridir, bree'dir, tütsülenmiş gouda'dır önüme ne gelirse çılgınca deniyorum (fakat nedendir bilinmez [Artvin](http://meren.org/blog/2009/07/barhalda-7-gun/)'de yediğim peynirleri hiç bir yerde bulamıyorum, o ayrı). Mesela marketler olmasa nasıl hatırlardım bu değişimi, hatırlar mıydım, bilemiyorum.
 
 İşte bu da mesela Duygu ile tanıştıktan sonra varlığını keşfettiğim bir reyon. Oradaki renkli şeylerin tümüne halk arasında 'sebze' deniyor, ismen daha önce duymuş, kendileri ile tencere içinde de bir kaç kez karşılaşmıştım. Fakat tenceredeki ile market reyonundaki halleri arasındaki fark ünlülerin makyajlı/makyajsız fotoğrafları gibi. Her gidişimde yeni bir şey öğreniyorum. Brüksel lahanası diye bir şey var mesela (vallahi diyorum).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0007.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0007.jpg)
 
 Bu arada şu aşağıdaki arkadaş da hayatıma geçen yıl girmiş olan bir bitki. Adı kuşkonmaz imiş (orijinalı "asparagus"). Algıda seçicilik mevzusu mu yoksa gerçekten Türkiye'de pek yetiştirilen bir şey değil mi kendisi bilemiyorum şu anda. Öte yandan kuşkonmaz domates ile harika bir ikili imiş çiftçiler için. Domates bitkisi kuşkonmaza zarar veren böcekleri uzak tutarken kuşkonmaz da domatesin köklerini rahatsız eden bitkilerin çanına ot tıkıyormuş. Bir diğer taraftan antik Yunan'lılar tarafından el üstünde tutulmuş bir bitki olmuş olması, hem coğrafi olarak Türkiye'de de yetişebileceğini hem de kültürel olarak neden yetiştirilmemesi gerektiğini gösteriyor aslında (pis Yunan bitkisi). Fakat çok lezzetli. İnanılır şey değil. Yunanlardan beklemezdim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0014.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0014.jpg)
 
 İnsanın beğenilerinin zaman içerisinde ne kadar çok değişebileceğine dair hayatımdaki en çarpıcı örneklerden birisinin kahramanı da, patlıcandır (bu cümleyi "Miro'dur", "Picasso'dur", "Marcel Duchamp'tır" filan diye bitirecek kadar entelektüel olmadığımı anlayan bir kaç okuru an itibarı ile kaybettiğimi henüz bu satırları yazarken öngörmüş birisi olarak patlıcan örneğinden devam etme konusunda ısrarlı olduğumu bilmenizi isterim, yani "bu yazıda halâ ümit var", "yok yok kesin bir yere bağlayacak" diye okumaya devam ediyorsanız daha fazla vakit kaybetmeyin diye üzerinde durmak istedim). Bendeniz "küçük bir çocuk" olduğumu ima eden herkese aslında nasıl da 20 yaşında olduğunu ve sadece boyunun kısa olduğunu anlatan küçük bir çocukken, patlıcandan fena halde nefret ederdim. Ne zaman patlıcan yesem ağzım yüzüm şişer, dilimde yaralar çıkardı. Hoş o yaralar sevmediğimi defalarca dile getirmeme rağmen patlıcan yemeği yapan annemi protesto etmek için ortaya çıkmış psikolojik harp tekniklerinin bir parçası mıydı, yoksa gerçekten patlıcan içerisindeki etken maddenin ağzımı savaş alanına çevirmesi yüzünden mi patlıcanı sevmezdim pek emin değilim. Her neyse.. Annem "_bence bir gün patlıcanı çok seveceksin_" dedikçe ben patlıcandan daha çok nefret ederdim. Bu durum, aslında 20 yaşında olduğumu söylemenin ne kadar saçma olduğunu anladığım 6'lı-7'li yaşlarıma, black metal'in dünyanın en harika müziği olduğuna kanaât getirdiğim 16'lı-17'li yaşlarıma ve hatta ve hatta 20 yaşında olmakta pek de matah bir şey olmadığını anladığım 20'li yaşlarıma kadar devam etti. Fakat şimdi, 30'lara yaklaştığım şu günlerde patlıcanı çok sevdiğimi itiraf etmekte bir beis görmüyorum. Annemi arayıp "_anne, patlıcan konusunda haklıydın, maydanozdan ise halâ nefret ediyorum, daha ne kadar büyümem gerekiyor?_" diye sorsam mesela, bilebilir mi? Bilemiyorum. En nihayetinde maydanoz için gerçekten hiç ümit olmayabilir.
 
 İnsanın beğenilerinin zaman içerisinde ne kadar çok değişebileceğine dair hayatımdaki en çarpıcı örneklerden bir diğerinin kahramanı ise, bira. Yıllar boyunca benim beğendiğim biralar dışında kalan biraları içenleri büyük bir tatmin ile "_bira içmekten anlamayan zavallılar_" olarak değerlendirdim. Mesela bir süre NASA merkezinde çalışmış olan, şimdilerde ise Almanya'da post-doc olarak bilim hayatına devam eden oşinograf dostumuz Murat Gündüz beni doğru yola getirme konusunda en çok mesai harcayanlardan birisi idi. Kendisi defalarca beni "Michelob Ultra" isimli hiper hafif biranın aslında dünyanın en iyi birası _olmadığına_ ikna etmeye çalışmış fakat muvaffak olamamıştı. Geçenlerde yerel bir bira üreticisi olan Abita'nın bir birasına denk geldim ve insanların Michelob Ultra'ya "_su gibi bu be_" derken ne kastettiğini şaşkınlık içerisinde anladım (hakikaten su gibiymiş lanet şey). Ama üzülme Muratçığım, bazı şeylerin değişmesi için aşılması gereken bir eşik oluyor bazen ve kimi zaman o eşiğin, değişmesi beklenen şey ile hiç bir ilgisi olmayabiliyor. Bu da hayatın bize attığı bizim de sineye çektiğimiz kazıklardan bir diğeridir.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0023.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0023.jpg)
 
 Bu Duygu versus Meren. Yakın bir zamanda değişeceğini zannetmiyorum:
 
-<table border="0" width="100%">
-  <tr>
-    <td style="text-align: right;">
-      <img src="{{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0020.jpg" alt="" />
-    </td>
-    
-    <td style="text-align: center;">
-      vs.
-    </td>
-    
-    <td style="text-align: left;">
-      <img src="{{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0025.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0020.jpg) vs. ![]({{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0025.jpg)
 
 Bu ise bildik son, bunun da yakın zamanda değişeceğini sanmıyorum:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0033.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0033.jpg)
 
 Bu da bokeh aşkına gelsin:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0034.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/patlican-asparagus-ve-bira-Rouses-0034.jpg)
 
 _Bu arada bu alışverişte aldığımız her şeyi görmek isteyen değişik duyguların insanları [buraya](http://picasaweb.google.com/a.murat.eren/Mercado) göz atabilirler._

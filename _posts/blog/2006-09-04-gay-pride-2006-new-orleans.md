@@ -18,50 +18,12 @@ categories:
 ---
 Wikipedia [says](http://en.wikipedia.org/wiki/Gay_Pride): "The gay pride or simply pride campaign of the gay rights movement has three main premises: that people should be proud of what they are, that sexual diversity is a gift, and that sexual orientation and gender identity are inherent and cannot be intentionally altered. Marches celebrating Pride (pride parades) are celebrated worldwide".
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/gay-pride-2006-new-orleans-01-gay-pride-01.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/gay-pride-2006-new-orleans-01-gay-pride-01.jpg)
 
-<br class="blank" /><br class="blank" />
+![]({{ site.baseurl }}/images/gay-pride-2006-new-orleans-02-gay-pride-02.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/gay-pride-2006-new-orleans-02-gay-pride-02.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/gay-pride-2006-new-orleans-03-gay-pride-03.jpg)
 
-<br class="blank" /><br class="blank" />
+![]({{ site.baseurl }}/images/gay-pride-2006-new-orleans-04-gay-pride-04.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/gay-pride-2006-new-orleans-03-gay-pride-03.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" /><br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/gay-pride-2006-new-orleans-04-gay-pride-04.jpg" alt="" />
-    </td>
-  </tr>
-</table>
-
-<br class="blank" /><br class="blank" />
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/gay-pride-2006-new-orleans-05-gay-pride-05.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/gay-pride-2006-new-orleans-05-gay-pride-05.jpg)

@@ -54,250 +54,110 @@ Maxton şöyle diyor giriş yazısının sonunda:
 
 Fotoğrafları izlerken insan ne demek istediğini daha iyi anlıyor.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-justin-maxon-01.jpg" alt="" /></p> 
-      
-      <p>
-        <em><small>© Justin Maxon</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-justin-maxon-01.jpg)
+_© Justin Maxon_
 
-        <p>
-          Yukarıdaki fotoğrafta Rita, nişanlısı ile yatakta uzanırken rasgele bir kurşunun isabet etmesi sonucu hayatını kaybeden kız kardeşi için ağıt yakıyor. Aile ve yakınları cinayeti protesto etmek için 7 gün boyunca mahallenin etrafında yürümüşler.
-        </p>
+Yukarıdaki fotoğrafta Rita, nişanlısı ile yatakta uzanırken rasgele bir kurşunun isabet etmesi sonucu hayatını kaybeden kız kardeşi için ağıt yakıyor. Aile ve yakınları cinayeti protesto etmek için 7 gün boyunca mahallenin etrafında yürümüşler.
 
-        <table border="0" width="100%">
-          <tr>
-            <td align="center">
-              <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-justin-maxon-02.jpg" alt="" /></p> 
-              
-              <p>
-                <em><small>© Justin Maxon</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-justin-maxon-02.jpg)
+_© Justin Maxon_
 
-                <p>
-                  Yukarıda hava kirliliğinin mesulü fabrikalar, aşağıda Bresson mu çekmiş, <a href="http://meren.org/blog/2008/10/james-nachtwey/">Nachtwey</a> mi çekmiş karar veremediğiniz bir Chester sokağı.
-                </p>
+Yukarıda hava kirliliğinin mesulü fabrikalar, aşağıda Bresson mu çekmiş, [Nachtwey](http://meren.org/blog/2008/10/james-nachtwey/) mi çekmiş karar veremediğiniz bir Chester sokağı.
 
-                <table border="0" width="100%">
-                  <tr>
-                    <td align="center">
-                      <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-justin-maxon-03.jpg" alt="" /></p> 
-                      
-                      <p>
-                        <em><small>© Justin Maxon</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-justin-maxon-03.jpg)
+_© Justin Maxon_
 
-                        <p>
-                          Serinin tamamı burada, kesinlikle izlemelisiniz: <a href="http://www.fotovisura.com/user/JustinMaxon/view/when-the-spirit-moves">http://www.fotovisura.com/user/JustinMaxon/view/when-the-spirit-moves</a>
-                        </p>
+Serinin tamamı burada, kesinlikle izlemelisiniz: <http://www.fotovisura.com/user/JustinMaxon/view/when-the-spirit-moves>
 
-                        <p style="text-align: center;">
-                          ***
-                        </p>
+* * *
 
-                        <p>
-                          İkinci sırada Andrea Star var. Birincilere karşı kronik bir antipati mi besliyorum, ikinciler gerçekten her zaman birincilerden daha iyi mi oluyor emin değilim. Her ne kadar Maxon'un projesi beni çok etkilediyse de Andrea Star kesinlikle muazzam ötesi bir iş çıkarmış.
-                        </p>
+İkinci sırada Andrea Star var. Birincilere karşı kronik bir antipati mi besliyorum, ikinciler gerçekten her zaman birincilerden daha iyi mi oluyor emin değilim. Her ne kadar Maxon'un projesi beni çok etkilediyse de Andrea Star kesinlikle muazzam ötesi bir iş çıkarmış.
 
-                        <p>
-                          Kendisi 2007'den beri alışageldik toplumun öteki tarafında yaşayan evsizlerin dayanıklılığı ve insanlığı üzerine bir hikaye olan 'The Urban Cave' isimli projesi üzerinde çalışıyormuş.
-                        </p>
+Kendisi 2007'den beri alışageldik toplumun öteki tarafında yaşayan evsizlerin dayanıklılığı ve insanlığı üzerine bir hikaye olan 'The Urban Cave' isimli projesi üzerinde çalışıyormuş.
 
-                        <p>
-                          Çıkmaz sokaklarda, tren istasyonlarında, tünellerin altında, inşaatlarda yaşayan, oradan oraya sürüklenen insanların hikayesini konu alan bir proje bu. Onları tanıyan, anlayan birisinin elinden çıktığı da aşikar.
-                        </p>
+Çıkmaz sokaklarda, tren istasyonlarında, tünellerin altında, inşaatlarda yaşayan, oradan oraya sürüklenen insanların hikayesini konu alan bir proje bu. Onları tanıyan, anlayan birisinin elinden çıktığı da aşikar.
 
-                        <p>
-                          Fotoğraflar ve altlarındaki hikayeler zaten hissettiriyor, fakat Star evsizler ile ilgili deneyimini şu şekilde özetliyor yazısının sonunda:
-                        </p>
+Fotoğraflar ve altlarındaki hikayeler zaten hissettiriyor, fakat Star evsizler ile ilgili deneyimini şu şekilde özetliyor yazısının sonunda:
 
-                        <blockquote>
-                          <p>
-                            Kırılgan ve dayanıklı, trajik ve güzel, kendi kendini yok eden yine de ayakta kalan bu evsiz erkek ve kadınlar sadece insan. Ne bizden daha fazla, ne daha az: onlar bizim bir parçamız. Ve değiller de aynı zamanda... Sokağın gölgelerinde hiçbir şey basit değil.
-                          </p>
-                        </blockquote>
+> Kırılgan ve dayanıklı, trajik ve güzel, kendi kendini yok eden yine de ayakta kalan bu evsiz erkek ve kadınlar sadece insan. Ne bizden daha fazla, ne daha az: onlar bizim bir parçamız. Ve değiller de aynı zamanda... Sokağın gölgelerinde hiçbir şey basit değil.
 
-                        <p>
-                          Cesur ve merhametli Andrea'nın fotoğraflarından birkaça tanesi aşağıda.
-                        </p>
+Cesur ve merhametli Andrea'nın fotoğraflarından birkaça tanesi aşağıda.
 
-                        <p>
-                          Lisa ve Chuck, bir restoranda yemek paylaşırken:
-                        </p>
+Lisa ve Chuck, bir restoranda yemek paylaşırken:
 
-                        <table border="0" width="100%">
-                          <tr>
-                            <td align="center">
-                              <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-01.jpg" alt="" /></p> 
-                              
-                              <p>
-                                <em><small>© Andrea Star</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-01.jpg)
+_© Andrea Star_
 
-                                <p>
-                                  Lisa ve Chuck sokakta şakayla karışık kavga ederken:
-                                </p>
+Lisa ve Chuck sokakta şakayla karışık kavga ederken:
 
-                                <table border="0" width="100%">
-                                  <tr>
-                                    <td align="center">
-                                      <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-02.jpg" alt="" /></p> 
-                                      
-                                      <p>
-                                        <em><small>© Andrea Star</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-02.jpg)
+_© Andrea Star_
 
-                                        <p>
-                                          Lisa ve Chuck hastanede. Lisa iş dönüşü bir saldırı ardında tecavüze uğramış:
-                                        </p>
+Lisa ve Chuck hastanede. Lisa iş dönüşü bir saldırı ardında tecavüze uğramış:
 
-                                        <table border="0" width="100%">
-                                          <tr>
-                                            <td align="center">
-                                              <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-03.jpg" alt="" /></p> 
-                                              
-                                              <p>
-                                                <em><small>© Andrea Star</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-03.jpg)
+_© Andrea Star_
 
-                                                <p>
-                                                  Birkaç aylık hamile olan Lisa doğacak bebeği için bir şeyler topluyor:
-                                                </p>
+Birkaç aylık hamile olan Lisa doğacak bebeği için bir şeyler topluyor:
 
-                                                <table border="0" width="100%">
-                                                  <tr>
-                                                    <td align="center">
-                                                      <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-04.jpg" alt="" /></p> 
-                                                      
-                                                      <p>
-                                                        <em><small>© Andrea Star</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-04.jpg)
+_© Andrea Star_
 
-                                                        <p>
-                                                          2004 yılından beri New York sokaklarında karton kutular içerisinde yaşayan Willy'nin evi:
-                                                        </p>
+2004 yılından beri New York sokaklarında karton kutular içerisinde yaşayan Willy'nin evi:
 
-                                                        <table border="0" width="100%">
-                                                          <tr>
-                                                            <td align="center">
-                                                              <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-05.jpg" alt="" /></p> 
-                                                              
-                                                              <p>
-                                                                <em><small>© Andrea Star</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-05.jpg)
+_© Andrea Star_
 
-                                                                <p>
-                                                                  Pamuk Prenses (sokak adı), kapıyı açık bırakması karşılığında duş almasına izin veren arkadaşının evinde yıkanırken:
-                                                                </p>
+Pamuk Prenses (sokak adı), kapıyı açık bırakması karşılığında duş almasına izin veren arkadaşının evinde yıkanırken:
 
-                                                                <table border="0" width="100%">
-                                                                  <tr>
-                                                                    <td align="center">
-                                                                      <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-06.jpg" alt="" /></p> 
-                                                                      
-                                                                      <p>
-                                                                        <em><small>© Andrea Star</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-andrea-star-06.jpg)
+_© Andrea Star_
 
-                                                                        <p>
-                                                                          Kareler hem çok tanıdık hem çok yabancı. Fakat kesinlikle çok güçlü.
-                                                                        </p>
+Kareler hem çok tanıdık hem çok yabancı. Fakat kesinlikle çok güçlü.
 
-                                                                        <p>
-                                                                          Andrea Star'ın farklı karakterleri derin bir şekilde belgelediği 52 fotoğraflık serinin tamamı burada: <a href="http://www.fotovisura.com/user/Areese1230/view/the-urban-cave">http://www.fotovisura.com/user/Areese1230/view/the-urban-cave</a>
-                                                                        </p>
+Andrea Star'ın farklı karakterleri derin bir şekilde belgelediği 52 fotoğraflık serinin tamamı burada: <http://www.fotovisura.com/user/Areese1230/view/the-urban-cave>
 
-                                                                        <p style="text-align: center;">
-                                                                          <a href="http://www.fotovisura.com/user/Areese1230/view/the-urban-cave"></a>***
-                                                                        </p>
+* * *
 
-                                                                        <p>
-                                                                          Üçüncü sırada Patricia var.
-                                                                        </p>
+Üçüncü sırada Patricia var.
 
-                                                                        <p>
-                                                                          Patricia yarışmada üçüncü olan seride yer alan fotoğrafları çekmeye başlamasından 20 yıl öncesinden bu yana <em>multiple sclerosis</em> ile yaşıyormuş.
-                                                                        </p>
+Patricia yarışmada üçüncü olan seride yer alan fotoğrafları çekmeye başlamasından 20 yıl öncesinden bu yana _multiple sclerosis_ ile yaşıyormuş.
 
-                                                                        <p>
-                                                                          Türkçe'ye 'multipl skleroz' şeklinde çevrilmiş olan bu hastalık son derece tatsız bir merkezi sinir sistemi rahatsızlığı. Eğer House, MD izliyorsanız, dizi içerisinde sürekli 'MS' diye anılan hastalık bu işte. Ne sebebi tam olarak bilinen ne de tedavisine dair ciddi bir ümit olan bu karmaşık hastalık, sinir tellerinin etrafındaki miyelin kılıfın dejenerasyonu ile kendisini gösteriyor. Vücutta, bir evin elektrik tellerini kemiren farelerin ev içinde neden olduğu problemlere benzer problemler baş gösteriyor.
-                                                                        </p>
+Türkçe'ye 'multipl skleroz' şeklinde çevrilmiş olan bu hastalık son derece tatsız bir merkezi sinir sistemi rahatsızlığı. Eğer House, MD izliyorsanız, dizi içerisinde sürekli 'MS' diye anılan hastalık bu işte. Ne sebebi tam olarak bilinen ne de tedavisine dair ciddi bir ümit olan bu karmaşık hastalık, sinir tellerinin etrafındaki miyelin kılıfın dejenerasyonu ile kendisini gösteriyor. Vücutta, bir evin elektrik tellerini kemiren farelerin ev içinde neden olduğu problemlere benzer problemler baş gösteriyor.
 
-                                                                        <p>
-                                                                          Patricia'nın hastalığı geçen yıllar içerisinde kademe kademe kötüye gitmiş. Yürüyebilen bir insanken ancak bastonla yürüyebilen bir insana, bastonla yürüyebilen bir insanken tekerlekli sandalyeye mahküm olmuş.
-                                                                        </p>
+Patricia'nın hastalığı geçen yıllar içerisinde kademe kademe kötüye gitmiş. Yürüyebilen bir insanken ancak bastonla yürüyebilen bir insana, bastonla yürüyebilen bir insanken tekerlekli sandalyeye mahküm olmuş.
 
-                                                                        <p>
-                                                                          Patricia son 15 ayında hayatının en sıradan anlarını belgeliyormuş. "<em>Güzel fotoğraflar çekmek istiyordum, fakat daha önemlisi gerçeği istedim</em>" diyor giriş yazısında. Bu projeye başlamadan önce bir engelli olarak görülmekten ne kadar utanç duyduğunun farkında değilmiş mesela. Kendi deyimi ile "<em>düşüşlerini, pençe gibi ellerini, yatağa girip çıkmaktaki zorlanmalarını, kendi yemeğini kendi yiyememesini"</em> tüm kamu ile paylaşacağı bu projesi ilerledikçe, dünya içerisindeki eşsiz varolma şekli ile daha barışık hale gelmeye başlamış. Fotoğraf makinesinin lensinden bakınca, engeli utanç verici değil '<em>enteresan</em>' görünmeye başlamış Patricia'ya.
-                                                                        </p>
+Patricia son 15 ayında hayatının en sıradan anlarını belgeliyormuş. "_Güzel fotoğraflar çekmek istiyordum, fakat daha önemlisi gerçeği istedim_" diyor giriş yazısında. Bu projeye başlamadan önce bir engelli olarak görülmekten ne kadar utanç duyduğunun farkında değilmiş mesela. Kendi deyimi ile "_düşüşlerini, pençe gibi ellerini, yatağa girip çıkmaktaki zorlanmalarını, kendi yemeğini kendi yiyememesini"_ tüm kamu ile paylaşacağı bu projesi ilerledikçe, dünya içerisindeki eşsiz varolma şekli ile daha barışık hale gelmeye başlamış. Fotoğraf makinesinin lensinden bakınca, engeli utanç verici değil '_enteresan_' görünmeye başlamış Patricia'ya.
 
-                                                                        <p>
-                                                                          Şu paragrafı da olduğu gibi çevirmeden geçemeyeceğim, sosyal sorumlu fotoğrafçıların buradan çıkaracağı bir şeyler olabilir:
-                                                                        </p>
+Şu paragrafı da olduğu gibi çevirmeden geçemeyeceğim, sosyal sorumlu fotoğrafçıların buradan çıkaracağı bir şeyler olabilir:
 
-                                                                        <blockquote>
-                                                                          <p>
-                                                                            Eski bir sanatçı olarak ne zaman engellileri konu alan bir photo-essay ya da makale görsem eseri hem fotoğrafik hem de kişisel açıdan tartıyorum. Fotoğraflar mükemmel olsa da, engelsiz fotoğrafçılar sık sık beraber çalıştıkları engelli insanları ya cesur, ya acınası, ya da bu ikisinin bir karışımı olarak gösterme tuzağına düşüyorlar. Engel ile yaşayan bir kadın olarak ne cesur ne de acınası halde olmadığımı biliyordum; sadece bana denk gelen hayatı dolu dolu yaşamak için elimden geleni yapıyordum. 2008 yılında bir Haziran sabahı bunun bana tam olarak nasıl göründüğünü göstermenin vaktinin geldiğine karar verdim.
-                                                                          </p>
-                                                                        </blockquote>
+> Eski bir sanatçı olarak ne zaman engellileri konu alan bir photo-essay ya da makale görsem eseri hem fotoğrafik hem de kişisel açıdan tartıyorum. Fotoğraflar mükemmel olsa da, engelsiz fotoğrafçılar sık sık beraber çalıştıkları engelli insanları ya cesur, ya acınası, ya da bu ikisinin bir karışımı olarak gösterme tuzağına düşüyorlar. Engel ile yaşayan bir kadın olarak ne cesur ne de acınası halde olmadığımı biliyordum; sadece bana denk gelen hayatı dolu dolu yaşamak için elimden geleni yapıyordum. 2008 yılında bir Haziran sabahı bunun bana tam olarak nasıl göründüğünü göstermenin vaktinin geldiğine karar verdim.
 
-                                                                        <p>
-                                                                          Patricia'nın projesi bana <a href="http://meren.org/blog/2009/06/babamla-gunlerim/">Babamla Günlerim</a> isimli çalışmayı hatırlattı. Yoğunluk itibarı ile olsa gerek.
-                                                                        </p>
+Patricia'nın projesi bana [Babamla Günlerim](http://meren.org/blog/2009/06/babamla-gunlerim/) isimli çalışmayı hatırlattı. Yoğunluk itibarı ile olsa gerek.
 
-                                                                        <p>
-                                                                          Projeden birkaç fotoğraf:
-                                                                        </p>
+Projeden birkaç fotoğraf:
 
-                                                                        <table border="0" width="100%">
-                                                                          <tr>
-                                                                            <td align="center">
-                                                                              <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-patricia-01.jpg" alt="" /></p> 
-                                                                              
-                                                                              <p>
-                                                                                <em><small>© Patricia</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-patricia-01.jpg)
+_© Patricia_
 
-                                                                                <table border="0" width="100%">
-                                                                                  <tr>
-                                                                                    <td align="center">
-                                                                                      <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-patricia-02.jpg" alt="" /></p> 
-                                                                                      
-                                                                                      <p>
-                                                                                        <em><small>© Patricia</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-patricia-02.jpg)
+_© Patricia_
 
-                                                                                        <table border="0" width="100%">
-                                                                                          <tr>
-                                                                                            <td align="center">
-                                                                                              <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-patricia-04.jpg" alt="" /></p> 
-                                                                                              
-                                                                                              <p>
-                                                                                                <em><small>© Patricia</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-patricia-04.jpg)
+_© Patricia_
 
-                                                                                                <table border="0" width="100%">
-                                                                                                  <tr>
-                                                                                                    <td align="center">
-                                                                                                      <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-patricia-05.jpg" alt="" /></p> 
-                                                                                                      
-                                                                                                      <p>
-                                                                                                        <em><small>© Patricia</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-patricia-05.jpg)
+_© Patricia_
 
-                                                                                                        <table border="0" width="100%">
-                                                                                                          <tr>
-                                                                                                            <td align="center">
-                                                                                                              <img src="{{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-patricia-06.jpg" alt="" /></p> 
-                                                                                                              
-                                                                                                              <p>
-                                                                                                                <em><small>© Patricia</small></em></td> </tr> </tbody> </table>
+![]({{ site.baseurl }}/images/uc-proje-yoksul-evsiz-ve-engelli-patricia-06.jpg)
+_© Patricia_
 
-                                                                                                                <p>
-                                                                                                                  Buradan hepinizin huzurunda kendisine seslenmek istiyorum: Patricia, canımsın.
-                                                                                                                </p>
+Buradan hepinizin huzurunda kendisine seslenmek istiyorum: Patricia, canımsın.
 
-                                                                                                                <p>
-                                                                                                                  Serisinin tamamını buradan görüntüleyebilirsiniz: <a href="http://www.fotovisura.com/user/playdorsey/view/falling-into-place">http://www.fotovisura.com/user/playdorsey/view/falling-into-place</a>
-                                                                                                                </p>
+Serisinin tamamını buradan görüntüleyebilirsiniz: <http://www.fotovisura.com/user/playdorsey/view/falling-into-place>
 
-                                                                                                                <p style="text-align: center;">
-                                                                                                                  ***
-                                                                                                                </p>
+* * *
 
-                                                                                                                <p>
-                                                                                                                  Visura'nın tüm kazananları ise burada: <a href="http://blog.fotovisura.com/2010/12/fotovisura-grant-winners">http://blog.fotovisura.com/2010/12/fotovisura-grant-winners</a>.
-                                                                                                                </p>
+Visura'nın tüm kazananları ise burada: <http://blog.fotovisura.com/2010/12/fotovisura-grant-winners>.
 
-                                                                                                                <p>
-                                                                                                                  İlk üçte yer almayan çalışmalar arasında da çok etkileyici olanları var. Boş kaldıkça göz atmanızı tavsiye ederim.
-                                                                                                                </p>
+İlk üçte yer almayan çalışmalar arasında da çok etkileyici olanları var. Boş kaldıkça göz atmanızı tavsiye ederim.

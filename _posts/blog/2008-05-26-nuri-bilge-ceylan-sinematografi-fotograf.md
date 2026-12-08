@@ -30,23 +30,15 @@ Ceylan'ı sadece sinemadan tanıyanlar kendisinin ne kadar başarılı bir foto�
 
 İşte sinemadan önce fotoğrafla ilgilenen, sinema ile fotoğraf yaşantısına ara veren, daha sonra sinema ve fotoğrafa verdiği ağırlığı bir nebze olsun dengelediği serisinden, [Sinemaskop Türkiye](http://www.nuribilgeceylan.com/photography/turkeycinemascope1.php?sid=1)'den bir kaç kare, lütfen serinin tamamını görüntülemeyi ihmal etmeyin:
 
-<p align="center">
-  <img src="{{ site.baseurl }}/images/nuri-bilge-ceylan-sinematografi-fotograf-sardes.jpg" border="0" alt="" />
-</p>
+![]({{ site.baseurl }}/images/nuri-bilge-ceylan-sinematografi-fotograf-sardes.jpg)
 
-<p align="center">
-  <img src="{{ site.baseurl }}/images/nuri-bilge-ceylan-sinematografi-fotograf-villageboyararat.jpg" border="0" alt="" />
-</p>
+![]({{ site.baseurl }}/images/nuri-bilge-ceylan-sinematografi-fotograf-villageboyararat.jpg)
 
-<p align="center">
-  <img src="{{ site.baseurl }}/images/nuri-bilge-ceylan-sinematografi-fotograf-maninmardin.jpg" border="0" alt="" />
-</p>
+![]({{ site.baseurl }}/images/nuri-bilge-ceylan-sinematografi-fotograf-maninmardin.jpg)
 
 Bu arada yukarıdaki seriyi 40.000 dolar değerinde, 160 milyon piksellik, on-the-fly HDR yapabilen küçük bir canavar olan Seitz Roundshot D3 ile çektiğini belirtmek istiyorum ki evde denemeyin:
 
-<p align="center">
-  <img src="{{ site.baseurl }}/images/nuri-bilge-ceylan-sinematografi-fotograf-Seitz-6x17-Digital-front-ri.jpg" border="0" alt="" />
-</p>
+![]({{ site.baseurl }}/images/nuri-bilge-ceylan-sinematografi-fotograf-Seitz-6x17-Digital-front-ri.jpg)
 
 Kendisini sahip olduğu "ülke sevgisi" ile tanımlamayacak kadar muvaffak, ülkesini ve güzelliklerini unutmayacak kadar akıllı, bu hislerini dile getirecek kadar tatlı, sıcak insan. Hastasıyım.
 

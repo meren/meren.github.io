@@ -23,52 +23,27 @@ Benim çok etkileyici bulduğum bir kaç fotoğrafa da yer vereyim, ne ile karş
 
 Wojciech Grzedzinski'nin Belgesel kategorisi içindeki Gündemdeki Mevzular dalında jüri tarafından birinciliğe layık görülen serisinde çok çarpıcı fotoğraflar var. Gürcistan ve Rusya arasındaki gerginlikten.. Her sene bu tip bir serinin bu denli üzücü görüntüleri bize ulaştırmasına vesile olan bu gezegen ve insanlarına karşı arada bir nefret duymamak mümkün mü, bilemiyorum. Şu aşağıdaki fotoğraftaki yaşlıların bu manzaraya tanık olmaktansa yerde yatan gencin yerinde olmayı tercih edecek bir halde olduklarını hissetmek beni anlatılmaz duygulara gark ediyor.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sony-dunya-fotograf-odulleri-2009-Wojciech_Grzedzinski_gundem-1st.png" alt="" /><br /> <em><small>© Wojciech Grzedzinski</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sony-dunya-fotograf-odulleri-2009-Wojciech_Grzedzinski_gundem-1st.png)
+_© Wojciech Grzedzinski_
 
 Yarışmaya fotoğrafçılar Amatör ve Profesyonel olarak katılıyorlar. Aşağıdaki fotoğraf amatör fotoğrafçılar arasından Müzik kategorisinde birinci seçilen fotoğraf. Müzik kategorisine tıklarken nedense aklımda Batılı bir grubun ya da sanatçının yanarlı-dönerli bir sahnede yapmacık bir karizma, şımarık bir duruş ile hayranlarına armağan ettiği bir fotoğraf ile karşılaşacağım düşüncesi vardı her nedense. Heyecansız bir tıklamanın ardından karşılaştığım Kushal Gangopadhyay'ın bu fotoğrafına aşık oldum açıkçası.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sony-dunya-fotograf-odulleri-2009-Kushal_Gangopadhyay_music_A.png" alt="" /><br /> <em><small>© Kushal Gangopadhyay</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sony-dunya-fotograf-odulleri-2009-Kushal_Gangopadhyay_music_A.png)
+_© Kushal Gangopadhyay_
 
 Tamany Baker'ın Sanat kategorisindeki kurgu dalında birinciliğe layık görülen serisi, izlediğim tüm fotoğraf serileri arasında beni en çok etkileyen seri oldu. Üstün bir hayal gücü.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sony-dunya-fotograf-odulleri-2009-Tamany_Baker_fine_art_concept-1st.png" alt="" /><br /> <em><small>© Tamany Baker</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sony-dunya-fotograf-odulleri-2009-Tamany_Baker_fine_art_concept-1st.png)
+_© Tamany Baker_
 
 Bu tip fotoğraf ödüllerinde en beğendiğim fotoğraflar genellikle ikincilik ya da üçüncülük alanlar arasından çıkar. Tamany Baker bu geleneği bir üstteki serisi ile bozmuş olsa da Martin Borgen'in aşağıdaki fotoğrafının da içinde olduğu ve Sanat kategorisi altındaki Portre dalında ikinciliğe layık görülmüş serisi hastalıklı güzel.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sony-dunya-fotograf-odulleri-2009-Martin_Bogren_fine_art_portrait-2nd.png" alt="" /><br /> <em><small>© Martin Borgen</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sony-dunya-fotograf-odulleri-2009-Martin_Bogren_fine_art_portrait-2nd.png)
+_© Martin Borgen_
 
 Bir diğer muazzam seri de Ohm Phanpiroj'dan. Belgesel kategorisinin altındaki Sanat/Eğlence dalında üçüncü olmuş seri transseksüellerin kimlik bunalımını irdeliyor; gören gözler için çok üzücü. İnsanları çıkmazlara, bunalımlara sürükleyen saçma toplumsal kabullere lanet etmemek elde değil.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sony-dunya-fotograf-odulleri-2009-Ohm_Phanpiroj_documentary-3rd.png" alt="" /><br /> <em><small>© Ohm Phanpiroj</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sony-dunya-fotograf-odulleri-2009-Ohm_Phanpiroj_documentary-3rd.png)
+_© Ohm Phanpiroj_
 
 Sony Dünya Fotoğraf Ödülleri'ne ve sonuçlarına daha önce hiç göz atmamıştım, fakat fotojournalizm ile beraber sanat ve reklam fotoğraflarını da değerlendiriyor olması WorldPhoto'dan daha çok sevmeme neden oldu bu etkinliği. Ellerine sağlık.

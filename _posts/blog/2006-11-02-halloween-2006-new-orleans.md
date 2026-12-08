@@ -21,23 +21,11 @@ Halloween'de dışardaydım. İnsanları izledim. Bazen Amerikalıların umutsuz
 
 "Dünyanın bir sürü ülkesinde yıllardır dökülen kanların sorumlularını seçenler bu insanlar mı yani?" demekten kendimi alamıyorum. Bu insanların nasıl bu kadar yüzeysel, yalnız, mutsuz, tedirgin ve doyumsuz bir hale geldiğini ile ilgili tahminlerim var, fakat yine de net bir şekldie bilmiyorum. Siz de Amerika'nın son 50 yılını benim gibi kaçıranlardansanız üzülmeyin, bu geçişi anlamak için halâ bir şansımız var. Çünkü burada yapılan her şeyin bir tekrarı Türk medyası tarafından sırası ile icra ediliyor. Her neyse.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halloween-2006-new-orleans-05-05.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halloween-2006-new-orleans-05-05.jpg)
 
 Bu memlekette insanlar birbirleri ile konuşmak ve iletişim halinde olmak için geçerli bir neden arıyorlar. Örneğin bir partide birilerinin diğerlerinin yanına gitmesi ve "merhaba" demesi çok normal. Ya da Halloween'de birisinin kostümünün ne kadar muhteşem olduğundan dem vurup onunla sohbet etmek, yine çok normal.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halloween-2006-new-orleans-06-06.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halloween-2006-new-orleans-06-06.jpg)
 
 Bununla beraber geriye kalan "günlük yaşam" zamanlarında herkes o kadar tedirgin görünüyor ki, geçerli bir nedeniniz yoksa birisi ile konuşmaya çalışmanızın karşıdaki tarafından bir tehdit unsuru gibi algılanması işten bile değil. İnsanların sokakta birbirlerinin yarım metre ötesinden geçerken sessizce de olsa "excuse me" demesinin sebebinin "nezaket" ve "saygı" ile ilgili bir şeyler olduğunu düşünmüş olsam da şimdi kafamda bir şeyler yerine pek güzel oturuyor. Buraya geldiğimden beri herhangi bir Amerikalı ile yaptığım herhangi bir sohbeti, İstanbul'da tanıştığım taksicilerden herhangi birisi ile yaptığım ayaküstü sohbetlere dahi değişmem.
 
@@ -69,32 +57,14 @@ Halloween akşamı dışarda geçirdiğim süre boyunca hiç bir bara girmedim. 
 
 Amerikalılar her ne kadar kendilerine ait bir bayram da sansalar, Halloween'in kökeni milattan önce 5. yüzyıla, Kelt'lere kadar uzanıyor. O zamanlar insanlar yaz ayının bitişine denk gelen bu tarihlerde o sene ölmüş olan ruhların ortaya çıkıp kendilerine beden aradıklarına inanıyorlarmış (bu konuda ne kadar ciddilermiş bilmiyorum). Bu etkinliğin kapsamı ise, bedenlerinin ele geçirilmesine engel olmak isteyen insanların ruhları korkutmak ve eli boş döndürmek için kostümler giyerek ortada ürkünç şekilde dolaşmaları imiş. Böylece Halloween'in gerçek ruhları kendilerine hiç bir beden bulamadan geri dönerlermiş. İşte yukarıda beni etkilediğini söylediğim iki stereotipten birisini 'gerçek halloween ruhları'na benzettim; bir ümitle gelen fakat eli boş dönen, bir açıdan bakınca durumuna üzülünebilecek "yalnızlar" analojisi ile... Ortamda azımsanmayacak sayıda, kostüm hazırlamış, onu giyip gelmiş ve olan biteni tek başına izleyen insan vardı. Bir şekilde içerde olmak isteyip, gereken hazırlığı yapıp, fakat vakit geldiğinde bir türlü cesaret edemeyen ve dışarda kalanın pişmanlığı ve dargınlığı ile izliyorlardı sanki etrafta olan biteni. Halloween'in gerçek ruhları... Açıkçası Halloween kafamda bu insanlar ile anlamını buldu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halloween-2006-new-orleans-03-03.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halloween-2006-new-orleans-03-03.jpg)
 
 Ve elbette tamamen ayrı bir dünyada yaşayan siyahlar. Gece boyunca bir kaç istisna dışında hiç kostüm giymiş olan siyaha rastlamamama rağmen her zamankinden daha kalabalık olmaları aslında bu eğlenceyi önemsediklerine dair bir işaretti benim için. "Bir şekilde sizi görmek, kendimizi göstermek istiyoruz fakat bu aptal şeyin bir parçası değiliz ve eğlenemeyecek kadar çok kızgınız tamam mı? Sizi affetmediğimizi hatırlatmak için geldik, bir arkadaşa bakıp çıkacağız!" bakışları ile caddelere teşrif etmiş siyahi gençlerin bir kısmı oradan oraya sanki acilen bir yere yetişmeleri gerekiyor ve tamamen mecburiyetten ötürü insanların eğlendiği bu sokaklardan geçiyormış gibi hareket ederken, bir kısmı da kızgın repçi/gang bakışları ile "diğer arkadaşlarımızı bekliyoruz, yoksa elbette bu aptal ortamda durmaya hiç niyetimiz yok" ifadeleri ile ortalığı süzüyordu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halloween-2006-new-orleans-07-07.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halloween-2006-new-orleans-07-07.jpg)
 
 Öte yandan Halloween'in benim için tek korkunç yanı yukarıda anlattıklarım değildi ve Halloween'de insanın korkulacak hiç bir şey ile karşılaşmayacağını sananlar aldanıyorlar.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/halloween-2006-new-orleans-09-09.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/halloween-2006-new-orleans-09-09.jpg)
 
- <span style="font-style: italic; color: #666666;">* "Murder 1 Boys" isimli fotoğraf [B. Duygu Özpolat](http://biyolokum.blogspot.com) tarafından çekildi.</span>
+ <span style="color: #666666;">_* "Murder 1 Boys" isimli fotoğraf [B. Duygu Özpolat](http://biyolokum.blogspot.com) tarafından çekildi._</span>

@@ -30,17 +30,7 @@ Sonra okuyup araştırınca flaşın ürettiği ışığı nasıl dönüştürü
 
 Daha sonra da tek bir flaş ile bu işin asla benim istediğim gibi olmayacağını kavrayıp SB-900 ile senkron kullanmak için bir flaş daha aldım: SB-600. Basit ışık dönüştürücüler, ışık ayakları, şemsiyeler filan derken bir flaş ile başlayan macera -biraz abartacak olursam- bir asistan olmadan taşınamayacak bir ekipman yığını haline gelmeye başladı. Sonrasında da belki beni Radiopopper'lar, Elinchrom setler bekliyordu (ama kimse bunlardan [Duygu](http://www.biyolokum.com/)'ya bahsetmiyordu, hepsi içimizden içimizden konuşuluyordu).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="right">
-      <img title="SB-900" src="{{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-sb-900.jpg" alt="" />
-    </td>
-    
-    <td align="left">
-      <img title="SB-600" src="{{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-sb-600.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-sb-900.jpg "SB-900") ![]({{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-sb-600.jpg "SB-600")
 
 SB-600'ü SB-900 üzerinden yönetebiliyorsunuz. SB-900'ü "master" kipine, SB-600'ü de "slave" kipine alınca iki flaş da birbirleri ile kızılötesi sinyaller ile iletişip senkron bir şekilde patlıyorlar. Bunun için fiziksel olarak birbirlerini görmeleri vesaire gerekiyor, dolayısıyla çok güvenilir değil, fakat wireless çözümler de çok ucuz sayılmaz. Eğer konu bir yere kaçmıyorsa bu düzenek de rahat rahat ayarlanabiliyor (ayrıca Nikon'un SLR fotoğraf makineleri üzerindeki built-in flaşlar da "master" kipinde çalışıp diğer flaşları yönetebiliyor). Ayrıca imkanların kısıtlı olduğu durumlar yaratıcılığın besin kaynağıdır, dolayısıyla bir problem yok..
 
@@ -48,63 +38,27 @@ Geçenlerde buradaki en sevdiğimiz arkadaşlarımızdan olan Eric ve Virginia "
 
 Neden sonra aklıma flaşlarım geldi. "_Yürüyün bakem_" dedim ve dışarıya çıkardım bunları. Evden bir koltuk indirdim aşağıya, yolun ortasına koydum. Koltuğun hemen sol tarafına üzerinde şemsiye olan SB-600 takılı ışık sehpasını ("light stand" — Türkçe'si ne ola ki bunun?) koydum. Fotoğraf makineme de SB-900'ü taktım. Buncağızlar beni apartmanın girişinden izliyorlar. Koltuğu işaret edip "_oturun_" dedim, kikirdeye kikirdeye geldiler, "_buraya mı oturacağız? yolun ortasına?_" dedi Virginia, ben "_he_" deyince oturdular. Işığı filan ayarlamaya çalışıyorum. O sırada Eric "_Meren, araba geliyor_" dedi. Virginia "_ya kalkalım adam geçsin, sonra çekeriz, ay_" diyerek Eric'in sözlerini bir bayan zarafeti ile tekrar etti. Fotoğrafçı oturun dedikten sonra siz nereye kalkıyorsunuz? Bunlara ben Ege şivemle "_töngümeyin, kürdüşmeyin bakem! gömüveğcem ikinize de şindi!_" diye nasıl bağırdıysam hiçbir yere kımıldayamadılar. Deklanşöre bir bastım, bir daha bastım, sonra zaten her şeyi toplayıp içeriye kaçtık. Fotoğraflara evde baktım, ikisi de birbirinden güzel, en azından ben çok beğendim. İlki bu:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-Eric%27n%27Virginia-01.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-Eric%27n%27Virginia-01.jpg)
 
 SB-600/SB-900 ikilisi ile ziyadesiyle mutluydum. Fakat SB-900'ün fotoğraf makinesine takılı olmak zorunda olması durumu beni iyiden iyiye rahatsız etmeye başlamıştı. Ben de gidip bir uzatma kablosu aldım (eBay'de [var](http://cgi.ebay.com/33ft-10m-TTL-Off-Camera-Remote-Cord-SC-28-C-for-Nikon_W0QQitemZ390129705498QQcmdZViewItemQQptZCamera_Cables_Cords) bir tek ve o satıcı da Hong Kong'da, fiyatı ise çok makul). Şöyle bir şey bu arkadaş:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-10m-ttl.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-10m-ttl.jpg)
 
 İki gün önce elime ulaştı, gayet güzel iş görüyor, boyu ziyadesiyle uzun, sürpriz şekilde kaliteli de. Az önce hemen dışarı çıkıp bir iki deneme yaptım. SB-900 kablo ile fotoğraf makinesine bağlı, SB-600 ise SB-900'e senkron:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-flash-1.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-flash-1.jpg)
 
 Bu kablo sayesinde daha çeşitli strobist soytarılıkları yapmak mümkün (bu "_ışıkla duş alıyordum_" fotoğrafı):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-flash-2.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-flash-2.jpg)
 
 Böyle süslenmişim filan gibi olmuş ama vallahi değil. Ron gillerden geliyorduk, evden kabloyu ve flaşları aldığım gibi dışarı çıktım (bu arada boynumdaki fular [Ali Işıngör](http://www.burkinafasafiso.com/)'ündü, son İstanbul ziyaretimde bana hediye etmişti, vallahi entel olan o, ben soğuktan takıyorum (geçenlerde bir taktım, alışkanlık yaptı, şimdi çıkarınca -çok afedersiniz- çıplak hissediyorum kendimi (halbuse değilim yani))). Neyse. Bu yukarıdaki fotoğrafın "_duş bitti saçlarımı kuruluyorum_" fotoğrafı, yukarıdakine göre biraz daha doğru pozlanmış:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-flash-3.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-flash-3.jpg)
 
 Ayrıca bu flaşlarla yapabildiğimiz tek şey dışarılara çıkıp insanların garip bakışları arasında kendimizin fotoğrafını çekmek mi? Elbette hayır. Evde bir şemsiyenin altına girip [Duygu kişisinin bir-iki hafta evvel yaptığı Fırat heykelleri](http://www.biyolokum.com/2009/12/firat/)nin fotoğrafını da çekebiliyoruz. Şu Fırat'ın üzerindeki ışığın yumuşaklığına, Fırat'ın tatlılığına bakın:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-flash-4.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/sb-900-sb-600-ve-strobist-nagmeler-flash-4.jpg)
 
 Son birkaç yazı üst üste ekipman yazısı oldu ("_son birkaç yazı_" dediğim de son iki yazı altı üstü .. bilemiyorum ne olacak benim bu halim). Elbette ekipman yazılarının bir sonu var. Hatta bu yazı belki de uzun süreliğine sonuncusu idi. Bu arada yoğunluğum devam ediyor aslında ve [küçük bir ara](http://meren.org/blog/2009/12/kucuk-bir-ara/) henüz sona ermedi.. Bunlar hep siz sıkılıp beni unutmayın diye. Maksat ayağınız alışsın. [Öptüm, bay](http://www.optumbay.com/).
 

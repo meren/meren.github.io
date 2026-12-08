@@ -24,55 +24,25 @@ Biyologları diğer alanlarda çalışanların pek aşina olmadığı ve üstesi
 
 İdealizmin verdiği güç ile göğüs gerilebilecek bu gerçek dışında Duygu ve diğer biyologlar için problem teşkil etme olasılığı çok yüksek olan bir diğer konu, aşağıda objektife gülümseyen, latince adı _Xenopus Laevis_ olan kurbağanın başına ne geleceğini ne yazık ki pek iyi biliyor olmaları.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-01-Lab-1.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-01-Lab-1.jpg)
 
 Bir başka laboratuvarda doğmuş ve tek varlık sebebi belki de hiç bir sonuç alınamayacak bir deneye materyal sağlamak olan bu kurbağa yüksek olasılıkla bir kaç gün önce beraber yüzdüğü arkadaşının embriyoları üzerinde çalışan Duygu'yu seyrederken, bu penceresiz, florosan ışıkla aydınlanan mum kokulu odada neler olup bittiği ile ilgili pratik tahminlerin ötesinde pek bir fikri yok muhtemelen. Bu albino kurbağa ile birbirimizi en iyi anladığımız konu bu olmalı.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-02-Lab-2.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-02-Lab-2.jpg)
 
 Bu kurbağaların dişi olanları sıkılarak yumurtaları elde edildikten sonra öldürülüyorlar. Erkeklerden spermlerinin alınması işlemi ise zaten ölümlerinin ardından gerçekleşen küçük bir neşter operasyonu ile gerçekleştiğinden yaşamaları mümkün olmuyor, fakat dişilerin yumurtaları vücutları sıkılarak alınıyor ve aslında vazifelerini yerine getirdiklerinde gayet sağlıklı oluyorlar. Yine de doğaya bırakılmaları gibi bir şey söz konusu değil. Kurbağa önce buz dolu bir kovaya konulup bekletiyor. Soğuk kanlı bir canlı olan kurbağanın hayatsal işlevleri soğuk nedeni ile yeterince yavaşladığında küçük bir makas ile omuriliğini keserek hızlı ve acısız olduğu tahmin edilen bir operasyon ile yaşam vücudundan kovuluyor. Öte yandan farelerde ise bu işlemin farenin başına bastırılıp kuyruğunun kuvvetli bir şekilde çekilmesi sureti ile gerçekleştiğini öğrendim. Boynu kırılan fare de nispeten acısız bir yolla yaşama veda ediyor.
 
 Elbette bunları hiç bir bilim insanı hoşlanarak yapmıyor, fakat bu bilimsel araştırmanın bir zorunluluğu. Yaşam bilimi ile ilgili çalışan insanların canlıların üzerinde çalışma zorunlulukları, öte yandan doğal dengeyi korumanın önemini en iyi bilen insanlar olarak laboratuvarlarda kullanılan canlıları neden doğaya salıveremeyeceklerini pek iyi biliyor olmaları çok ironik. Bu konuda kurbağalar ve fareler de dahil olmak üzere herkes üzgün. Fakat yapılacak bir şey yok, bunları düşünmeye vakit yok: Duygu en nihayetinde çok kistli böbrek hastalığının sebebine ışık tutabilmek amacı ile çıktığı yolda çeşitli veriler toplamak için yaptığı bir diğer deneyde kullandığı embriyolar ile ilgilenmek zorunda.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-03-Lab-3.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-03-Lab-3.jpg)
 
 Bir Cumartesi gecesi saat 00:51'de laboratuvarda bir oraya bir buraya koşturan Duygu cephesinde durum bu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-06-Lab-6.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-06-Lab-6.jpg)
 
 Tulane Üniversitesi'nde doktora yapan, fareler ve anlatmaya çalışmasına rağmen pek anlamadığım bakteri kültürleri üzerinde çalışan Ahmet'in efektif laboratuvar yaşantısının Duygu'nunkinden belki de tek farkı, balığı.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-04-Lab-4.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-04-Lab-4.jpg)
 
 O da gecenin bir saatinde olmayı isteyebileceği yerler listesinde en üstte olmadığını tahmin ettiğim bir yerde.
 
@@ -80,33 +50,15 @@ Toplamda herkes neyi neden yaptığını, neden bulunduğu yerde olduğunu gayet
 
 Bir şeylerde sorun var o akşam, hem Ahmet'in hem de balığın canı olan bitene o kadar sıkkın ki ben de ortamdaki elektriğe kapılıyor, deneye lanet edip "nasıl ya? neden çalışmamış ki?" diyorum içimden. Ahmet bir ümit başka bir odada olan mikroskobun başına geçiyor ve ışıkları söndürüyor, olmayınca bir de görüntüyü bilgisayardan izliyor. Ben o esnada yapabileceğim en iyi şeyi yapmaya çalışıp ekrandaki noktaları saymaya çalışsam da bir farenin daha boşa gittiği ve bu deneyden bir sonuç alınamadığını öğreniyorum.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-05-Lab-5.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-05-Lab-5.jpg)
 
 Ahmet genetik olarak mutasyona uğratılmış fareler üzerinde çalışıyor, istenen özelliklerin baskılandığı bir mutanta sahip olmak uzun ve zorlu bir süreç. Memeli bir hayvan olan, kurbağa gibi bir seferde onlarca embriyo ortaya çıkartamayan ve embriyo gelişimi kurbağaya göre çok daha yavaş olan fare üzerinde çalışmanın kendine has zorlukları ve dezavantajları var. Ahmet'in fare ile çalışıyor olmasının benim açımdan da bir dezavantajı olduğunu farelerin kafeslerindeki yiyeceklerden gelen keskin kokuyu hissedince fark ediyorum. Bir self-portre çekiyorum ve labdan çıkıyoruz. Canımız sıkkın.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-08-Lab-8.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-08-Lab-8.jpg)
 
 New Orleans'ta gece olunca şehre mistik bir yalnızlık çöküyor. Sokaklar boş, az önce terk ettiği laboratuvarında çalışmayan bir deneyin sonucuna kızgın bir doktora öğrencisi bir kaç hafta sonra kaza yapıp devireceği ve içinden tırmanarak çıkmak zorunda kalacağı Jeep'in kapısında...
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-07-Lab-7.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/albino-kurbaga-ve-ahmetin-baligi-07-Lab-7.jpg)
 
   * Ahmet iyi, kazayı yara almadan atlattı. Kendisinin 4 aydır çalışmayan deneyi kazadan bir kaç gün önce sonuç verdi.
   * Duygu 2 gün sonra doktora yeterlilik sınavına girecek. Yaklaşık 2 haftadır geceli gündüzlü çalışarak yazdığı raporunu henüz bitirdi.

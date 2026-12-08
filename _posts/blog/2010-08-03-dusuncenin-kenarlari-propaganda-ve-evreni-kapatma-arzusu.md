@@ -60,13 +60,8 @@ Bu yüzden koca tezgâhların başında hiçbir şeyi elden geçiremeyen propaga
 
 Propaganda ile şapşala dönmemiş berrak düşünceli insanları bir takım hadiseleri tek bir açıdan değerlendirirken ya da farazi detaylara takılıp kitleleri yargılarken görmeyişimiz de bir rastlantı değil. Fakat onlar gibi olmanın keyifli bir yanı da yok belli ki, çünkü işin içine "_empati_" girince hayat gerçekten daha bi' zor.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dusuncenin-kenarlari-propaganda-ve-evreni-kapatma-arzusu-a10_24470507.jpg" alt="" /><br /> <small>© Reuters / Bob Strong </small>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dusuncenin-kenarlari-propaganda-ve-evreni-kapatma-arzusu-a10_24470507.jpg)
+© Reuters / Bob Strong
 
 Yukarıdaki fotoğraf benim yüreğimi dağladı. Günlerdir gitmiyor gözümün önünden. Olayla ilgili Amerikan askerleri "_üç kişi kalaşnikoflarla ateş açtı_, _biz de karşılık verdik_" diyorlar. Köylüler ise isyan ediyor, çünkü vurulan kişi yakındaki bir köyden kendi halinde bir çiftçi.
 
@@ -119,7 +114,3 @@ Belki de enerjisinin yegâne kaynağı her seviyede yıkıma dayalı olan evreni
 * * *
 
 Ben böyle efendi efendi, fotoğraf motoğraf derken yuvarlanıp gidiyor görünüyorum ama çok da doluyum, bildiğiniz gibi değil. Ve bir denk getirirsem, birinizi bile görmez gözüm, hiç acımadan kapatırım bu evreni. Onu da bilin yani. Sonra "_aman efendim Meren fevri davrandı_", "_yok efendim biz onu yanlış tanıdık_" filan olmasın.
-
-<div id="_mcePaste" style="overflow: hidden; position: absolute; left: -10000px; top: 1715px; width: 1px; height: 1px;">
-  http://www.formspring.me/meren/q/888686834
-</div>

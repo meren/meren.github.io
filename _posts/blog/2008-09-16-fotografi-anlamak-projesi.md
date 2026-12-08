@@ -21,10 +21,4 @@ Sol taraftaki menüye bağlantısını ekledim. Beni oralara getirme diyen RSS t
 
 Şimdi fotoğrafsız göndermek olmaz, eskilerden sevdiğim bir tane koyuyorum (hadisenin perde arkası da [burada](http://www.meren.org/blog/2007/08/siyah-beyaz-dugun/) idi hatta):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="12/07, New York" src="{{ site.baseurl }}/images/fotografi-anlamak-projesi-DSC_5941.JPG" alt="gang" />
-    </td>
-  </tr>
-</table>
+![gang]({{ site.baseurl }}/images/fotografi-anlamak-projesi-DSC_5941.JPG "12/07, New York")

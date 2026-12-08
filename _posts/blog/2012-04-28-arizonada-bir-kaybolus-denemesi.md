@@ -47,13 +47,7 @@ Fakat Arizona'ya gidiş sebebim tamamen doğa ile baş başa kalmak olduğu içi
 
 İlk hedef adını herkesden binbir methiye ile duyduğum -ve aslında Utah eyalet sınırları içinde yer alan- Zion Ulusal Parkı idi. Zion'a doğru giderken birden kendimizi bir kar fırtınasının içinde bulduk.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-01.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-01.jpg)
 
 Hava sıcaklığının 37°C olduğu bir yerden başlayıp yarım saatlik araba yolculuğu sonunda kar fırtınasına nasıl ulaştığımız sorusu akla geldi, fakat sesimiz kısık olduğu için tutumlu davrandık ve sormadık.
 
@@ -61,13 +55,7 @@ Hava sıcaklığının 37°C olduğu bir yerden başlayıp yarım saatlik araba 
 
 Aşağıdaki fotoğrafta gördüğünüz tünel yaklaşık bir buçuk kilometre uzunluğunda olan ve Zion'u dış dünyadan ayıran dağın içinden geçiyor.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-02.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-02.jpg)
 
 Tünelin öbür tarafından çıktığımızda dört tarafı muazzam yükseklikteki kayalarla çevrili bir vadide idik. Yer kabuğunun oyulması ile hazırlanmış bir beşik gibi olan, ve eriyen kar sularının yarattığı şelalelerin içine aktığı bu muazzam kanyonun içinden yukarıya doğru ilk kez baktığım anı ve o an yaşadığım hisleri kolay kolay unutacağımı sanmıyorum.
 
@@ -81,51 +69,25 @@ Bir ara arkamda bir kadın var. Böyle göz ucu ile neler yaptığını izliyoru
 
 Küçük bir fikir alışverişi ile Anoush için de durumun farklı olmadığı ortaya çıkınca büyük bir heyecanla girdiğimiz Zion'dan garip bir hüzünle çıkıyoruz. Kafa radyomuzda [bu](http://www.youtube.com/watch?v=j-yuQdPr7uQ) çalıyor. Kalanlara mutluluklar.
 
-<p style="text-align: center;">
-  <span style="text-align: center;">***</span>
-</p>
+* * *
 
 Bir sonraki hedef Bryce: Zion'a 2-3 saat uzaklıkta meşhur bir ulusal park. Yani aynı kadınla bir de Bryce'ta karşılaşıp selamlaşmak zorunda kalmak da bir ihtimal. Henüz böyle bir hengâmeye hazır değildik. Bu yüzden Bryce'a yaklaştığımızı anladığımızda durup bir orman korucusuna "_insanlardan uzak olmak istiyorsak nereye gitmeliyiz?_" diye sorduk. Tarif ettiği yer bir ulusal orman idi. Gittik. Aşağıdaki fotoğrafın sağ üst köşesindeki tepenin ardında bir yerlerde kalan ormanda bir yere kamp kurduk. Kamp yeri belli olduktan sonra suyumu, yemeğimi ve uyku tulumumu aldığım gibi yürümeye başladım. Saatlerce yürüyüp kayboldukça bu yolculuğa çıkış sebebime yakınlaşıyordum filan. Bir şeyleri bulmak için bazen evvela kaybolmak gerekiyor. Sonunda nerede olduğumu anlamak için bir tepeye tırmandım. Tepenin zirvesinde bir kayanın üzerine serilip -rüzgar sebebi ile kokumu alamadığından olsa gerek- dibime kadar gelen bir geyik ödümü koparana kadar orada pinekledim.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-03.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-03.jpg)
 
 Taş çatlasa 5 saat geçirmişimdir o kayanın üzerinde, fakat bol bol düşünerek geçti tüm vakit. Düşünmekten yorulunca uyudum. Uyanınca yine düşündüm. Öyle ki kayayı terk etmeye karar verdiğimde sanki yıllardır oradaymışım hissi yaşadım. Mesela en zarar verici ve can sıkıcı insan davranışlarının temelinde yatan eğilimleri düşündüğümü, insanoğlunun hastalığının temelindeki üç temel eğilimin "_aidiyet_", "_sahiplenme_" ve "_itaat_" olduğuna inandığımı sonuca bağladığımı hatırlıyorum. O günden hatırladığım tek şey bu olsa da eminim oradaki düşünmeler esnasında bir ara dünyayı da ele geçirdim. Kesin maydanoz ve çekirdekli mandalinayı yasakladım. Eminim herkes, özellikle de çocuklar çok sevindi. Sonra muhtemelen yasaklar bize yakışmaz diyerek herşeyi geri serbest bıraktım. Büyük olasılık başta yasaklara sevinenler "_ne cici diktatör_" diyerek beni yine bağırlarına bastılar. Ve büyük olsaılık bir ara Türkiye'ye gittim. Sonra geri döndüm. Sonra tekrar gittim filan.
 
 Geri dönmeden önce tepenin zirvesinde ödümü kopartan geyiğe çeşitli küfürler fısıldayarak dolanırken yerde altın otu öbeklerine rastladım. Altın otunun [hastasıyım](http://meren.org/blog/2011/11/altin-otu-ile-gelecek-planlari/). Bu yazıyı yazarken monitörün hizasından bakınca [Barhal'dan](http://meren.org/blog/2009/07/barhalda-7-gun/) getirdiğim altın otlarına görüyorum misal. Hemen bir avuç topladım.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-04.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-04.jpg)
 
 Çadırıma vardığımda altın otlarını, [geyik omuruna diş fırçası iliştirip elime tutuşturan New Jersey'deki dostum Aram'](http://meren.org/blog/2012/02/kaplan-kus-insan/)ın eline tutuşturabileceğim bir büste oturttum. Çam sakızı çoban armağanı. Aram'ın salonundaki bir rafta duruyorlar bugün itibarı ile. Size yapılan bir güzelliğe daha kendinizce bir yanıt verdiniz Merenbey, gururlu musunuz? Estafurullah, benimki sırf unutamamaktan, büyütülecek bir şey değil. Olur mu hiç, sizi birincilik telinizi vermeden göndermeyeceğiz. Spiker birincilik telini Meren'in boynuna takar. Çok mahcup oldum, nasıl teşekkür edeceğimi bilemiyorum. Nasıl teşekkür edeceğinizi bilemediğinizi biliyoruz Merenbey, muhtemelen bana da altın otu getirirsiniz, ödeşiriz hahaha. Salondan coşkulu kahkahalar. Merenbey'in yüzünde kırgın bir gülümseme. Alkışlar. Spikere odaklanmış kameraya dönmeden önce rejinin kalbalığın içinden rastgele seçip ekrana getirdiği yüzler. Perdenin inişiyle beraber reklamlar. Arkasından New York, Tokyo, İstanbul, Zion Ulusal Parkı'nın jenerik fotoğrafları geçen takım elbiseli yavşak ve heyecanlı bir adam: "_Fotoğraf makinenizi gönderin, sizin için gezdirelim, fotoğraflar ayağınıza gelsin. Hemen arayın, Feysbuk arkadaşlarınız kıskançlıktan çatlasın!_".
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-05.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-05.jpg)
 
 Gece. Uzun zaman sonra şehir ışıkları ile kirlenmemiş bir gökyüzü.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-06.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-06.jpg)
 
 * * *
 
@@ -133,25 +95,13 @@ Ertesi gün Bryce Kanyonu'na yaklaşırken Zion'daki kalabalık ile karşılaşs
 
 Erozyonun şekillendirdiği ve koca bir amfi tiyatroya benzeyen Bryce'e bakınca aklıma nedense Antoni Gaudi'nin [Sagrada Família](https://www.google.com/search?tbm=isch&q=sagrada+familia) isimli eseri geldi. Şoktan çıkıp da kendime geldiğimde kanyonun bir fotoğrafını çektim:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-bryce-canyon-panorama-800px.png" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-bryce-canyon-panorama-800px.png)
 
 Yukarıdaki fotoğraf birkaç fotoğrafı birleştirerek oluşturduğum bir panorama. Daha büyüğünü isteyenler için [buraya]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-bryce-canyon-panorama-1600px.png) 1600 piksellik sürümünü yükledim.
 
 Bu arada, Bryce'ı terk ederken bu oldu mesela:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-07.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-07.jpg)
 
 Olaylar, olaylar.
 
@@ -159,95 +109,47 @@ Olaylar, olaylar.
 
 Bryce'tan sonraki hedef Büyük Kanyon idi (hani şu meşhur _Grand Canyon_). Büyük Kanyon'a doğru giderken, gece için nerede konaklayacağımız konusunda bir fikrimiz yoktu. Amerikan Yerlilerine ait otonom bölgede araba sürerken bir tali yol gördük. Sürprize fırsat vermek için dönüverdik.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-08.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-08.jpg)
 
 Tali yolda bir süre gittikten sonra Glen Kanyon isimli bir kanyonda olduğumuzu öğrendik.
 
 Sonra da bölgedeki kanyonların heykeltraşı olan nehir ile tanıştık (Colorado River):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-09.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-09.jpg)
 
 Su muazzam soğuk idi. Özümde çok cesur bir insan olduğum için içine girdim. Günlerdir üzerimde olan hastalıktan eser kalmadı. Sesim filan bile düzeldi.
 
 O gecenin bir kısmını nehrin kenarında, dinleyerek ve izleyerek geçirdik.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-10.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-10.jpg)
 
 * * *
 
 Ertesi gün vardığımız Büyük Kanyon pek büyük idi (_yapma ya_). Bryce'tan etkilendiğim kadar etkilenmedim sanırım. Fakat yine de kenarında saatlerce oturup izledik. Sonra bu panorama'yı çektim (Büyük Kanyon'un bugüne kadar çekilmiş en sıkıcı fotoğrafı olsa gerek, fakat fotoğrafın en soluna ve en sağına baktığınızda yer kürenin efendi efendi ağaç çiçek gelirken bir anda içeri göçtüğünü görebiliyorsunuz mesela, bu da mı gol değil?):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-grand-canyon-panorama-800px.png" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-grand-canyon-panorama-800px.png)
 
 Önceki panorama ile aynı hesap. 1600 piksellik sürümü [burada]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-grand-canyon-panorama-1600px.png).
 
 Bu arada Büyük Kanyon'un uçurumlarının birisinin kenarında otururken yanımıza bir kuzgun geldi. Yüzükoyun uzandım, öyle birbirimizi seyrettik 20 dakika. Muhtemelen hayatımın en görkemli 20 dakikalarından birisi idi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-11.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-11.jpg)
 
 * * *
 
 Sonra bir ara Sedona'da isimli şehirde idik. Yerleşim merkezinden uzak bir yerlerde yürürken şunu gördüm:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-12.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-12.jpg)
 
 Fotoğraftaki, Amerikan Yerlileri'nin geleneklerinde önemli bir yeri olan 'dreamcatcher' isimli objelerden bir tanesi. Türkçe'ye 'rüya yakalayıcı' diye çevirsek olur sanırım (Güncelleme: İnternetler İmlâ ve Türkçeleştirme Amiri [Duygu kişisi](http://biyolokum.com) "_ben olsam rüya kapanı olarak çevirirdim_" diye e-posta attı, önerisi aklıma yatınca gerekli değişiklikleri yaptım). Amerikan Yerlileri bu rüya kapanlarını kendilerini kabuslardan korusunlar diye yaparlarmış. İlk kabus gördüklerinde ise rüya kapanlarının miyadını doldurduğuna kanaat getirip yeni bir tanesini eskisi ile değiştirirlermiş. Bugün ise rüya kapanlarına, Amerikan Yerlisi kültürü ile bağdaşmış ticari sembollerden biri olarak raslamak tek alternatif. Fakat yukarıdaki örnek aceleyle, fakat özenle yapılmış özgür bir rüya kapanı. Muhtemelen geceyi dışarıda geçiren birisi hazırlayıp yattığı yeri dekore etmiş, sonra da orada bırakmış (ben de bu sürprizi bozmayıp benden sonra görecek kişiye bıraktım).
 
 Geri dönüş yolculuğundan bir önceki günü Sedona yakınlarındaki bir ıssızda 15 kilometre kadar yürüyerek geçirdik. Bir haftadır yıkanmadığı için pasaklılığı yeniden tanımlayan bir Meren olarak yağlı saçlarım ile modern insan formundan bir nebze uzaklaşmış olmanın haklı gururunu yaşıyorum.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-13.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-13.jpg)
 
 Sedona'daki son gece de böyle idi:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-14.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/arizonada-bir-kaybolus-denemesi-az-14.jpg)
 
 Bu arada bu gökyüzü Dünya gezegeninin her yerinden görünüyor.
 

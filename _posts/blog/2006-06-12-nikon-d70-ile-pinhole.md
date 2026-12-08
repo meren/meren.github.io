@@ -27,9 +27,7 @@ Bu yazı daha önceki yazılardan birisinde bahsettiğim Pinhole mevzusunun digi
 
 Optik konularında yaptığı alışmalar ile ün salmış olan Slovak bilim insanı Jozef Maximilián Petzval (1807 – 1891), yaptığı çalışmalar sonucunda bir Pinhe düzeneğinin net fotoğraflar üretbilmesi için delik çapı ve deliğin ışığa duyarlı yüzeye uzaklığı arasındaki bağıntıyı formulize etmiş (elleri dert görmesin):
 
-<p style="text-align: center;">
-  <img class="aligncenter" style="margin: 0px auto 10px; display: block; text-align: center;" src="{{ site.baseurl }}/images/nikon-d70-ile-pinhole-37c667efddbefe1e9eec48477aefbcd1.png" border="0" alt="" />
-</p>
+![]({{ site.baseurl }}/images/nikon-d70-ile-pinhole-37c667efddbefe1e9eec48477aefbcd1.png)
 
 Bu formülün bileşenleri şöyle,
 
@@ -65,15 +63,9 @@ Deliğin sensöre olan uzaklığını değiştiremiyor olduğumuza ve sensör al
 
 Fakat bir başka sorun daha var, sensör yüzeyimiz çok küçük ve lens sensöre çok uzak. Bu yüzden pinhole etkisi olan, fotoğrafın köşelerinde bir karaltı ve ortasından uzaklaştıkça artan optik bozulma ile bizim fotoğraflarımızda karşılaşmıyoruz. Bunun nedeni üzerinde delik açılan malzemenin kalınlığı ile ilgili. Bunun nedeninin daha kolay anlaşılabilmesi ve kıyaslanabilmesi için üşenmedim ve buraya kadar okumuş olan siz meraklılar için iki adet çizim hazırladım:
 
-<div>
-  <p style="text-align: center;">
-    <img class="aligncenter" src="{{ site.baseurl }}/images/nikon-d70-ile-pinhole-pinholelens2-787060.jpg" border="0" alt="" />
-  </p>
-</div>
+![]({{ site.baseurl }}/images/nikon-d70-ile-pinhole-pinholelens2-787060.jpg)
 
-<p style="text-align: center;">
-  <img class="aligncenter" src="{{ site.baseurl }}/images/nikon-d70-ile-pinhole-pinholelens1-784581.jpg" border="0" alt="" />
-</p>
+![]({{ site.baseurl }}/images/nikon-d70-ile-pinhole-pinholelens1-784581.jpg)
 
 Yukardaki kesitlerde en soldaki gri dikdörtgenler sensörü, eğriler pinhole deliğinin açıldığı yüzeyleri, birbirini kesen iki düz çizgi ise maksimum görüş açısını temsil ediyor. Ayrıca deliğin çapı, deliğin sensöre uzaklığı ve sensör alanları iki çizimde de eşit. Tek değişen materyalin kalınlığı.
 

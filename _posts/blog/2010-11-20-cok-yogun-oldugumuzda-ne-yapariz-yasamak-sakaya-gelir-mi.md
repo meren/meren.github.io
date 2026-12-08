@@ -30,13 +30,7 @@ Bu yoğunluğa ve bu ciddiyete çok darıldım ben. Sunum karşımda açık, has
 
 "_Tamam". "Bu kadar_", dedim. Baktığım sayfanın çıktısını aldım yazıcıdan. Kalktım. Bizim oralardaki bir dövmeciye gittim. "_Bunu koluma istiyorum_" dedim. Yarı şaşkın "_şimdi mi?_" diye sordu. Saat gece 9:00. "_Evet şimdi, ve acelem var_" dedim. "_Kanda alkol ya da uyuşturucu filan var mı?_" dedi. "_Bildiğim kadarı ile yok_" dedim. "_Şunu imzala, 10 dakika şurada bekle, hemen başlayalım madem_" dedi. 10 dakika orada oturdum. Dövmemi oldum. 50 dakika sürdü. Çok da acıdı üzerinize afiyet. Sonra eve geldim, sunumumu hazırlamaya devam ettim. Bu da ertesi gün; tanıştırayım, ben ve [_Staphylococcus aureus_](http://en.wikipedia.org/wiki/Staphylococcus_aureus) dostlarım:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/cok-yogun-oldugumuzda-ne-yapariz-yasamak-sakaya-gelir-mi-meren-tattoo-4.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/cok-yogun-oldugumuzda-ne-yapariz-yasamak-sakaya-gelir-mi-meren-tattoo-4.jpg)
 
 _Staphylococcus aureus,_ deri üzerinde bolca bulunan, kimi zaman ölüme sebebiyet veren enfeksiyonlara da sebep olan bir bakteri türü (bir ara haklarında uzun uzun yazmak farz oldu artık).
 
@@ -44,13 +38,7 @@ Mesela eğer bu dövme sebebiyle kolumda bir enfeksiyon ortaya çıksa idi bunun
 
 Dövme yaptırmaya karar verdiğim sırada bakmakta olduğum sunum sayfası da aşağıdaki idi:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/cok-yogun-oldugumuzda-ne-yapariz-yasamak-sakaya-gelir-mi-meren-tattoo-1.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/cok-yogun-oldugumuzda-ne-yapariz-yasamak-sakaya-gelir-mi-meren-tattoo-1.jpg)
 
 Sunum sayfasında görünen iki çizim de Kevin Simpson isimli bir arkadaşıma ait. Bu çizimlerin ortaya çıkmasının aslında tatlı bir de hikâyesi var.
 
@@ -60,13 +48,7 @@ Birkaç hafta evvel çalıştığım enstitüde bir sunum yapmam istendi. Ben de
 
 Tabi benim dövmemin Duygu'nun muazzam dövmesi ile kıyaslanamayacağının da farkındayım. Dövme deyince onu anmadan duramadım. Aşağıdaki fotoğrafı kendisinin bu özgün tasarımına yer vermek isteyen ve yakında çıkacak olan bir kitapta yer alması için çekmiştim, Duygu'nun dünyanın en güzel dövmesinin hikayesi de burada: [Sırtıma dört ispinoz kondu](http://www.biyolokum.com/2009/10/sirtima-dort-ispinoz-kondu/).
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/cok-yogun-oldugumuzda-ne-yapariz-yasamak-sakaya-gelir-mi-tattoo-2.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/cok-yogun-oldugumuzda-ne-yapariz-yasamak-sakaya-gelir-mi-tattoo-2.jpg)
 
 Evet. Çok yoğun olduğumuzda dövme yaptırıyoruz. Bir nevi silkelenip kendimize geliyor, efendi oluyoruz. Herkes haddini biliyor.
 
@@ -74,23 +56,11 @@ Evet. Çok yoğun olduğumuzda dövme yaptırıyoruz. Bir nevi silkelenip kendim
 
 Tamamen alakasız bir not: Yukarıdaki Mac bilgisayarı görenlerin "_eee? hayırdır Meren efendi? Linux defterini kapattın mı yoksa?_" demesinden korktum açıkçası. Yok öyle bir şey! Vallahi. Geçici olarak kullanıyorum (uyumuyor, gözlerimi dinlendiriyorum). Hem bu arada yapabildiğim yerde Pardus reklamı yapmaktan da geri kalmıyorum mesela (gülücük):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/cok-yogun-oldugumuzda-ne-yapariz-yasamak-sakaya-gelir-mi-03.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/cok-yogun-oldugumuzda-ne-yapariz-yasamak-sakaya-gelir-mi-03.jpg)
 
 Yukarıdaki makale de aşağıdaki kitabın on ikinci kısmını teşkil ediyor mesela:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img alt="" src="{{ site.baseurl }}/images/cok-yogun-oldugumuzda-ne-yapariz-yasamak-sakaya-gelir-mi-01.jpg" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/cok-yogun-oldugumuzda-ne-yapariz-yasamak-sakaya-gelir-mi-01.jpg)
 
 Böyle.
 

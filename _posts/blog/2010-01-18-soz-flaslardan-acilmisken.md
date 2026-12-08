@@ -22,13 +22,7 @@ Bu arada bu gün [Turkish Journal](http://www.turkishjournal.com)'da sayın Iş�
 
 Peki. Sıra geldi "_İstem kim?_", "_onun doğum gününün flaş ile ne ilgisi var?_" ve "_aaa bu gün benim de doğum günümdü!_" diyenlere.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/soz-flaslardan-acilmisken-Istem-22.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/soz-flaslardan-acilmisken-Istem-22.jpg)
 
 **"_İstem kim?_" diyenler**: Aslında İstem Hanım'ın kim olduğunu öğrenmenizin benim bu mevzuyu götürmeye çalıştığım noktaya yaklaşmamız açısından neredeyse hiçbir katkısı olmayacak. Fakat çok geniş bir kitle olduğunuzu tahmin ettiğim için sizi görmezden gelmiş olmak istemedim. Kendisi [Evrim Çalışkanları](http://evrimcaliskanlari.org/blog/)'ndan, çok sevdiğimiz bir şahsiyet olup, [Barhal dönüşü](http://meren.org/blog/2009/07/barhalda-7-gun/) bizi geçirmeye hava limanına simit, poğaça ve dergiler ile geldiğinde çektiğim fotoğrafı ile aslında belki sizin de tanıyor olabileceğiniz bir simadır.
 
@@ -38,10 +32,4 @@ Video öncesi not: Fotoğraf makinesinin üzerindeki flaş tavandan sektiriliyor
 
 **"_Aaa bu gün benim de doğum günümdü!_" diyenler**: %0.27 başka durumlarda hayrını pek göremeyeceğiniz kadar düşük bir dilim olduğu için ve kendimi hep bir şekilde çoğunlukların karşısında bulduğum için bu gün sizin yanınızda, doğum günü bu gün olmayan çoğunluğa karşı savaşasım var. Bu yürekliliğimin bir nişanı olarak benimle önümüzdeki 3 gün içerisinde e-posta yoluyla bağlantıya geçen ve 17 Ocak'ta doğduğunu ispatlayan ilk kişiye, pigment temelli mürekkepler ile bambu kağıdına basılmış 4"x6" ebatlarındaki bir fotoğrafımı çerçeveleyip hediye olarak göndereceğim. Son kararımdır (**_21 Ocak'ta gelen güncelleme_**: 3 gün çerisinde sadece bir kişi "_aa 17 Ocak benim de doğum günümdü!_" diye geldi, ama ispatlayamadı; fotoğraf da bana kaldı).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/soz-flaslardan-acilmisken-Istem-29.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/soz-flaslardan-acilmisken-Istem-29.jpg)

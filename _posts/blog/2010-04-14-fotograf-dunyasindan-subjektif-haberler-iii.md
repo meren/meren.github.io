@@ -28,13 +28,8 @@ Fotoğraf dünyasından subjektif haberlerin üçüncüsü ile karşınızdayız
 
 Bundan 5 ay kadar önce [The Denver Post](http://www.denverpost.com/)'un bir fotojurnalisti olan Craig F. Walker'ın "_Amerikan Askeri_" isimli bir belgesel çalışmasına rastlamış ve çok beğenmiştim. Walker, Amerikan ordusuna başvuran Ian Fisher isimli bir gencin orduda geçirdiği 2 yılı, öncesi ve sonrası ile belgelemişti. Kendisi birkaç gün önce bu belgeseli ile haberciliğin en prestijli ödüllerinden birisi olan Pulitzer ödülünü kazanmış.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-iii-american_soldier_CraigFWalker.png" alt="" /><br /> <em><small>© Craig F. Walker</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-iii-american_soldier_CraigFWalker.png)
+_© Craig F. Walker_
 
 Bana göre Walker'ın orduya ve ordunun insana yaşattıklarına karşı objektif ol(a)madığı aşikâr (kendisi objektifliğini ordunun lehine bozmuş). Zaten belgeseli izlerseniz inanılmaz izinlere sahip olduğunu, neredeyse her yere fotoğraf makinesi ile girip çıkabildiğini görebilirsiniz. Bu bağlamda ordunun bu kadar içine girdikten sonra dışarı çıkarken ne yazacağının, neyi yayınlayacağının iznini ordudan almış olmasına şaşırdığımı söyleyemem. Belgesel boyunca bir anlamda dünyanın her yerinde lanetlenen Amerikan askerlerinin de aslında insan olduğunu görüyorsunuz (sürpriz! (birkaç adım daha düşünürseniz bambaşka sonuçlara da ulaşabilirsiniz)). Bununla beraber belgeselin Amerikan ordusunun yaptıklarını meşrulaştırmaya çalışır bir çabası yok, gizliden bir propaganda muamelesi görmesi haksızlık olur. Yine de bana göre bu hikayede eksik olan bir şeyler var. Hatta bana kendisini hissettiren en önemli eksiklerden birisi Ian Fisher isimli delikanlının orduya yazılma sebebi olan _vatan sevgisi_nin Irak'taki hizmetin mekanikliği ile ortaya konamayacak bir şey oluşunu idrak etme ya da idrak edememe sürecinin hikayenin bir parçası olmamış olması (elbette Ian'ın düşüncelerinin bu yönde evrilmemiş olma ihtimali de yok değil (fakat bana göre bayağı küçük bir ihtimal bu)).
 
@@ -48,13 +43,8 @@ Amerikan askerleri demişken birkaç hafta önce gördüğüm ve beni çok etkil
 
 Ben de bu gün yola çıkıp Irak'ta ya da Afganistan'da ölen insanların odalarının fotoğraflarını çekmeye gitmeyi çok isterdim. Yoldan geçerken Türkiye'ye uğramayı isterdim. Dünyanın o kadar çok yerinde o kadar çok insan tam olarak kendilerine ait olduğu söylenemeyecek düşüncelerin ocağında dövülmüş politikalar veya kendilerinin dolaylı olarak bile faydalanacağından bahsedilmesi güç olan çıkarlar uğruna ölmüş ya da ölmekte ki, tüm bunları düşünürken insanın beyni kamaşıyor, sonra bir süreliğine bütün bunlarla ilgili üzülecek ne vardı diye hatırlamakta zorlanıveriyor sanki.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-iii-ashley_gilbertson.png" alt="" /><br /> <em><small>© Ashley Gilbertson</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-iii-ashley_gilbertson.png)
+_© Ashley Gilbertson_
 
 Yukarıdaki oda 19 yaşında Irak'ta intihar eden bir askere ait.
 
@@ -66,17 +56,8 @@ Yukarıdaki çalışmanın tamamı ise [burada](http://www.nytimes.com/interacti
 
 Geçen haftalardan birisinde büyük usta, fotoğrafı pictorialistlerin elinden [kurtaran](http://meren.org/blog/2008/09/pictorialism-formalism-modernism/) büyük isim Ansel Adams'ın 200 civarında yeni, daha önce hiçbir yerde yayınlanmamış fotoğrafı gün yüzüne çıktı. Meğer 1941 yılında Amerikan içişleri bakanlığı Ansel Adams'ı ABD'nin çeşitli yerlerinin büyük format fotoğraflarını çekmesi için kiralamış (elin 70 yıl önceki içişleri bakanına bak). Japonlar Pearl Harbor'a saldırınca proje erkenden bitmiş, Ansel Adams'ın o zamana kadar çektiği fotoğraflar da bunca yıl bir rafta beklemiş. Ne güzel sürpriz.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-iii-anseladams1.jpg" alt="" /><br /> <em><small>Ansel Adams</small></em>
-    </td>
-    
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-iii-anseladams2.jpg" alt="" /><br /> <em><small>Ansel Adams</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-iii-anseladams1.jpg) ![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-iii-anseladams2.jpg)\\
+_Ansel Adams_
 
 Sergideki fotoğrafların bir kısmı [burada](http://www.doi.gov/news/photos/Ansel-Adams-Mural-Project-Opens-at-Interior-Department.cfm).
 
@@ -88,13 +69,8 @@ Geçenlerde bu güne kadar gördüğüm en müthiş pinhole (iğne deliği) foto
 
 :)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-iii-pinhole.jpg" alt="" /><br /> <em><small>© Mr. Mallon</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/fotograf-dunyasindan-subjektif-haberler-iii-pinhole.jpg)
+_© Mr. Mallon_
 
 Mr. Mallon'un fotoğrafı yayınladığı günlük gönderisi [burada](http://helpmyphysics.co.uk/wordpress/?p=276) (ayrıca nasıl 6 ay pozlama için çok basit bir tarife bağlantı da vermiş).
 

@@ -53,13 +53,7 @@ Anoush elimden tuttuğu gibi beni park içerisindeki bir kliniğe götürdü. Or
 
 Facebook notuna aşağıdaki fotoğraf ilişik. Parktaki ilk günümde çektiğim ilk fotoğraflardan birisi (o esnada uzun bir süreliğine çektiğim son fotoğraf olduğunu henüz bilmiyorum tabi):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <a href="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-1-3000px.jpg" target="_blank"><img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-1-800px.jpg" alt="" border="0" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-1-800px.jpg)]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-1-3000px.jpg)
 
 > "Suyun önemini kavramış bir Bufalo sürüsü ve kendilerini gözlemleyen bir astronom" (lenslere bakıp iç geçiren Meren'den pasif-agresif yakıştırmalar).
 
@@ -75,31 +69,21 @@ Bana bunu yapan da benim bu arada: benim beynim, benim bağışıklık sistemim.
 
 Ertesi gün Anoush beni en yakın şehirdeki ([Jackson Hole, Wyoming](https://www.google.com/search?tbm=isch&q=jackson+hole%2C+wyoming&oq=jackson+hole%2C+wyoming)) hastaneye götürdü. Hiç vakit kaybetmeden acil servise girdik. Yoldayken hastanedeki işimiz bir iki saatten uzun sürmez diye hesap ediyorduk, fakat semptomlarım acil servistekilerin kafasını karıştırınca doktorlar geceyi hastanede geçirmem gerektiğine ve tanı koyma konusunda uzman doktorlar tarafından görülmem gerektiğine karar verdiler. Rahatlama ile karışık bir tedirginlik, ve iğneler içinde buldum kendimi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-2.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-2.jpg)
 
 * * *
 
 Gözetim için aşağıdaki odaya yerleştirildiğimde Anoush da üzüntü içerisinde hastanenin karşısındaki otele gidiyordu.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-3.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-3.jpg)
 
 Gece saat 02:30. Loş odada gözlerimi açtığımda ilk hissettiğim şey kolumdaki ağrı. İyice incelen damarlarımı bulamayan hemşirenin elindeki iğne ile giriştiği çaresiz sondaj çalışmalarının beklendik bir sonucu olsa gerek. Odada beni izleyen birisi var. 60'lı yaşlarında, kır saçlı, kalender bir doktor amcamız burnunun ucunda yer çekimine meydan okuyan gözlüklerinin üstünden, tedirgin bir çehre ile beni seyrediyor. Elleri cebinde.
 
-<p style="padding-left: 30px;">
-  <em>– Selam.</em><br /> <em> – Selam.</em><br /> <em> – Meren, değil mi?</em><br /> <em> – Evet.</em><br /> <em> – Dosyanı okudum. Fakat bana her şeyi bir kez daha anlatmanı istiyorum.</em>
-</p>
+> _– Selam._\\
+> _– Selam._\\
+> _– Meren, değil mi?_\\
+> _– Evet._\\
+> _– Dosyanı okudum. Fakat bana her şeyi bir kez daha anlatmanı istiyorum._
 
 Her şeyi bir kez daha anlatıyorum. 3 haftadır orta şiddette ateşim vardı. Şöyle halüsinasyon gördüm, böyle başım ağırdı, dudaklarım şu şekil şişti, sol kulağımın burası çok acıyor, boğazımın sağ tarafında şöyle bir şişkinlik var. Vesaire, vesaire. Anlattıklarımı sessiz bir şekilde dinleyen doktor bir yandan beni ayak parmaklarımdan saç diplerime kadar kontrol ediyor. Tamamen teslim olmuş durumdayım. Eline kan tahlili raporlarını alıyor. Kulaklarıma tekrar bakıyor. Akciğer filmlerime bakıyor. Sonunda yatağın yanına oturup gözlüğünü çıkardıktan sonra şöyle diyor: "_bir problemin olduğu ortada, fakat bu problemin ne olduğuna dair hiçbir fikrim yok_". Eh. Bana da bu yakışırdı zaten.
 
@@ -109,13 +93,7 @@ Fakat tam herkes iyileştiğimi düşünürken inanılmaz bir baş ağrısı ba�
 
 Ertesi gün uyandığımda yürüyebiliyorum. Hatta koridorun sonuna gidip hastanenin dağlara tepelere bakan penceresinden vahşi yaşam görmeye çalışıyorum.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-5.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-5.jpg)
 
 Akşama turp gibiyim. Tahliye ediliyorum.
 
@@ -125,57 +103,40 @@ Anoush hep yanımda. Anoush hep yanımda.
 
 Dönüş yolunda arabada rengini şu anda hatırlayamadığım bir sessizlik var. Yorgunluktan belki. Belki de şaşkınlıktan. Yellowstone'a gelişimin üzerinden bir hafta geçmiş, fakat Yellowstone'a ilk kez geliyor, kız arkadaşımı ilk kez görüyor gibiyim. Ufukta Büyük Teton Dağları. Şu an bu anları hayal meyal hatırlıyorum.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <a href="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-6-3000px.jpg" target="_blank"><img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-6-800px.jpg" alt="" border="0" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-6-800px.jpg)]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-6-3000px.jpg)
 
 Yolda biraz bilerek, biraz bilmeyerek kayboluyoruz. Bir noktada Teton'ların eteklerindeki Jenny Gölü'nün kenarında dinleniyoruz:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-6.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-6.jpg)
 
 * * *
 
 Yellowstone'a girdikten sonra bu parkı neden bu kadar çok sevdiğimi yeniden hatırlıyorum. O gün parkta hangi yöne baksam yağlı boya ustası bir ressamın elinden çıkmış resimler var.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-7.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-7.jpg)
 
 Belki bu fotoğraftan biraz önce, belki bu fotoğraftan biraz sonra aşağıdaki gibi bir diyalog geçiyor aramızda:
 
-<p style="padding-left: 30px;">
-  <em>– Yaşam muhteşem bir şey.</em><br /> <em> – (manzaraya bakarak) Di mi? Yellowstone'da geçirdiğim her gün aynı şeyi tekrar ediyorum.</em>
-</p>
+> _– Yaşam muhteşem bir şey._\\
+> _– (manzaraya bakarak) Di mi? Yellowstone'da geçirdiğim her gün aynı şeyi tekrar ediyorum._
 
 Yellowstone her açıdan muhteşem. O sırada bakterilerimi düşünüyorum.
 
 Kullandığım antibiyotiğin içindeki aktif madde vücudumu istila etmiş ve beni hastane yataklarına düşürmüş olan milyonlarca, belki milyarlarca bakterinin hücre bütünlüğünü tek tek tarumar ederken yaşam aslında büyük bir yenilgiye uğramış gibi görünüyor. _Bir Meren yaşasın diye bir milyar yaşama son verdik arkadaşlar_. Öte yandan ölen bakterilerimin sitoplazması içinde yüzden plazmitler, kromozomlar, ribozomlar, karboksizomlar, magnetozomlar, glikojenler ve geriye kalan, ve o bakterileri meydana getiren her şey daha küçük bileşenlerine parçalanmak üzere ortalığa saçılırken gerçekte olan şey, legolardan yapılmış bir oyuncağın kırılmasından daha dramatik değil. Üstüne üstlük o küçük lego parçacıkları yaşamın bir başka formunu ayaklandırma becerilerinden hiçbir şey kaybetmiş değiller. Belki o bakterilerin bileşenlerinin kimileri benim hücrelerimin, belki de vücudumda yaşayan diğer bakterilerin yapıtaşlarına dönüşecek.
 
-<p style="padding-left: 30px;">
-  <em>Korkma bakteri,</em><br /> <em> Sadece bileşenlerine parçalanacaksın.</em><br /> <em> Sonra başka formların birazı olacaksın.</em><br /> <em> O formlardan birisi belki bir çiçek olacak.</em><br /> <em> Belki o çiçeğe bir arı konacak.</em><br /> <em> Belki,</em><br /> <em> Belki o arının birazı yine sen olacaksın.</em>
-</p>
+> _Korkma bakteri,_\\
+> _Sadece bileşenlerine parçalanacaksın._\\
+> _Sonra başka formların birazı olacaksın._\\
+> _O formlardan birisi belki bir çiçek olacak._\\
+> _Belki o çiçeğe bir arı konacak._\\
+> _Belki,_\\
+> _Belki o arının birazı yine sen olacaksın._
 
 Buradaki hikaye evrenin umrunda değil. Entropinin balyozu her tür yapıyı en küçük bileşenlerine ayırmak için her yöne doğru umarsızca savrulurken, önceki oyuncakların kırılması sayesinde yapılan oyuncaklara bu denli bağlanışımız ise doğal seçilimin bir sonucu olmalı. Yoksa sıradanlığımız son derece aşikar bence. Ama doğal seçilim sağ olsun, en bilgelerimizin soyları çok uzun zaman önce tükendi muhtemelen.
 
 Watchmen'deki Dr. Manhattan'ın ağzından dökülen şu cümleler hislerime biraz olsun tercüman oluyor:
 
-<p style="padding-left: 30px;">
-  Yaşayan bir beden ile ölü bir beden aynı sayıda parçacıktan oluşuyor. Yapısal olarak aralarında ayırt edilebilir hiçbir fark yok.
-</p>
+> Yaşayan bir beden ile ölü bir beden aynı sayıda parçacıktan oluşuyor. Yapısal olarak aralarında ayırt edilebilir hiçbir fark yok.
 
 Lego şirketi sattığı setler ile oynayan bir çocuğun eserlerini ne kadar umursuyorsa, kainat da yıldızlarının ürettiği karbon, azot, fosfor, oksijen gibi karmaşık elementler ve onların çeşitli kombinasyonları üzerine inşa edilen yaşam oyuncakları ile o kadar ilgileniyor olsa gerek. Bu biraz kalbimi kırıyor (çünkü öleceğim), ama kalbimi kırdığından daha çok içimi ferahlatıyor (çünkü aradığınız ilahi adalet işte tam olarak burada).
 
@@ -185,75 +146,39 @@ Evet. Yaşam muhteşem bir şey. Siz de onun bir uzantısı olduğunuz için muh
 
 Hastaneden çıktığım gün yaptığımız şeylerden birisi de Anoush ile beraber Grand Prismatic isimli, dünyanın en büyük üçüncü termal akarcasına (_hot spring_) gitmek. Yellowstone dünyanın en büyük volkanının üzerinde konuşlanmış bir park ve içinde inanılmaz termal ilginçliklere rastlamak mümkün. Bakterilerle çalışan bir mikrobiyal ekolog olarak (ve bakterilerin yaşamımı nasıl etkilediğinin hatıraları henüz çok taze iken), karşısındaki bir tepeden seyreylediğim Grand Prismatic beni haliyle karmakarışık duygulara gark ediyor.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <a href="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-4-3000px.jpg" target="_blank"><img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-4-800px.jpg" alt="" border="0" /></a>
-    </td>
-  </tr>
-</table>
+[![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-4-800px.jpg)]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-pano-4-3000px.jpg)
 
 50 metre derinliğinde, her dakika 70 derece sıcaklıkta ~2,000 litre su deşarj eden bu akarca canlılık için bir kabus gibi. Gördüğünüz gibi parkın her yerini istila etmiş ağaç ve bitkiler bile son derece temkinli bir şekilde, uzak bir mesafeden izliyorlar kendisini. Akarcadan her yöne yayılan ve mineral açısından çok zengin su ile başa çıkmak, ona rağmen kök salmak güç. Fakat ağır topları ile bir yere varamayacağını idrak etmiş olan yaşam Grand Prismatic'in yakasından düşmüş değil, bilakis en küçük askerleri ile destansı bir gerilla savaşı veriyor. Yer kabuğunun altındaki zifiri karanlık ve sessizlikten yüzeye doğru ağır ağır ilerleyen steril suyu hemen yüzeyde yaşamın çılgıncasına bağıran neferleri bekliyor. Yukarıdaki fotoğrafta gördüğünüz sarılar, yeşiller, turuncular, kırmızılar ve kahverengiler o neferlerden olan bakteri gillerin varlığının bir sonucu. Hatta akarcanın bakterilerin dayanamayacağı kadar sıcak olan orta kesimlerinde yaşamın ajanlığını yapma görevi de termofilik arkealarda. Yaşamın en küçük askerlerinden mütevellit rengarenk bir halı, çıktığı yerde steril suyun ayakları altına serilmiş durumda. Emrivaki bir karşılama komitesi. _Hoşgeldiniz, dünya gezegeninin karanlık dehlizlerindeki yolculuğunuz sona erdi. Bizler ise sizi yaşamın antikalıkları ile tanıştırmak üzere gönderildik. Sağ tarafta ağaçlar filan var. Solunuzda ise her şeyi bilen, gezegenin en yalnız memelilerini bu tarafa bakarken görebilirsiniz. İyi eğlenceler_.
 
 Aynı gün içinde turistlerden arınmış bir yerde termal garipliklere istediğim kadar yaklaşma şansı da yakaladım. Ben aşağıdaki fotoğrafta gördüğünüz ve her on dakikada bir kabarıp [çılgınlarcasına püsküren](<{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-13-1.jpg>) gayzere bakarken, Anoush ve arkadaşları hemen yanımızdan akan nehrin bu gayzerin sıcak suları ile beslenen bir yerinde ılık suyun [keyfini çıkarıyordu](<{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-11.jpg>).
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-13.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-13.jpg)
 
 İnsanları seviyorum. Fakat neden orada onlarla suyun keyfini çıkarmak yerine tüm vaktimi deli danalar gibi termal bölgeyi arşınlıyarak geçirmiş olduğum sorusuna net bir yanıtım yok.
 
 Böyle böyle kaybediyorum işte. Sonra bulduğum böyle sürprizler de kâr etmiyor:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-13-2.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-13-2.jpg)
 
-<p style="padding-left: 30px;">
-  <em>– Bakın ne buldum: "Yellowstone sizi seviyor" :) Ben de seviyorum :))</em><br /> <em> – Tabi tabi. Kendini beğenmiş önyargılı asosyal piç. Sen git termal şeyleri gez.</em><br /> <em> – Ama :(</em>
-</p>
+> _– Bakın ne buldum: "Yellowstone sizi seviyor" :) Ben de seviyorum :))_\\
+> _– Tabi tabi. Kendini beğenmiş önyargılı asosyal piç. Sen git termal şeyleri gez._\\
+> _– Ama :(_
 
 Böyle düşünen kimseye darılamam. Bu bana müstahak.
 
 Heyecanla bir şey anlattığı babasının sinirlendiğini fark etmeyen ve konuşması beklenmedik bir tokatla kesilen çocuğun şaşkınlığında yaşıyorum bazen hayatı. O gün Anoush ile yok yere tartışıp kalplerimizi kırıyoruz. Ben onunkini biraz daha çok kırıyorum. _Boyun devrilsin Meren, sana müstahak_. Uzun lafın kısası o gece üzgün. Tek başıma Yellowstone [kaldera](http://en.wikipedia.org/wiki/Yellowstone_Volcano)sının sınırları içinde kalan Yellowstone Gölü'nün fotoğrafını çekmeye gidiyorum. Yıldızlar tek-tük. Gece soğuk. Göl soğuk. Herşey soğuk.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-15.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-15.jpg)
 
 * * *
 
 Ertesi gün daha önceden planlanmış bir kamp gezmesi var. Anoush ve başka bir grup arkadaşı (Josh, Meghan ve Ryan) ile Heart Lake isimli göle gidiyoruz. Hastanede geçirdiğim günlerden sonra inişli çıkışlı bir patikada sırt çantaları ile 25 kilometre yürüyeceğim için heyecanlı ve mutluyum. İlk ciddi molamız 6. kilometrede. Ben hâlâ biraz yalnız, hâlâ biraz kırgın hissediyorum.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-16.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-16.jpg)
 
 Bir süre sonra Heart Lake ufukta görünüyor (Heart Lake deyince insan kalpli malpli bir şeyler bekliyor, ama yok öyle bir şey):
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-17.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-17.jpg)
 
 Gölün hemen sağ tarafında Yellowstone'un en yüksek dağı, Mt. Sheridan yükseliyor. 1800'lü yılların sonuna doğru parkı keşfeden grup bu dağa önce _Kahverengi Dağ_ ismini vermiş. Birkaç yıl sonra başka bir grup dağa _Sarı Dağ_ adını vermiş. Birkaç yıl sonra bir başka grup bu sefer _Kırmızı Dağ_ adını vermiş. En sonunda birisi dağa parkı çok seven bir komutan olan Philip H. Sheridan'ın soyadını uygun görmüş. Komutan isimleri kahve + çimen lekesi ayarında olduğu için kimse çıkarmayı denememiş bile. Dağın adı benim gönlümde _Tırmanamadığımkahverengisarıkırmızıdağ_.
 
@@ -261,25 +186,13 @@ Gölün hemen sağ tarafında Yellowstone'un en yüksek dağı, Mt. Sheridan yü
 
 Kamp yerine vardığımızda çadırımı kurup tek başıma uzaktan gördüğüm termal aktiviteleri incelemek için gruptan ayrılıyorum. Termal psikopatlıklarla benden başka ilgilenen yok gibi. Belki yeterince sormuyorum. Belki de yeterince sormayışım herkesin işine geliyor. Muazzam bir akarca ile karşılaşıyorum yolda.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-19.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-19.jpg)
 
 Yukarıdaki fotoğrafı çektikten hemen sonra, tam son iki gündür neler olduğunun bir muhakemesini yapmak, üzgün ve yalnız düşüncelerle uzlaşıp dertlerini anlamak üzere akarcanın karşısında oturmaya hazırlanırken yer bir gürültü ile sarsılıyor. Adrenalin, barışçı göstericilere müdahale eden Türk polisi gibi karga tulumba dağıtıyor üzgün, ne istediği tam olarak anlaşılamayan düşünce öbeklerini. Ara sokaklara kaçışan üzgün düşünceler kendilerini ifade edememenin hayal kırıklığı ile rasgele kapıyı camı indiriyor, ilgisiz birkaç anı zarar görüyor arada.
 
 Ben ise hâlâ korku ile neler olduğunu anlamaya çalışıyorum. Biraz bakınınca sol tarafımda bir gayzer olduğu, ses ve sarsıntının da onun patlaması ile meydana geldiği ortaya çıkıyor (bildiğin medya propagandası işte, adrenalini ajite edelim, üzüntüler dağılsın (dertlerin böyle çözülemeyeceğini benim mustakil beynim bile idrak edemiyorsa bunu toplumun kollektif iradesinden nasıl bekleyebilirsin? gör bak azınlık olmanın ne zor olduğunu)). Öbür tarafından dikkatle dolaşıp yanına gittiğimde az önce beni ürküten -ve fakat şimdi bir kedi yavrusu gibi görünen- bu küçük gayzer evvela renkleri ile büyülüyor beni:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-22.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-22.jpg)
 
 Birkaç dakika sonra da, öncesinde hiçbir işaret vermeden kendi çapında bir deprem ile [tekrar gürlediğinde](<{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-21.jpg>) bir kez daha irkiliyor ve daha da büyüleniyorum.
 
@@ -293,13 +206,7 @@ O gün günlerden Çarşamba. Amacım Bozeman'a gitmek ve Cumartesi sabahı kalk
 
 Tam 62 arabaya otostop çekip hiçbirisi tarafından alınmayınca cebimden 10 dolar çıkarıp onunla otostop çekmeye karar veriyorum. Fakat bu sırada iki sırt çantası ile güneşten yanmış, ve "_ele verir talkımı kendi yutar salkımı_" felsefesine istinaden yanına su filan almadan kilometrelerce yürümüş olmanın sonucunda perişan bir vaziyetteyim: yani seksapel sıfır. Üstüne üstlük bir gece önce kazıdığım saçlarımın da otostop macerama pozitif katkıda bulunduklarını pek sanmıyorum. Yani bir "_tamam biz durmadık, ama otostopçunun da hiç mi günahı yok_" durumu da söz konusu muhtemelen. _Biz seni ahenkle dans eden saçlarınla sevdik Meren_. Ya ben de kendimi öyle sevmiştim sanırım. Lütfen bu bahsi kapatalım.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-26.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-26.jpg)
 
 Bu noktada, sadece birkaç saat önce hayatının en zor, en ani, en kararsız, en desteksiz kararlarından birisini vermiş birisiyim. İkilemler içinde yaşıyorum. Otostop çekerken neredeyse arabalara _durmasınlar_ diye kaş-göz işareti yapacağım. Diğer taraftan kalmak ayrılıktan da zor; elimde olsa kendimi Alfa Centauri dolaylarında bir gezegene ışınlayacağım (bırak artık 130 kilometre uzakta olan Bozeman'ı, 4.2 milyon ışık yılı uzağa gitmeye hazırım yani).
 
@@ -311,17 +218,14 @@ O gün saatler boyunca sonuçsuz kalan otostop denemelerim esnasında fark ettim
 
 Sonunda bir karton bulup üzerine nereye gittiğimi yazmaya ve sırt çantama iliştirmeye karar veriyorum. Artık kolumu kaldıracak ne gücüm ne de isteğim var. Otostop filan yok artık. Ayaklarımı sürüye sürüye yürürken 5 dakika önce yanımdan fırtına gibi geçmiş olan siyah bir Mustang yanımda durup camını indiriyor (iki adet U dönüşü yapıp geri gelmiş). Arabanın içinde güneş gözlüklü, göbekli bir adam var. Orta ayar bir Canon fotoğraf makinesini bana gösterip soruyor:
 
-<p style="padding-left: 30px;">
-  <em>– Bunu kullanmayı biliyor musun?</em><br /> <em>– (şaşkınlık içinde) E-Evet, bilyorum. Ben aslında fotoğraf çekmeyi de zaten çok seve</em><br /> <em>– Atla.</em><br /> <em>– Yani siz şimdi Bozeman'a mı gi</em><br /> <em>– Atla!</em><br /> <em>– :')</em>
-</p>
+> _– Bunu kullanmayı biliyor musun?_\\
+> _– (şaşkınlık içinde) E-Evet, bilyorum. Ben aslında fotoğraf çekmeyi de zaten çok seve_\\
+> _– Atla._\\
+> _– Yani siz şimdi Bozeman'a mı gi_\\
+> _– Atla!_\\
+> _– :')_
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-28.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-28.jpg)
 
 Beni arabasına alan kişi Gary. Yukarıdaki fotoğrafı arabasına binerken değil Bozeman'da inerken çekmiştim.
 
@@ -341,13 +245,7 @@ Bozeman'a vardığımızda, dilersem uçağım kalkana kadar beni evinde misafir
 
 At hırsızı gibi yürümeye başlıyorum Bozeman sokaklarında. Bu kadar ağır sırt çantaları ile kilometrelerce yürümüş olmanın bir sonucu olarak sağ diz kapağımdan her adım attığımda garip sesler geliyor artık. Aklımın bir kısmı Anoush'ta. Kalan kısmı nerede bilmiyorum. _Bakterilerdedir o da._ Olabiilr. Ancak karşı kaldırımdaki birkaç gencin beni birbirlerine göstererek gülüştüklerini görünce tabelamı çıkarmak geliyor aklıma. Kenardaki bir geri dönüşüm kutusunun içine atıyorum:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-30.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-30.jpg)
 
 Amaçsızca yürürken attığım her adımda her şey yavaş yavaş anlamını yitiriyor. Bir süre sonra yürümek de anlamını yitiriyor. Bununla beraber bir sokağın köşesindeki çimenlerin üzerine yığılıyorum. Ne yaptığım hakkında hiçbir fikrim yok. Sadece o an değil, genel olarak ne yaptığım hakkında da hiçbir fikrim yok. Bir global minimuma eriştiğimin farkındayım: sağlam bir restart için en uygun yer. Duygu telefon açıyor. Bana İnternet'ten kalacak bir motel adresi buluyor. Hayat yeniden yürümeye başlayacak kadar amaçlanıyor yeniden. Kalkıp bu sefer oraya doğru yürümeye başlıyorum (adres tam da Gary'nin beni arabadan indirdiği köşe çıkıyor, şansa bak).
 
@@ -357,17 +255,10 @@ Motel'deyken Bozeman'a geçen gelişimde tanıştığım Clara'ya ([buradaki](ht
 
 Sonraki iki gün boyunca hem Seth hem Clara beni meşgul edecek planlar icat ediyorlar. Montana State University'de bakterilere nano-ipliklerle tasma takıp onları mikroskop altında inceleyen Dr. Recep Avcı'nın evine yemeğe gidiyor (saatlerce bakteri konuşuyor), gece yarısı ay ışığında dağlara tırmanıyor, arkadaşlarının çiftliklerini filan ziyaret ediyoruz (İlk kez kendimle baş başa kalacağım anın Bozeman havalimanında vuku bulacağını biliyor, ve bu anı iple _çekmiyorum_). Aktiviteden geriye kalan zamanlarda da şurası tahsis ediliyor bana, hatta bu blog yazısını da tam olarak buradan yazıyorum:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-30-1.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yellowstoneda-atesli-iki-hafta-yst-30-1.jpg)
 
-<p style="padding-left: 30px;">
-  <em>– Şanssız olduğunuz kadar şanslısınız da Meren Bey.</em><br /> <em>– Böyle bi-polar bir durum olduğunu ben de kabul ediyorum.</em>
-</p>
+> _– Şanssız olduğunuz kadar şanslısınız da Meren Bey._\\
+> _– Böyle bi-polar bir durum olduğunu ben de kabul ediyorum._
 
 * * *
 

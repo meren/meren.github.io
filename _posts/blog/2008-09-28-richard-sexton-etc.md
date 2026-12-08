@@ -16,13 +16,8 @@ categories:
 ---
 [Richard Sexton](http://www.richardsextonstudio.com/) bir dönem fotoğraf baskısı ve karanlık oda teknikleri konusunda Ansel Adams'ın fotoğraflarının negatiflerine erişme ve baskılarını yapma yetkisine sahip tek kişi olmayı başaracak kadar ilerlemiş, sonra baskıdan ziyade fotoğraf tekniklerine önem vermeye başlamış ve fotoğrafçılığı ile de ön plana çıkmayı başarmış. 9 kitap yazarı, ukalâ, orta yaşın üzerinde, beyaz saçlı ve beyaz sakallı bir amca bu. Bendeniz, dün Richard Sexton'ın verdiği bir seminerde idim. Seminer de değil de, öyle bir toplaşma gibi bir şey idi, 10 kişi filan vardı toplamda.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Richard Sexton" src="{{ site.baseurl }}/images/richard-sexton-etc-rs.jpg" alt="" /><br /> <em><small>Richard Sexton</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/richard-sexton-etc-rs.jpg "Richard Sexton")
+_Richard Sexton_
 
 Kendisi fotoğrafla üniversite yıllarında tanışmış. Önce sanat okuluna gitmiş, çok sıkılmış. "_Bu ne be, fotoğraf hakkında konuşmaktan fotoğraf çekmeye vakitleri yok_" diyerek ayrılmış. Baskı tekniklerini öğrenmiş, piyasada çalışmaya başlamış, alaylı bir fotoğraf insanı olarak kendisini yetiştirmiş. Zeki ve tuttuğunu koparan bir adam olduğu belli zaten. İlk kitabını 1978'de yayınlamış. Kendi çapında küçük icatlarla, küçük katkılarla Amerika fotoğraf tarihinde kendisine bir paragraf ayrılacağını şu ömür bitmeden garantilemiş.
 
@@ -30,23 +25,13 @@ Kendisi fotoğrafla üniversite yıllarında tanışmış. Önce sanat okuluna g
 
 Richard Sexon dijitale geçmiş ama bu işi elindeki Mamiya kamerayı bırakıp Canon D-hedehöt alarak yapmamış elbette. Kendisi büyük format bir [Ebony 45SU](http://www.ebonycamera.com/cam/main.45SU.html "Ebony View Camera") üzerine [P20 dijital back](http://www.directdigitalimaging.com/refurbished3.html#Refurbished_P20) konfigürasyonu ile çekiyor fotoğraflarını (neredeyse 20.000 dolarlık bir ekipman, kendi yazıcısında bastığı fotoğrafların kalitesi ise inanılmaz). Son kitabından olan şu fotoğrafın çok büyük bir baskısını yakından izleme şansı yakaladım, fotoğrafın baskısındaki ayrıntılar orta format olmayan bir filmli kamera ile yakalayabileceğiniz maksimum kalitenin çok üzerinde idi, çok hoşuma gitti, "aferin" dedim içimden (hehe):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Ascension © Richard Sexton, 2003 (from Terra Incognita)" src="{{ site.baseurl }}/images/richard-sexton-etc-ascension.jpg" alt="" /><br /> <em><small>Ascension © Richard Sexton, 2003 (from Terra Incognita)</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/richard-sexton-etc-ascension.jpg "Ascension © Richard Sexton, 2003 (from Terra Incognita)")
+_Ascension © Richard Sexton, 2003 (from Terra Incognita)_
 
 Kendisi fotoğrafçı ile "_yardım sever bir ilişki içerisinde olan_" objeleri çekiyor :) Bir fotojurnalist değil yani. Daha çok mimari, landscape fotoğrafları çekiyor yoğun olarak. Bir kaç fotoğrafını gösterince sunumu esnasında, biraz da "[Fotoğrafı Anlamak](http://www.meren.org/blog/fotografi-anlamak/)" belgesini hazırlarken okuduğum şeyler yüzünden belki de, nasıl bir fotoğrafçı olduğuna dair kafamda hemen bir şeyler canlandı. Yıkılmış evler, fırtına sonrası ağaçlar, terk edilmiş yatak odaları, bozulmaya başlamış mobilyalar, ... Sexton belli ki "_yıllanmış_" şeyleri çekmeyi seviyordu. Çektiği fotoğraflarla izleyicisine, zamanın geçişi esnasında üst üste binen farklı katmanları fiziksel izlerinden takip edebileceği eserler ulaştırıyordu.. Bu aklıma gelince kalan fotoğraflarının neredeyse tamamını bu zeminde anlamlı bir yere koyabildim. Daha sonra kendisi şu fotoğrafı gösterip "_bu fotoğrafı da benden başka kimse beğenmez, hiç satılmayan tek fotoğrafım budur_" dedi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Ribas Tomb © Richard Sexton, 2003" src="{{ site.baseurl }}/images/richard-sexton-etc-Ribas.jpg" alt="" /><br /> <em><small>Ribas Tomb © Richard Sexton, 2003</small></em>
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/richard-sexton-etc-Ribas.jpg "Ribas Tomb © Richard Sexton, 2003")
+_Ribas Tomb © Richard Sexton, 2003_
 
 Çok şaşırdım, adamın yalnızlığına üzüldüm (sonra ekipmanı aklıma geldi, kızıp onun için üzülmekten vazgeçtim hemen). Oysa bana göre çok aşikar idi bu fotoğrafı neden çektiği. Bu fotoğrafta Sexton'ı etkileyen hikayeyi görmek marifet değildi pek bana göre. Ben fotoğrafa bakar bakmaz şunlar sıralandı aklımda:
 

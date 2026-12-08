@@ -28,47 +28,23 @@ Bu gün buradaki fotoğraf camiasından en sıkı dostum olan, söz düğün fot
 
 Ayrıca Scott çok ısrar edince aşağıdaki heyula kılıklı müthiş şemsiyeyi, eşek ölüsü gibi olan bir pili ve RadioPopper alıcı ve vericileri de geride bırakamayıp kabul ettim. Bundan sonra içinde paraflaş geçen fotoğraflarda bol bol buluşacağız gibi görünüyor.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-1.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-1.jpg)
 
 Tabi eve gelir gelmez yukarı taşıdığım her şeyi kurcalamaya başladım. Bunları içine sığdırabileceğim [fotoğraf çantaları](http://www.amazon.com/gp/search/ref=sr_nr_n_0?rh=n%3A172282%2Ck%3Apelican+case%2Cn%3A!493964%2Cn%3A502394%2Cn%3A172435%2Cn%3A172437&bbn=172435&sort=-price&keywords=pelican+case&ie=UTF8&qid=1273210262&rnid=502394)na bakarken heyecanım filan gitti, fakat sonradan "_eh, bundan sonra insanlardan [lens](http://meren.org/blog/2010/03/ciddi-amatorler-icin-kirilen-lensi-yenileme-rehberi/) değil çanta isterim artık_" diye düşünüp çanta işini ertelemeye karar verdim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-2.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-2.jpg)
 
 Sonra Duygu'nun bisikletle okuldan eve gelmek üzere olduğunu hatırlayınca "hah" dedim. Zira Alien Bee'lerden bir tanesini gün ışığı gitmeden dışarıda test etmeyi çok istiyordum.
 
 Nihayet eve varıp da kendisini bekleyen şemsiyeyi görünce Duygu bu işten bir kaçış olmadığını anladı.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-3.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-3.jpg)
 
 Bense denemelerim esnasında canımı sıkan birkaç detayı fark ettim.
 
 Benimki de dahil olmak üzere birçok fotoğraf makinesinin senkronizasyon hızı 1/250 saniye. Kapalı mekân çekimlerinde bir sorun yok, fakat yukarıdaki gibi gün ışığı ile başa çıkmaya çalışırken (yukarıda güneşin nerede kaldığını gölgelerden çıkarabilirsiniz), 1/250 çok yavaş kalıyor. Bu yavaşlığın yarattığı ışık fazlalığını dengelemenin tek yolu ise -fotoğraf makinesinin müsaade ettiği minimum ISO da kâr etmediğinde- lensin diyaframını kısmak. Bu durumda da ortaya iki problem çıkıyor. Birincisi, f/8'den sonra birçok lensin keskinliğini yitirmeye başlaması, diğeri de alan derinliğinden ciddi bir taviz vermek zorunda kalınması. Elbette ND filtreler bu derde biraz olsun deva olabilir, fakat iş iki-üç f-stop ile çözülecek gibi değildi. Ben bunları düşünüp içimden "elbet bir çaresini bulacağım" derken ve anlamsız denemeler yaparken Duygu aşağıdaki hale gelmişti tabi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-4.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-4.jpg)
 
 Bu arada aşağıdaki fotoğraf, -her ne kadar pozlama biraz problemli de olsa- şemsiyenin harikalığını gözler önüne seriyor.
 
@@ -78,23 +54,11 @@ Hastanede insanların bana tebessüm ve saygı arası yüz ifadeleri ile baktık
 
 Yani aşağıdaki fotoğrafta bulaşık makinesi pazarlamacısı gibi objektife sırıtmakta olan kişinin üzerindeki pantolonun arkasında aslında bir karış yırtık var. Şu rahatlığına bakıp gel de öz güvene saygı duyma şimdi.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-5.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-5.jpg)
 
 Dakika bir gol bir. Aşağıdaki fotoğrafta da bendenizin yere düşen paraflaşı kaldırmaya çalışışını görebilirsiniz. Gülümsemeden eser yok tabi.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-6.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/birisi-paraflas-mi-dedi-alienbee-6.jpg)
 
 85mm lensi aldığının ikinci günü düşürüp kırabilmiş bir insan olarak şu paraflaşı da ilk günden kırsaydım büyük bir başarıya imza atmış sayılabilirdim (fakat belli ki bu hayat yırtık pantolon ile gezenlere başarıları kolay kolay bahşetmiyor (eh, canı sağ olsun)).
 

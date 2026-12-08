@@ -40,21 +40,21 @@ Efendim geçen aylardan birisinde bendeniz Hawai'i'deki bir konferansa konuşmac
 
 Elbette böyle davetler kabul ettiğiniz taktirde yol parası ve konaklama masraflarının karşılanacağı taahhütü ile geliyor (yoksa ben kim Hawai'i kim). Doktoramın sonlarına doğru, yani nereden baksanız bir 20 yıl kadar önce, yine bir konferans yüzünden Hawai'i'ye gelip, anakaraya kalbimin bir kısmını orada bıraktıktan sonra dönmüştüm (tabi o zaman şimdiki gibi değil, kalp çok, biraz orada biraz burada bırakıyoruz). O konferans Hawai'i adalar topluluğunun Big Island isimli en büyük adasında idi. Bu konferans ise Hawai'i'nin başkenti olan Honolulu'da gerçekleşeekti. "_Ne olcek, o da havayi bu da havayi_" demek sureti ile hoplaya zıplaya gittim. [Önceki yazıları](http://meren.org/blog/2011/01/big-island-hawaii-birinci-kisim-betsynin-hikayesi/) bilenler Big Island'ın insanların henüz içine edemedikleri bir volkanik ada olduğunu hatırlarlar belki. Fakat bu havayi bildiğin şehir çıktı:
 
-<img class="aligncenter size-full wp-image-3091" alt="hawaii-2" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-2.jpg" width="900" />
+![hawaii-2]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-2.jpg)
 
 Ama Hawai'i yine Hawai'i tabi. Misal yukarıdaki fotoğrafta yer alan kaldırımdan sola dönüp 20 metre yürüyünce şuraya geliyorsunuz, çok da fazla tantana edecek bir durum yok hani:
 
-<img class="aligncenter size-full wp-image-3090" alt="hawaii-1" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-1.jpg" width="900" />
+![hawaii-1]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-1.jpg)
 
 Bununla beraber ben deniz kumsal seven bir insan olmadığım için bana çok bir anlam ifade etmiyor bunlar. _Sana ne anlam ifade ediyor peki Meren?_ Ehe, bana Hawai'i tişörtleri anlam ifade ediyor misal:
 
-<img class="aligncenter size-full wp-image-3092" alt="hawaii-3" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-3.jpg" width="900" />
+![hawaii-3]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-3.jpg)
 
 Hawai'i'ye çalıştığım enstitü olan MBL'de doktora sonrası araştırmacı olarak çalışan Tom ile beraber gittik. Çok büyük bir konferans olduğu için benim eski hocam [Mitch](http://meren.org/blog/2011/09/tiktaalikin-hayal-kirikligi/) filan da orada idi. Güzel yani.
 
 Honolulu'da ciddi bir Japon nüfus var. Dolayısıyla Japon mutfağı çok yaygın. Daha ilk günümüzde rasgele girdiğimiz restoran dünyanın en ucuz ve en lezzetli restoranı çıkınca takip eden bir hafta boyunca her öğlen yemeğinde aşağıdaki türden şeyler yedik (şairin buradaki asıl amacı ne yediğinin fotoğrafı koyarak blog'unu Instagram'a çevirdikten sonra tüm altyapıyı Facebook'a satma arzusuymuştu):
 
-<img class="aligncenter size-full wp-image-3093" alt="hawaii-4" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-4.jpg" width="900" />
+![hawaii-4]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-4.jpg)
 
 * * *
 
@@ -64,7 +64,7 @@ Her neyse. Kalp olaylarına hiç girmeyelim şimdi.
 
 Konferans merkezi epey tatlı bir mimariye sahip çıktı. Binanın bir tarafı olduğu gibi cam. Camlı olan cephenin karşı istikametinde kalan cephede ise duvar filan yok. Bildiğin üç tarafı duvarlarla çevrili yarıbina yani bu. Konferans merkezinin içini envai çeşit kuş mesken tutmuş filan böyle. Konferansın küresel ısınma, okyanuslardaki plastik, biyoçeşitlilik kaybı filan konuşulan buz gibi bilim salonlarından kuş cıvıltılarına çıkmak pek güzeldi gerçekten.
 
-<img class="aligncenter size-full wp-image-3094" alt="hawaii-5" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-5.jpg" width="900" />
+![hawaii-5]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-5.jpg)
 
 * * *
 
@@ -72,13 +72,13 @@ Hawai'i seyahati boyunca Mitch ile epey vakit geçirdim. Aşağıdaki fotoğraft
 
 Hiç konuşmasa bile adamdan bir şeyler öğrendiğimi hissediyorum. Yaklaşık 58 yıl önce bana iş teklif ettiği zaman kendisine "_yaa hacı seninle çalışmak benim için gurur olur da, sen sonra hayal kırıklığına filan uğrama bak_" demiştim. Zira beni birisi ile filan karıştırmış olduğunu tahmin ediyordum (yaşlı adam, olur olur). O da bana "_ben yapacağımı yaptım, senden hiçbir beklentim yok, başarılı olursan da başarısız olursan da kendine_" demişti. Ben zaten hep insanlar benden bir şey beklemesin isterim :(
 
-<img class="aligncenter size-full wp-image-3096" alt="hawaii-7" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-7.jpg" width="900" />
+![hawaii-7]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-7.jpg)
 
 * * *
 
 Konferanstaki konuşmamın ardından, daha önce de Boston'daki bir konferansta tanıştığım bir mikrobiyal ekolog arkadaşımız yanıma gelip "_Meren ya, bizim Hawai'i Üniversitesi'nin Hindistan Cevizi Adası'nda bir araştırma laboratuvarı var, ben de orada çalışıyorum, ziyaret etmek ister misin? ... Sana biraz araştırmalarımızdan filan bahsederim_" dedi.
 
-_Hindistan Cevizi Adası._ 
+_Hindistan Cevizi Adası._
 
 _Hehe._
 
@@ -88,15 +88,15 @@ Bilgisayar bilimleri alanından geldiğim için gittiğim her yerde birileri ben
 
 Atladık gittik işte. Bildiğin botla gidiyoruz bu arada. Yani "Hindistan Cevizi Adası"nın "ada" kısmısı gerçek. Ben artık "_Ada hindistan cevizi şeklinde mi yoksa hindistan cevizi ağaçları filan mı var? Hindistan cevizi olan yerde maymun da olur ki ehhe .. var mı yoksa?_" türünden sorular soruyorum (Hollie de "_hasbinallahminvelvekil_" diy0r içinden):
 
-<img class="aligncenter size-full wp-image-3097" alt="hawaii-8" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-8.jpg" width="900" />
+![hawaii-8]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-8.jpg)
 
 Adaya vardığımızda hemen etrafa bakındım, mamafih hindistan cevizi ağacı filan göremedim ilk etapta dostlar. Bununla beraber adanın kendisi tek kelime ile muhteşem idi (karşıda görünen dağlar asıl ada, bizi getiren botun durduğu yer ise bizim minik adanın 'otoparkı'):
 
-<img class="aligncenter size-full wp-image-3098" alt="hawaii-9" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-9.jpg" width="900" />
+![hawaii-9]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-9.jpg)
 
 Hindistan Cevizi Adası epey küçük bir ada imiş meğer (meraklısı için [Google Maps şeysi](https://goo.gl/maps/fXOSl)), ama aynen alanı küçük işlevi büyük Woods Hole gibi epey meşhur bir deniz bilimleri laboratuvarına ev sahipliği yapıyor. Labı gezdik, bol bol konuştuk. Labdaki büyük gruplardan birisi (beni laba davet eden grup), bir deniz hayvanı olan ve okyanus tabanında oluşturdukları yapılar ile birçok deniz canlısına ev sahipliği yapmak sureti ile biyoçeşitlilik açısından büyük önem taşıyan mercanlar ile onlar üzerindeki mikrobiyal topluluklar arasındaki ilişkileri çalışıyor. Mercanların yaşamı onları mesken tutmuş mikroplar ile son derece iç içe. Öyle ki antibiyotiklerle filan bir mercanın üzerinde yaşayan bakteirleri öldürdüğünüz zaman mercan da ölüyor. Dolayısıyla bu bakteriyel toplulukların küresel ısınma ya da çevre kirliliğinden nasıl etkilendiğini anlamak, denizlerdeki biyoçeşitliliğin geleceği hakkında fikir sahibi olmak açısından çok önemli.
 
-<img class="aligncenter size-full wp-image-3100" alt="hawaii-11" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-11.jpg" width="900" />
+![hawaii-11]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-11.jpg)
 
 Elbette muazzam boyutlarda DNA verisi ile çalışıyorlar ve biyoenformatik konusunda uzman insanlara çok ihtiyaçları var. Sana diyorum bilgisayar mühendisliği öğrencisi. Windows'ta telefon defteri, kütüphane otomasyonu yazmayı bırak artık.
 
@@ -108,19 +108,19 @@ Hollie en son "_Eğer buralarda vakit geçirmek istersen haber ver"_ dedi. Belki
 
 Mercan ve köpek balıkları havuzları ile beraber adanın araştırma kanadında içi envayi çeşit tropikal balıklar ile dolu bir sürü tank var:
 
-<img class="aligncenter size-full wp-image-3102" alt="hawaii-13" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-13.jpg" width="900" />
+![hawaii-13]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-13.jpg)
 
 Ama biraz daha dolaşınca gördüm ki ada Hindistan Cevizi Adası değil bildiğin LOST adası.
 
-<img class="aligncenter size-full wp-image-3101" alt="hawaii-12" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-12.jpg" width="900" />
+![hawaii-12]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-12.jpg)
 
 Adayı ziyarete gelen bilim insanlarına tahsis ettikleri yurt odalarına bakarken şimdi şunlardan birisinden [Jin](http://goo.gl/oFdp8D) kan ter içinde çıkıp "_Azıs, azıs!_" diye kaçışacak diye hayal ettim. Bu arada adada hindistan cevizi ağaçları arama çalışmalarım da bu fotoğrafta görüldüğü üzere başarı ile sonuçlandı (belki de sonuçlanmadı; bu işlerden anlayan birileri varsa yorumlar kısmında kalbimi kırabilir):
 
-<img class="aligncenter size-full wp-image-3103" alt="hawaii-14" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-14.jpg" width="900" />
+![hawaii-14]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-14.jpg)
 
 Adanın kumsalı da var. Adamlar lab'da sıkılınca buraya gelip denize giriyorlarmış. Ama gençlik günlerimden bu yana geçen 77 yıl deniz-kumsal ile aramdaki ilişkiyi değiştirmedi. Yine de aynen [geçen sefer olduğu gibi](http://meren.org/blog/2011/01/big-island-hawaii-birinci-kisim-betsynin-hikayesi/) Hawai'i'ye gitmişken okyanusa hiç dokunmadan dönmek olmasın diye tam bir görev bilinci ile ayakkaplarımı çıkarıp çilekeş ayaklarımı Hawai'i'nin beyaz köpüklü dalgalarının rahmetine şeettim (bu arada gördüğünüz gibi Türkçe yavaş yavaş benimle olan ilişkisini yeniden gözden geçiriyor):
 
-<img class="aligncenter size-full wp-image-3104" alt="hawaii-15" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-15.jpg" width="900" />
+![hawaii-15]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-15.jpg)
 
 * * *
 
@@ -130,17 +130,17 @@ Bu arada Tom, [Lois](http://meren.org/blog/2012/09/lake-tashmoo/)'in Fransa'ya [
 
 Tom çok enteresan bir kişilik. Ben nasıl Artvin'i ve Artvin'deki yaşamı her gün özlüyorsam o da Fransa'nın Artvin'i sayılabilecek bir yerinden gelmiş birisi olarak benim Artvin için beslediğim duygulara yakın duygular içinde sürekli. Süreki dalıp gidiyor böyle. İkimizde de çok gurur duyduğumuz bir "_köylü olma_" hali söz konusu. Tom mikrobiyoloji dünyasından geliyor, ve ortak birçok projemiz var. Biraz da bu projeler yüzünden haftada iki-üç kez birlikte akşam yemeği filan yiyip şömine başında Fransız peynirleri ve kırmızı şarap eşliğinde daha çok bilim konuşuyoruz filan. Hiçbir ilişkiyi yürütemeyen bir insan olduğum için benim kimim kimsem yok, fakat neyse ki Tom'un New York'ta yaşayan ve bizi sık sık ziyaret edip beni "üçüncü tekerlek" hislerine mazhar eden bir kız arkadaşı var; yoksa yani bu kadar vakit geçirmenin üstüne çok afedersiniz dedikodular almış başını gitmişti. Tom birlikte sessizce vakit geçirebildiğim nadir insanlardan. İnsanın sessizce vakit geçirebildiği, yanındayken konuşmak zorunda hissetmediği insanlar gerçek arkadaşlığa en çok yaklaşabildiği insanlar grubunu teşkil ediyor bence.
 
-<img class="aligncenter size-full wp-image-3106" alt="hawaii-17" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-17.jpg" width="900" />
+![hawaii-17]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-17.jpg)
 
 Küçük bir mıntıka araştırmasından sonra Tom ile süper bir kayalık bulduk. Ertesi sabah erkenden kalkıp kahvaltılık bir şeylerle beraber güneşin doğuşunu izlemek için kayalıklara gittik. _Oooo çok romantik \*kıps\* \*kıps\*_. Böyle şakalar yapmasak? _Hehe saçlar da uzun zaten_. Size de şeyapmaya gelmiyor hiç vallahi. Neyse. Kahvaltımızı ettik, ama güneşin doğuşu bulutlar yüzünden hiç beklediğimiz gibi olmadı. _Sağlık olsun, düşünmeniz yeter._ Hah, biz de aynen öyle dedik. Aşağıdaki fotoğraf kayalıklardan. Ama tüm sabah mahmurluğum ile rüsfa ettiğim bu fotorğafa yer vermemin sebebi arka planı süsleyen yer sivilcesi:
 
-<img class="aligncenter size-full wp-image-3107" alt="hawaii-18" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-18.jpg" width="900" />
+![hawaii-18]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-18.jpg)
 
 Ben biraz da Tom'un ittirmesi ile çok sportif bir insan oldum son zamanlarda. 94 yıllık hayatının büyük çoğunluğunu bilgisayar başında geçiren bir insan olarak dizlerimden tıkırtı sesleri, belimde ağrılar filan baş göstermeye başlayınca bu yaşlanma trendini biraz yavaşlatayım istedim. İki günde bir 7-8 kilometre koşuyorum şimdilik. Anormal faydasını görüyorum. Neyse. Bunun detaylarına başka zaman gireyim. Tom yukarıda gördüğünüz kratere bakıp "_kesin bunun tepesine çıkacak bir patika vardır, çıkalım mı_" dedi. E hadi dedim.
 
 Google Maps'te kraterin çok güzel bir fotoğrafı var: <https://goo.gl/maps/gNqvE>.Eteklerine vardığımızda bir de ne görelim, adamlar bırak patikayı, kraterin tepesine çıkan tren rayı döşemişler:
 
-<img class="aligncenter size-full wp-image-3108" alt="hawaii-19" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-19.jpg" width="900" />
+![hawaii-19]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-19.jpg)
 
 Buradan bakınca çıkması kolay görünüyor, fakat epey zorlu idi. Yeni fotoğraf makinemin video şeysi var ya, patikanın bir noktasında aşağıdaki bukleyi çektim. Videodan görebileceğiniz gibi koca koca delikanlılar madara olmuş vaziyetteler (ben aynı sekmeyi Artvin'in dağlarını arşınlamış olmanın hâlâ yankılanan avantajı ile kuşlar gibi uçarak indim, hepsi çok utandı, "_çok büyük adammışsın Meren, biz başta bilemedik_" dediler, kendilerinden 92 yaş yaşlı olmama yaraşır bir bilgelikle "_berhudar olun canlar_" dedim):
 
@@ -148,14 +148,12 @@ Videonun son saniyesinde çaresizce bir yerlere odaklamaya çalışma girişimim
 
 Tahmin edebileceğiniz gibi manzara süperdi. İki de bir durup arkama baktım:
 
-<img class="aligncenter size-full wp-image-3109" alt="hawaii-20" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-20.jpg" width="900" />
+![hawaii-20]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-20.jpg)
 
 Tom ile zirvede bir süre oyalandıktan sonra aynı t-shirt'leri giymiş olduğumuz gerçeğini göz ardı etmeye devam ederek gerisin geriye döndük.
 
-<img class="aligncenter size-full wp-image-3110" alt="hawaii-21" src="{{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-21.jpg" width="900" />
+![hawaii-21]({{ site.baseurl }}/images/hindistan-cevizi-adasi-hawaiili-gomlekler-ve-mercanlar-hawaii-21.jpg)
 
 Bu seyahat esnasında genel olarak fotoğraf makinelerinden korkmayan Tom'un, fotoğraf makinesinin video özelliğinden acayip derecede korktuğunu keşfettim. Arkadaşlarının korkularına çok az saygısı olan yaşlı bir mendebur olarak Hawai'i seyahati boyunca rasgele zamanlarda Tom'u çaktırmadan videoya çekmek gibi saçma sapan bir alışkanlık geliştirdim. Bu yazıyı Tom'a yaptığım işkencelerden bir bukle ile bitirmek istiyorum:
 
 Bu da böyle bir anımızmış meğer.
-
-<p class="blank">

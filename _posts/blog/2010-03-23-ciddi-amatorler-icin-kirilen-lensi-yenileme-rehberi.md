@@ -21,35 +21,17 @@ Eğer hatırlayacak olursanız bundan 5 ay evvel Nikon'un 85mm f/1.8 lensini alm
 
 O gün o yazının altında bana "_geçmiş olsun_" diyen dostlar: geçti vallahi. Hem de öyle bir geçti ki f/1.8 gitti, yerine f/1.4 geldi. İşte kendisi burada (sizi fotoğrafa boğacağım, "_yok, yapamaz_" diyenler pişman olup tek tek özür dileyecekler):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/ciddi-amatorler-icin-kirilen-lensi-yenileme-rehberi-85mm-mini.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/ciddi-amatorler-icin-kirilen-lensi-yenileme-rehberi-85mm-mini.jpg)
 
 Uzun zaman evvel kendi kendisini finanse etmediği koşulda fotoğrafa hiçbir yatırım yapmamaya karar vermiştim. Bu lense de para vermedim. Belki benzer bir metot sizin de ilginizi çeker diyerek lensin nasıl bana ulaştığını takip eden iki paragrafta yazdım.
 
 Bir süre evvel bir bayan kişisi benimle bağlantıya geçip evlilik merasimini belgelememi istediğini, kabul ettiğim koşulda ne kadarlık bir ücret talep edeceğimi sordu. Öğrendim ki kendisi beni -ayıptır söylemesi- gazetelerde boy boy çıkan fotoğraflarımdan tanıyıp sevmiş, belgesel fotoğraf dalında birincilik teline değer bulmuştu (gazete de aşağıdaki) (bu arada gazetenin içinde yer alan Krew Du Vieux serisini günlüğü takip edenler [hatırlayabilir](http://meren.org/blog/2010/02/bir-procrastination-hikayesi-krew-du-vieux/), tüm seri içerisinden günlüğümde yayınlamak için _benim_ seçtiğim birkaç fotoğraf ile gazetede yayınlamak için _onların_ seçtikleri birkaç fotoğrafın birbirinden bu kadar farklı olması da çok değişik bir ayrıntı bence (insanların fotoğrafları neye göre değerlendirip neye göre beğendikleri o kadar değişiyor ki, çok fazla kişi tarafından beğenilen bir fotoğrafı neden beğendiklerinin herkese tek tek sorulduğu bir araştırmadan çok değişik sonuçlar çıkarılabileceğini düşünüyorum (bence böyle bir araştırma muhakkak bir takım toplumsal örüntüleri ortaya koyacaktır (neyse, gene dağıttım konuyu, bu parantezler kapanınca kaybolmazsınız umarım ([Zaytung](http://zaytung.com/): "_Zincirleme parantez faciası: Becerksiz yazar meren kişisinin günlüğünde açtığı parantezler arasında kaybolanların sayısı 24'e yükseldi. İkinci bir emre kadar internete girme yasağı ilan edilmesi olasılığı kulisleri meşgul ederken ederken Türk Telekom'un soruşturmaya,'isterseniz bütün parantezli blogları yasaklayalım, çümkü burada bizim bir Muhsin var, hemen yasaklayabiliyor böyle bi düğmeye mi ne basıyor kırmızı yazı çıkıyor sitede süper' önerisi ile müdahil olduğu öğrenildi._ _Meren'in ise ilk sorgusu esnasında verdiği ifadesinde iç içe parantezler açarak kaçmaya yeltendiği gelen ilk haberler arasında. Bizden ayrılmayın._"))))):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="right">
-      <img src="{{ site.baseurl }}/images/ciddi-amatorler-icin-kirilen-lensi-yenileme-rehberi-85mm-3-mini.jpg" alt="" />
-    </td>
-    
-    <td align="left">
-      <img src="{{ site.baseurl }}/images/ciddi-amatorler-icin-kirilen-lensi-yenileme-rehberi-85mm-2-mini.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/ciddi-amatorler-icin-kirilen-lensi-yenileme-rehberi-85mm-3-mini.jpg) ![]({{ site.baseurl }}/images/ciddi-amatorler-icin-kirilen-lensi-yenileme-rehberi-85mm-2-mini.jpg)
 
 Para işlerini oldum olası sevmem. Fakat benden yapmamı istediği şey için hızlı bir prime lense ihtiyacım vardı. Bu yüzden kendisine içinde lens olan, ama para alışverişi olmayan bir öneri sunmaya karar vermiş, e-postasına "_bana bir adet Nikon 85mm f/1.4 hediye edersin, olur biter_" diye yanıt vermiştim. O da "_aa, lafı mı olur_" demişti. Gerçekten de lafı olmamış, lens alınmış. Dün de tarafıma teslim edildi. Bu da böyle bir anımdır işte.
 
-<p style="padding-left: 30px;">
-  <em><strong>Aylar sonra gelen güncelleme</strong>: bu lensi bana alan çiftin düğün hikayesi ve fotoğrafları da burada: <a href="http://meren.org/blog/2010/05/freya-webb/">http://meren.org/blog/2010/05/freya-webb/</a></em>
-</p>
+> _**Aylar sonra gelen güncelleme**: bu lensi bana alan çiftin düğün hikayesi ve fotoğrafları da burada: <http://meren.org/blog/2010/05/freya-webb/>_
 
 * * *
 
@@ -67,4 +49,4 @@ Fakat şu bir gerçek: önemli olan niyet.
 
 Yolun sonuna değin gitmek pek mümkün görünmese dahi istikamete karar vermek gerekiyor ([Mongol](http://www.imdb.com/title/tt0416044/)'daki Budist rahip gibi). Zira bu evren o kadar değişik dinamiklere ve antikalıklara sahip ki, istikamete belli olunca gün geliyor, bakıyorsunuz ki varmışsınız. Küçük bir çocukken büyüklere bakıp bacak bacak üstüne atmak isterdim. Şimdi ise ne zaman baksam kendimi bacak bacak üstüne atmış, sol elini çenesine koymuş buluyorum.
 
-<span style="color: #999999;"><small>_(Konudan konuya atlanarak yazılarınızın sonu getirilir)_</small></span>
+<span style="color: #999999;">_(Konudan konuya atlanarak yazılarınızın sonu getirilir)_</span>

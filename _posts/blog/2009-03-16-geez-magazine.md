@@ -19,35 +19,17 @@ Geçenlerde Kanada'da merkezli [Geez Magazine](http://www.geezmagazine.org/) isi
 
 Şans, aynı fotoğraf [Lübnan ile Dayanışma Sergisi](http://www.meren.org/blog/2006/09/lubnan-ile-dayanisma-sergisi/)'nde de yer almıştı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Dreams and Cookies II" src="{{ site.baseurl }}/images/geez-magazine-07-Dreams-and-Cookies-II.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/geez-magazine-07-Dreams-and-Cookies-II.jpg "Dreams and Cookies II")
 
 Bu tip çalışmalarda yer almayı çok seviyor olduğum için hiç düşünmeden "tabi" dedim. "Topluma sanat yoluyla ulaşmak ve anlatmak" amacı güden hiç bir girişimden para filan beklemiyorum zaten, eğer bir katkım oluyorsa ne mutlu bana. Fakat kendilerinden eğer mümkün olursa derginin üç sayısını göndermelerini rica ettim. Bu gün eve döndüğümde dergileri posta kutumda beni beklerlerken buldum.
 
 Öncelikle bu kadar harika bir dergi ile karşılaşmayı beklemiyordum, içerik olarak muazzam bir dergi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Geez Magazine, Kapak" src="{{ site.baseurl }}/images/geez-magazine-dergi_kapak.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/geez-magazine-dergi_kapak.jpg "Geez Magazine, Kapak")
 
 Beklemediğim diğer şey ise fotoğrafımla 3. sayfada karşılaşmak idi, uğradığı haşin yeniden çerçevelemeye (crop) rağmen pek güzel çıkmıştı kerata:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="6-7 Eylül Olayları'nda yağmalanan bir kilise" src="{{ site.baseurl }}/images/geez-magazine-dergi_ucuncusayfa.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/geez-magazine-dergi_ucuncusayfa.jpg "6-7 Eylül Olayları'nda yağmalanan bir kilise")
 
 Fotoğrafın üzerinde derginin bu sayısını şekillendiren motivasyon yazıyordu:
 

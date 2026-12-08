@@ -19,37 +19,13 @@ tags:
 ---
 Entropiye karşı umutsuz bir savaş veriyoruz ve hiç birimiz bu savaştan galip ayrılmayacağız. Eninde sonunda hepimiz Dünya'dan ödünç aldığımız molekülleri ona geri iade edeceğiz; pek keyifli duyulmasa da bu gerçeği zaman zaman hatırlamak bir şekilde hayatımızda yer etmiş bir sürü gereksizliği ortaya çıkarıp gözlerimizin önüne seriyor bence.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yirmidokuzuncu-oz-portre-1-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yirmidokuzuncu-oz-portre-1-small.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yirmidokuzuncu-oz-portre-2-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yirmidokuzuncu-oz-portre-2-small.jpg)
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="Meren Natürmortu" src="{{ site.baseurl }}/images/yirmidokuzuncu-oz-portre-dogum-gunu-smaller.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yirmidokuzuncu-oz-portre-dogum-gunu-smaller.jpg "Meren Natürmortu")
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/yirmidokuzuncu-oz-portre-3-small.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/yirmidokuzuncu-oz-portre-3-small.jpg)
 
 Tanıdığımız insanlar, üretilen, paylaşılan düşünceler kâr kalıyor yanımıza. Geriye kalan her şey ise kârı kimseye kalmayan meşgaleler.
 

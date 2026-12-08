@@ -19,40 +19,22 @@ Fotoğraftan arta kalan vakitlerimde bir doktora öğrencisi olduğumu biliyorsu
 
 Benim de bir parçası olduğum laboratuvar* olarak biomoleküller arasındaki etkileşimleri araştırıyoruz. Bunu yapmak için herhangi bir anda _yalnızca bir molekül_den gelen elektrik sinyallerini kayıt edebildiğimiz deha ürünü bir deney ortamımız var**. Bu deney ortamı yoluyla moleküllerden gelen sinyalleri analiz edip insan gözüne görünmeyen örüntüleri ortaya çıkarıyor ve biyolojinin başka yollarla yanıtlamakta güçlük çektiği sorulara yanıt bulmayı ümit ediyoruz. Bu mevzulara çok yabancı olmayan kişilerin daha iyi anlayabilmesi için, bizim araştırmamızın ilerde yanıt verebileceği örnek bir soru şu olabilir mesela: "_Şu antikor şu protein'e bağlanıyor mu? Bağlanıyorsa ne kadar güçlü bir bağ bu? Sıcaklık, pH, tuz konsantrasyonu gibi ortam koşulları bu moleküler etkileşimi nasıl etkiliyor?_". Bu sorulara yanıt verebiliyor olmak da en basit anlatım ile daha etkin ilaçlar üretilebilmesi için gerekli olan bilgiyi ilaç tasarımcılarına sağlayabilir, örneğin. Anlaşılabileceği gibi çalıştığım alan bilgisayar bilimleri, biyoloji, fizik ve kimya arasında bir yerlerde.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bilim-insani-meren-lol.JPG" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bilim-insani-meren-lol.JPG)
 
 Örneğin yukarıdaki fotoğrafta sol tarafta yer alan Hang, araştırmanın bilgisayar bilimleri, sağ tarafta yer alan Amanda ise biyolojik bilimler ve deneylerin gerçekleştirilmesi ucunda çalışıyor. Ben de tam bu fotoğrafta olduğu gibi onların ortasında yer alıyor, hem yapılan moleküler deneyleri takip ediyor ve dahil oluyorum hem de geliştirdiğimiz uygulamaların bu deney ortamına dahil edilmesi için gereken altyapıyı hazırlıyor, daha etkin analizler için önce derdimizin ne olduğunu anlıyor daha sonra da uygulamalar geliştiriyorum. Bu sayede hem bilgisayar bilimleri insanları deneyleri daha iyi anlıyor, hem de deney yapanlar bilgisayar bilimi insanlarının ortaya koyduğu çözümlerden doğrudan faydalanabiliyor. Bu yüzden de herkes beni çok seviyor.
 
 Şu anda üzerinde çalışmakta olduğum dört projeden bitirdiğim iki tanesini bu bir kaç gün önceki konferansta sundum. Bu çalışmalardan ilki _Pattern Recognition Informed Sampling for Nanopore Biosensing_:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bilim-insani-meren-feedback.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bilim-insani-meren-feedback.png)
 
 İkincisi de _A Visualization Tool for Nanopore Experiments_ idi (ayrıntılı incelemek isteyenler e-posta atarlarsa posterlerin PDF dosyalarını gönderebilirim):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/bilim-insani-meren-visualization.png" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bilim-insani-meren-visualization.png)
 
 Bizim laboratuvardan 2 kişi yaptığım analizlerin sonuçlarını inceledikleri sunumları için birincilik ve üçüncülük poster ödüllerini kazandılar :)
 
 Her neyse. Uzun lafın kısası, döndüm, yakında fotoğrafla ilgili bir şeyler de karalarım.
 
-<span style="color: #888888;">_* Laboratuvar yaşantım ile ilgili ip uçları içeren bir fotoğraf çalışmam vardı [burada](http://www.meren.org/blog/2008/11/3-kasim-2008/).<br />_ </span>
+<span style="color: #888888;">_* Laboratuvar yaşantım ile ilgili ip uçları içeren bir fotoğraf çalışmam vardı [burada](http://www.meren.org/blog/2008/11/3-kasim-2008/)._ </span>
 
 <span style="color: #888888;">_** Bu deney ortamının ana materyalinden bahsettiğim şöyle bir [yazı](http://cekirdek.pardus.org.tr/~meren/blog/2007/09/13/278/) da yazmıştım zamanında. Ayrıca bu mevzu ile ilgili sorularınız varsa lütfen sormaktan çekinmeyin._</span>

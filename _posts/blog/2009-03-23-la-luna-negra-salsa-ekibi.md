@@ -30,33 +30,15 @@ Fakat bu demek değildi ki kendi tarzımı ve fotoğrafa olan yaklaşımımı ta
 
 Aşağıdaki hanım kızımız "_hiç fotojenik bir insan değilim, bu yüzden pek bir şey beklemiyorum_" tadında bir şeyler söyledi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/la-luna-negra-salsa-ekibi-01.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/la-luna-negra-salsa-ekibi-01.jpg)
 
 Bu hanım kızımız "_yoldan geldim, korkunç görünüyorum.. zaten az önce içerideyken Micheal iğrenç göründüğümü söyledi_" dedi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/la-luna-negra-salsa-ekibi-02.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/la-luna-negra-salsa-ekibi-02.jpg)
 
 Bu hanım kızımız "_her fotoğrafta ürkek bir geyik gibi saçma bir ifade ile çıkıyorum, bir tane bile beğendiğim fotoğrafım yok_" dedi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/la-luna-negra-salsa-ekibi-10.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/la-luna-negra-salsa-ekibi-10.jpg)
 
 Yani bu kadar güzel olup da bu kadar güvensiz olmak ile nasıl başa çıkılır bilemiyorum. Her birinin ağzına nazikçe bir iki tane çarpasım geldi açıkçası. Fotoğraf çekerken bir de onları sakinleştirmek, rahatlatmak gerekiyormuş, bunu anladım. Çekim sırasında ve sonrasında beğendiklerimin bir çoğu poz değil, doğal olan fotoğraflar.
 

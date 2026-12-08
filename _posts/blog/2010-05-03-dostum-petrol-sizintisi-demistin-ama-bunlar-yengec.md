@@ -24,13 +24,7 @@ Geçtiğimiz Cuma günü, Meksika Körfezi'nde meydana gelen bir kaza neticesind
 
 Bu yolculuğa, birkaç aydır birlikte mikrop toplulukları ekolojisi çalıştığım dünya tatlısı Mike Ferris kişisi ile çıkacak olmak da ayrıca keyifli idi benim için. Mike aşağıdaki gibi geldi, her şey hazır idi:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-22.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-22.jpg)
 
 Planımız Louisiana eyaletinin en Güney noktası olan, [dört tarafı bataklıklar ve sularla çevrili](http://tinyurl.com/2b37t75) ve ismini komik birilerinin seçtiği aşikâr olan Venice şehrine gitmek, yolun bittiği yerde ise kanolara atlayıp Mississippi Nehri'nin kaybolup yerini tatlı su ile tuzlu suların birbirine karıştığı bataklıklara bıraktığı kıyı şeridinde dolaşıp durumu gözlemlemek idi.
 
@@ -38,13 +32,7 @@ Fakat Venice'e vardığımızda bir gün evvel hava raporunda bahsedilen çok ş
 
 Gitmek belki çok sorun olmayacaktı, fakat dönüşte hem akıntıya hem de rüzgâra karşı kürek çekmek durumunda kalacaktık. Bunun bizi ne kadar zorlayacağını görmek için kanoları suya indirip şöyle bir tur attık (ben o sırada anladım ki rüzgarı arkaya almak da öyle keyifli bir şey değilmiş (çünkü meğer kanonun bisiklet gibi direksiyonu ve freni yokmuş ve "_müsait bir yerde kaptan, tşk_" deyince durmuyormuş bu meret)).
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-30.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-30.jpg)
 
 Rüzgâr ve akıntıya karşı kürek çektiğimiz anlarının hatırı sayılır bir kısmında ilerlemek şöyle dursun, bulunduğumuz yeri bile korumak için muazzam enerji harcamamız gerektiğini görünce bu rüzgârda kano ile dolaşma fikrinin pek de sağlıklı bir fikir olmadığı konusunda üzülerek uzlaştık (esmediği bir an yakalayıp aceleyle su geçirmez çantamdan fotoğraf makinesini çıkarıp yukarıdaki fotoğrafı çekebildim sadece kano üzerinde iken, onda bile fotoğraftaki geminin ağının nasıl gerildiğini görebilirsiniz).
 
@@ -52,25 +40,13 @@ Bu aksilik yüzünden petrol sızıntısına dair fotoğraf ihtiyacınızı [şu
 
 Bu arada yukarıdaki seçkide yer alan 21 numaralı fotoğrafa ve dün çektiğim aşağıdaki fotoğrafa bakarsanız rüzgarın şiddeti yüzünden suların ne kadar yükseldiğini de görebilirsiniz (rüzgâr şiddetli estiğinde körfezde büyük bir basınç yaratıyor, sular da bataklıklara kaçıyorlar (kaçıyorlar ama saklanamıyorlar, bakınca kendilerini görüyoruz (hehe (_oralara kadar git, fotoğrafları çekeme, ondan sonra bunlarla yırtmaya çalış ... yek yeeee_)))):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-18.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-18.jpg)
 
 "_Tüh, rüzgâr bizi mahvetti_" filan diye düşünüp halimize üzülürken bataklık kenarında enteresan bir hareketlilik olduğunu fark ettim. Minik minik karaltılardan oluşan koca bir ordu bir yerden bir yere gidiyordu sanki. "[Makkuro kurosuke!](http://www.google.com/images?q=makkuro+kurosuke)" diye bağırıp üzerlerine doğru koşmam bir oldu, fakat yanlarına vardığımda bunların makkuro kurosuke değil bildiğimiz yengeç olduğunu gördüm (önceki cümlede okuyunca "_makkuro ne suke?_" dediğiniz şey Hayao Miyazaki'nin [Honai no Totoro](http://www.imdb.com/title/tt0096283/)'sundan (halâ izlemediyseniz belki izlersiniz diye bunların hepsi)).
 
 Yanlarına gidince gördüm ki bu yengeç arkadaşlarımız simetriden nasibini almamış, son derece sevimli yaratıklarmış:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-21.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-21.jpg)
 
 Daha sonradan araştırınca bunların _[Uca pugilator](http://en.wikipedia.org/wiki/Uca_pugilator)_ türü yengeçler olduğuna kanaât getirdim. Kendileri Kuzey Amerika'nın Doğu kıyıları ve Meksika Körfezi kıyılarında yaşayan yengeç hayvanlarıymış.
 
@@ -80,13 +56,7 @@ Kendilerinin neden son derece muntazam bir şekilde ve sabit bir hız ile aynı 
 
 "_Neden hepsi aynı yöne doğru hareket ediyorlardı acaba_" sorusunun yanıtını bulamamış olsam da kendileri ile ilgili enteresan bir iki şey öğrendim. Mesela hiç saldırgan değiller. Parmağını kıskacının arasına koysan dahi sıkıştırmıyor kıskacını (biraz saldırgan olsalardı o cibiliyetsiz ateş karıncalarının üzerine salardım bu orduyu, fakat bu mülayimlikle anca o soysuzlara yemek olurlar). Bu sakinlik, bu efendilik, bu anlayış koca doğada bir tek bende var sanırdım, meğer bir de bu yengeçlerde  varmış (gülücük buraya):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-20.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-20.jpg)
 
 Öğrendim ki dişilerin kıskaçları küçük ve aynı boy iken erkeklerin kıskaçlarının bir tanesi fazla gelişmiş oluyormuş. Kıskaç boyundaki bu anormal farklılık, temelinde dişilerin büyük kıskaçlı erkeklere hayır diyememelerinin neden olduğu bir [doğal seçilim](http://evrimianlamak.org/e/Evrim101:Doğal_seçilim) baskısının sonucu imiş (her türün dişileri bizim türümüzün dişileri gibi aklı başında ve şekilcilikten uzak değil gördüğünüz gibi, insan bayanları öpün de başınıza koyun).
 
@@ -118,13 +88,7 @@ Erkekler kimi zaman bir dişi uğruna kavgaya tutuşup büyük kıskaçlarını 
 
 Aşağıda kahvede eski bir dostu ile arasında geçen keyifsiz bir sohbetin verdiği can sıkıntısı ile eve dönmekte olan Serdar'ı görüyorsunuz:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-27.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/dostum-petrol-sizintisi-demistin-ama-bunlar-yengec-kano-27.jpg)
 
 Mississippi Nehri ve kolları üzerindeki kano maceralarım devam edecek (hatta petrol sızıntısı hadisesini belgelemek için bir sorti daha bile yapabilirim).
 

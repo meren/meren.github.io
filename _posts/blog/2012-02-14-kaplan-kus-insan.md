@@ -25,25 +25,13 @@ Sevgililer Günü için çok yoğun anarşistlikler planlayınca (detaylar [bur
 
 Geçenlerde araba aldım ben. Anlayacağınız, bunca yıldır finans sektörü ile hiçbir ilişkisi olmamış ben kişisi de sonunda bankaların ağına düştü. Acımız büyük. Kredi başvurusu yapmak benim için gerçekten çok üzücü bir deneyimdi. Bu acıyı aklıma estikçe oraya buraya giderek dindirmeye çalışıyorum. Çünkü gitme halinde olmanın heyecanı her tür üzüntüyü unutturacak türden bir şey.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-01.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-01.jpg)
 
 Cep yayınları dinleyerek (bu sefer özellikle [bu cep yayını](http://ttbook.org/)ndan dinledim) geçen bir yolculuğun ardından New Jersey'e vardık.
 
 New Jersey endüstriyel yaşantının çapaklarından uzak bir eyalet değil. Hatta ABD'nin en kirli havasına sahip eyaletlerinden birisi. Fakat nüfus yoğunluğunun çok düşük olduğu bölgeleri de var. Hatta gerçek New Jersey benim gözümde tam olarak aşağıdaki gibi bir yer:
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-03.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-03.jpg)
 
 New Jersey'e varmıştık varmasına, fakat saatler ilerledikçe hava hızla kamp yapmak için elverişsiz bir hal almaya başlamıştı. Üstüne gece için karla karışık yağmur, sabaha karşı da don beklendiğini öğrendiğimizde kamp olayı bizim için bir alternatif olmaktan çıktı.
 
@@ -59,13 +47,7 @@ Aram New Jersey'in kırsal kesimindeki küçük çiftliğinde karısı ve keçil
 
 Aşağıda bir cüce kralı gibi görünen kişi Aram'ın ta kendisi. Yanındaki de Jakob. Arkadaşı.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-04.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-04.jpg)
 
 Yukardaki fotoğrafa dair aklımda kalan iki ayrıntıdan ilki bilgisayarın sağ tarafında görünen kavonozun içindeki fırçalar. Aram onları sakallarından yapmış (heheh). Bir ara, ressam olan karısını nasıl o fırçaları kullanmaya ikna etmeye çalıştığını anlatıp gülüyordu. Diğer ayrıntı ise Jakob'un bilgisayara bakan yüzüne yerleşmiş olan, hafif gururlu, hafif hüzünlü "_vay anasını_" bakışı. Neye baktığını anlatayım, belki siz de öyle hissedersiniz:
 
@@ -77,92 +59,42 @@ Vardığımızda Jacob saatlerdir baktığı bu fotoğraflara bakmaya devam ediy
 
 Geceyi geçireceğim karavana doğru yürürken durup bir fotoğrafını çekmek istedim. Jacob bana arabalarını gösterirken Aram karavandaki ısıtıcıyı çalıştırmış, ışığı da gece vakti bir tatsızlık çıkmasın diye yanık bırakmıştı. Dolunay, yıldızlar filan ile beraber pek huzurlu görünüyordu her şey. Fakat hava o kadar soğuktu ki aşağıdaki titrek fotoğrafı öpüp başıma koydum.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-05.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-05.jpg)
 
 Çok yorgun olduğum için fazla inceleyemediğim bu minik karavana sabah kalkınca göz attım. Artık karavan olayının bağımlılık yaratma potansiyelini çok net bir şekilde görebiliyorum.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-06.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-06.jpg)
 
 Bu minicik arkadaşın içinde yatak, ocak, tuvalet, lavabo, gibi temel ihtiyaçların yanında kanepe, masa, elbise dolabı, çekmeceler filan gibi çok da zaruri olmayan ihtiyaçlara bile yer bulunmuştu.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-07.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-07.jpg)
 
 Uzun uzun 4 metreye 2.5 metrelik bu alandan daha fazlasına ihtiyacım olmamasına rağmen hayatımdaki kalabalık ve gereksiz yayıntı üzerine düşündüm.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-08.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-08.jpg)
 
 * * *
 
 Ertesi günün büyük bir kısmını Aram ile sohbet ederek geçirdim. Bir ara -onca felsefe, politika sohbeti arasında fani bir detay olarak- aklıma diş fırçamı getirmeyi unuttuğum geldi. En yakın marketin nerede olduğunu sordum. Aram salata yapıyordu. Soruyu duyunca bir şey demeden içeri gitti. Birkaç dakika sonra döndü ve elindeki geyik omurga kemiğini çat diye önme koydu. Üstüne de ismimin baş harflerini yazdığı bir diş fırçası yerleştirdi. Sonra arkasını dönüp salatasını yapmaya devam etti. Kazık kadar adamım, böyle durduk yerde "[burası benim evimmiş meğersem]({{ site.baseurl }}/images/kaplan-kus-insan-r1ybd.jpg)" şeysi yaşadım. Belki de evimdir gerçekten. Evinin neresi olduğunu bilen bir insan değilim.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-09.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-09.jpg)
 
 * * *
 
 Aynı gün yakınlardaki bir derenin yamacında yedim öğle yemeğimi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-10.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-10.jpg)
 
 Hava buz gibiydi.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-11.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-11.jpg)
 
 Ama yine de oturdum düşündüm yani.
 
-<table width="100%" border="0">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/kaplan-kus-insan-12.jpg" alt="" border="0" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/kaplan-kus-insan-12.jpg)
 
 > Tiger got to hunt, bird got to fly; Man got to sit and wonder 'why, why, why?' Tiger got to sleep, bird got to land; Man got to tell himself he understand.
-> 
+>
 > ("Kaplan avlanmak, kuş uçmak, insan ise oturup 'neden, neden, neden?' diye sorgulamak zorunda. Kaplan uyumak, kuş konmak, insan ise kendisine anladığını söylemek zorunda")
 
-<p style="text-align: right;">
-  — Cat's Cradle, Kurt Vonnegut.
-</p>
+— Cat's Cradle, Kurt Vonnegut.

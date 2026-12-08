@@ -19,12 +19,6 @@ categories:
 ---
 Artık yok size öyle uzun uzun cümleler.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/adams-street-between-hickory-and-birch-01-July-13.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/adams-street-between-hickory-and-birch-01-July-13.jpg)
 
 Kolleksiyonun tümünü görmek için fotoğrafın [buraya](http://meren.org/2009/07/adams-st-cemetery/) tıklayın. O kadar :/

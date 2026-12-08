@@ -31,223 +31,91 @@ Fakat boş durmaya niyetim yoktu. Belki o kör vicdanlarının gönül gözü a�
 
 Aşağıdaki fotoğraf evden yeni çıkmış halim. Ne kadar sinirli olduğumdan daha önemli bir şey daha var bu fotoğrafta: o da arkadaki cenaze arabası. Ben bu fotoğrafı çekerken arkadaki cenaze arabasının orada olmadığına yemin edebilirim. Bilmem mesajı alan tek kişi ben miyim...
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-02.jpg" alt="" title="01" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-02.jpg "01")
 
 Yol o kadar dardı ki yukarıdaki fotoğrafın solunda gördüğünüz park halindeki arabaya neredeyse çarpacak kadar yakından geçmiştim. Yoldan gitmenin çok tehlikeli olduğunu anlayınca kaldırıma çıkmaya karar verdim. Fakat bu da çare olmamıştı. Az ileride şu korkunç ağacı gördüm. Geçerken kafamı çarpabilir, hemen soldaki sivri şeyin üzerine düşebilirdim. Dış dünyadaki her şey bana karşıydı, dikkatli bakınca ortalık özenle hazırlanmış tuzaklar ile doluydu:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-03.jpg" alt="" title="02" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-03.jpg "02")
 
 Eğilerek, büyük bir dikkatle geçtim. Bir yandan bisiklet sürüp bir yandan fotoğraf çekmek ne zor işti. Beni bu hallere düşürenler utansındı.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-04.jpg" alt="" title="03" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-04.jpg "03")
 
 Ara yollarda bir kaç ağaçla daha karşılaşınca St. Charles üzerinden gideyim dedim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-05.jpg" alt="" title="04" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-05.jpg "04")
 
 Fakat insanlarda bisikletliye saygı yoktu. Bir anda yola atlayıveriyorlardı. Oysa güzelim arabamın içinde hem kalorilerim bana kalıyor hem de insanlardan mecburi bir saygı görüyordum. O saygıdan eser kalmamıştı:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-06.jpg" alt="" title="05" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-06.jpg "05")
 
 Saygı görmek benim için hayattaki en öncelikli şeylerden birisi olduğu için bu saygısızlığa daha fazla müsaade edemeyeceğimi anladım. Rotamı parka doğru çevirdim. Kendimi nasıl bir tehlikenin içine attığımdan henüz haberdar değildim. Yerlerin çamurlu olması bir kenara her yer sağlı sollu çok tehlikeli ağaçlar ve dalları ile doluydu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-07.jpg" alt="" title="06" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-07.jpg "06")
 
 Bir kaç ağaç dalı, bir iki su birikintisi ve çok büyük bir çakıl taşından kıl payı kurtulmuş bir şekilde ilerliyordum. Fakat tam "_galiba başarıyorum_" derken karşıma ilkinden çok çok daha tehlikeli bir ağaç çıktı. Kafamı vurup bisikletten düşmeme ramak kala keskin bir manevra ile bisikletin önünü kaldırarak dalın üzerinden geçmeyi başardım. Benim yerimde bir başkası olsa ne yapardı bilemiyorum :(
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-09.jpg" alt="" title="07" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-09.jpg "07")
 
 Daha fazla risk alamayacağımı anladığım için çareyi "_kendi enerjileri ile ilerleyen aptallar_" yoluna çıkmakta buldum. Burası araba yoluna benziyordu, fakat bir yarış parkuru gibi başladığı noktaya dönen bir daire idi aslında. Bu insanlar muhtemelen bir balığın akvaryumu turlaması gibi aslında bir yere gittiklerini filan sanıyorlar, fakat sadece daireler çiziyor olduklarını fark etmiyorlardı. Acıdım. Durup bir tanesine söyleyecek gibi oldum. Sonra vazgeçtim. Aptal insanlara hiç tahammülüm yoktu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-10.jpg" alt="" title="08" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-10.jpg "08")
 
 Sırf aptal olsalar neyseydi. Aptal oldukları kadar saygısızlardı da :(
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-11.jpg" alt="" title="09" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-11.jpg "09")
 
 Saygı konusundaki tutumumu artık biliyorsunuz. Bu yüzden çok ciddi bir risk alarak yolun karşısına geçmeme şaşırmamış olabilirsiniz. Fakat tüm yolculuğun belki de en tehlikeli anı bu karşıya geçiş idi. Fakat insan ölecekse onuru için ölmeliydi. Ben şahsen başardım. Fakat bisiklet sürmenin ne kadar riskli bir şey olduğunu anlayın artık diye tam geçerken bir fotoğraf çekmeyi ihmal etmedim. Şu arabalara dikkatle bakmanızı istiyorum, vızır vızır geçiyorlardı (hem de sadece bir bisikletliye karşı onlarcası gelmişti (ayrıca dikkatle bakarsanız bu araçların direksiyonlarında kimsenin olmadığını siz de görebilirsiniz)):
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-12.jpg" alt="" title="10" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-12.jpg "10")
 
 Karşıya geçmekle dertlerimin sona erdiğini sanıyorsanız aldanıyorsunuz. Nerede. Şimdi de etrafım üzerilerinde İspanyol yosunu denen bitkilerin sarktığı korkunç meşe ağaçları ile çevriliydi. Her zamankinden daha çok dikkat etmeliydim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-13.jpg" alt="" title="11" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-13.jpg "11")
 
 O sırada korktuğum başıma geldi ve İspanyol yosunlarından birisi boğazıma dolandı. Önce biraz karşı koydum. Fakat artık enerjim kalmamıştı, zaten yaşamın da pek bir anlamı yoktu. Tünelin sonundan beyaz bir ışık geliyordu. Ona doğru gitmek istiyordum, fakat ona bile enerjim yoktu. Tam her şey bitti derken Naruto gibi kendimi toparlamayı başardım ve fotoğraf makinem ile vura vura boğazıma dolanmış olan o işgalci İspanyol yosununa dersini verdim. Bir sonraki sefere bu kadar şanslı olabilir miyim, bilemiyorum... Arabayla giderken hiç böyle dertleri olmuyor insanın.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-14.jpg" alt="" title="12" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-14.jpg "12")
 
 Artık yol kenarından gitmem en doğrusu olacaktı. Fakat yol kenarından gitmenin de kendi riskleri vardı. Bisiklet üstünde insan iki dakika huzurlu hissedemiyordu. Çok hayati bir manevra esnasında sırf o anı belgelemek adına büyük bir risk alarak çektiğim aşağıdaki fotoğrafa bakmanızı istiyorum. Kırmızı pikapı görüyor musunuz? Korkmayın. İyiyim. Kıl payı ile kurtardım ve korkunç bir hızla yanımdan geçip gitti (emin değilim ama bana direksiyonunda kimse yokmuş gibi geldi)...
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-15.jpg" alt="" title="13" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-15.jpg "13")
 
 Tam o sırada hava açmaya başladı. Hep ya evde ya da laboratuvarımın korunaklı ortamında yaşadığım için cildimi güneşin korkunç ışınlarından korumalıydım. Çaresizce nereye saklanabileceğime bakınmaya başladım. Uzaktan aşağıdaki ağacı gördüm. Denize düşen yılana sarılırdı. Acele etmeliydim. Artık güç kalmamış olan bacaklarımla pedallara asıldım.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-17.jpg" alt="" title="14" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-17.jpg "14")
 
 Muhteşem bir zamanlama ile ağaca vardım. Yukarıdaki fotoğraf ile aşağıdaki fotoğrafın arasının 11 dakika olduğunu da söylemek isterim (nasıl bir yorgunluk, nasıl bir işkence siz hayal edin). Ağacın altına girdiğimde güneşin korkunç ışınları çoktan yeryüzüne ulaşmıştı. Ağaç onları tamamen durduramıyordu, fakat orada olmak hiç yoktan iyiydi.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-18.jpg" alt="" title="15" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-18.jpg "15")
 
 Bununla beraber ağacın altında bir katman haline gelmiş yapraklar kim bilir ne tür korkunçluklara ev sahipliği yapıyor, altında kim bilir neleri saklıyordu. Bu yüzden kendimi korumaya almak için ağacın bir dalına çıkıp orada saklanmaya karar verdim. Fakat tam içimden "_Güneş kaybolana kadar burada dinlenebilirim_" diye geçirirken bisikletimin devrildiğini duydum. Moralim çok bozulmuştu. Bu hem çok yorgun hem de çok moralsiz olan benim:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-19.jpg" alt="" title="16" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-19.jpg "16")
 
 Kalan yol sağlıklı bir insan için çok fazla bir şey sayılmazdı. Fakat yorgunluk ve Güneş katlanılır gibi değildi. Hayatın vücudumdan çekilmeye başladığını hissedebiliyordum. Hastanenin otoparkına girdiğim zaman "_medeniyet, nihayet_" dedim. O an bisikletten inip asfaltı öpesim geldi, fakat tekrar binecek güç bulamam diyerek bunu başka bir zamana erteledim. Enerji konusunda dikkatli davranmalıydım.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-20.jpg" alt="" title="17" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-20.jpg "17")
 
 Sevgili okurlar, yukarıdaki fotoğraf ile aşağıdaki fotoğrafın arası tam 17 dakika. Aşağıdaki yazının yukarıdaki fotoğrafta nerede olduğunu görebilirsiniz. Ne kadar yavaş ilerlediğimi ve ne kadar yorgun olduğumu hayal etmenizi istiyorum.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-21.jpg" alt="" title="18" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-21.jpg "18")
 
 Muazzam yorgunluğun sebebi ile yavaş yavaş transparan olmaya başladığımı, bu evrendeki varlığımın ne kadar ince ipliklerle hayata tutunduğunu görebiliyor musunuz:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-22.jpg" alt="" title="19" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-22.jpg "19")
 
 Laboratuvara sonunda varmıştım. Başta buna inanmakta güçlük çektiğimi itiraf etmeliyim (acaba halâ o ağaç dalında uzanıyor olabilir miydim?!). Yanılmadığımı çalışmaya başladığımda anladım. Çünkü kainat "_Meren bunca yolu bisikletle geldi, çok yorulmuş olabilir_" diyerek müsamaha göstermiyor, karşıma yüz türlü engel çıkarıyordu. [Necrotizing enterocolitis](http://en.wikipedia.org/wiki/Necrotizing_enterocolitis) monitörümden bana bakıyor, toplanan örnekler içerisindeki bakteriyel kompozisyonundan yola çıkarak neler döndüğünü anlayabilelim diye geliştirdiğim uygulamayı bitiremeyeyim istiyordu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-23.jpg" alt="" title="20" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-23.jpg "20")
 
 Uzun ve yorucu bir çalışmanın ardından dönüş yolu da engeller ve tehlikelerle doluydu. Bazılarınız buna inanmakta güçlük çekebilir ama yorgunluktan etrafımda olan bitenler ile bağlantımı yitirmiştim. O anlardan birisinde az ilerideki tramvayın son hızla bana doğru geldiğini bile fark etmemişim, düşünün:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-27.jpg" alt="" title="21" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-27.jpg "21")
 
 Yolcular çığlıklarıyla kendime geldiğimde her şey için çok geç olduğunu düşündüm. Fakat son anda gidonu sağa kırarak bu kaçınılmaz tehlikeyi kıl payı atlatmayı başardım. Aşağıda gidonu nasıl da son salisede sağa kırdığımı görebilirsiniz:
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-28.jpg" alt="" title="22" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/2010-yilinda-bisiklet-iskencesi-bisiklet-iskencesi-28.jpg "22")
 
 Evet. Daha sonra ilk hatırladığım ise evde olduğum...
 

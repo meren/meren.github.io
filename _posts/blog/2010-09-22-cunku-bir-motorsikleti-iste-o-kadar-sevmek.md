@@ -20,13 +20,7 @@ tags:
 ---
 Yanaklarından yaşlar süzülüyordu.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/cunku-bir-motorsikleti-iste-o-kadar-sevmek-vonnegut-800px.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/cunku-bir-motorsikleti-iste-o-kadar-sevmek-vonnegut-800px.jpg)
 
 "_Mücevherlerini, en sevdiği mobilayaları, hatta bir keresinde karne ile aldığı eti bile sattım –sırf kendime sigara alabilmek için_," dedi.
 
@@ -52,6 +46,4 @@ Yanaklarından yaşlar süzülüyordu.
 
 * * *
 
-<p style="text-align: right;">
-  <em><strong>Kurt Vonnegut</strong>'ın Mother Night isimli romanı, 21. bölümde bir yerler...</em>
-</p>
+_**Kurt Vonnegut**'ın Mother Night isimli romanı, 21. bölümde bir yerler..._

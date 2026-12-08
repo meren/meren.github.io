@@ -24,13 +24,7 @@ Fakat olmuştu işte bir kere. Annem de ilkokul matematik kitapları, oradan bur
 
 O zamanlar oturduğumuz muhitte Salim diye bir çocuk vardı. Ben ne zaman dışarı çıksam bu çocuktan sopa yerdim. Biraz da bu yüzden dışarı çıkmak benim için travmatik bir hal almıştı ve iyice ansiklopedilere filan gömülmüştüm (ansiklopedik bilgilerle dolup taşıyordum üzerinize afiyet, çok çok bilgili bir çocuktum, birçoğunu da hâlâ hatırlarım bak: Tunus bayrağı (özgün değil ama güzel), II. Murat (adaşım padişah (artık değil, çünkü cumhuriyet kurulmuş)), François Mitterrand (Fransız bir bey, Fransa'nın isim babası (ya da tam tersi, bir isim alma verme olayı var)), magma (dünyayı yumurta gibi ikiye kestikleri ilüstrasyonlarda yumurtanın sarısına denk gelen şey (çok sıcak)), proton (madde mi ne, ama çok küçük (küçük madde)), Tour de France (acı çeken yüz ifadeleri ile yokuş yukarı bisiklet süren taytlı abiler (yazık biraz)), ... daha gider bu böyle). Bir ara Salim'e çok kızdım, ama kızmıyorum artık. Muhtemelen evde babasından sopa yiyor, dışarı çıkınca da başkalarını dövüyordu. Kendisinin kişisel gelişimine attığı tokatlara öteki yanağımı çevirermek sureti ile bir nebze olsun katkıda bulunabildiysem, ne mutlu bana. Sonra oradan taşındık. Salim'i de bir daha görmedim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/cekirdek-sataraken-buyuyup-beton-sularken-kuculmek-up.jpg" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/cekirdek-sataraken-buyuyup-beton-sularken-kuculmek-up.jpg)
 
 * * *
 
@@ -66,13 +60,7 @@ O yıl pek para kazandığımı söyleyemem.
 
 * * *
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/cekirdek-sataraken-buyuyup-beton-sularken-kuculmek-down.jpg" border="0" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/cekirdek-sataraken-buyuyup-beton-sularken-kuculmek-down.jpg)
 
 Formspring'deki gelen kutumda bekleyen anonim bir soru "_mesleğini yaparkenki motivasyonun nedir? paranın mesela, yeri nedir?_" diyordu.
 

@@ -135,23 +135,11 @@ Bu olaylardan birkaç gün sonra Katrina Kasırgası'nın ardından zarar gören
 
 İlk mekâna gittiğimde gönüllüler öğle yemeği yiyorlardı. Biraz oyalandım onlarla, sohbet ettik. Neler döndüğünü biraz daha iyi anladım filan. Fotoğraflarını çektikten sonra GPS'e ikinci adresi girdim. İkinci ev daha bir derli toplu idi. Alçı/sıva noktasına gelmişti. Önceki ekipten aldığım cevapları da kullanarak oradaki ekibe zekice sorular sordum. Çünkü çok çakal bir insandım. İkinci evle de işim bittiğinde artık gecikiyordum. GPS'e aceleyle üçüncü evin adresini girdim. GPS en uygun rotayı önerdiği için şehrin hiç bilmediğim yerlerine götürebiliyor beni. O gün de öyle oldu. Bir de baktım ki çok acayip bir yerden Mississippi Nehri'ni geçmem için feribot iskelesine getirmiş beni. Öyle bir iskele olduğunu bile bilmiyordum. Yan tarafta da kocaman bir LPG rafinerisi var. Feribota bindikten sonra arabadan indim. Eve gidince Duygu'ya göstermek için rafinerinin bir fotoğrafını çekeceğim. Makinenin üzerine [24-70mm f/2.8](http://meren.org/blog/2010/01/nikon-24-70mm-f2-8-lens/) lensim var. En narin, başına bir iş gelme olasılığı en yüksek lensim. Makineyi doğrultup basıverdim deklanşöre.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/orta-siddetli-sacmaliklar-anonymous-merenin-cilesi-01.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/orta-siddetli-sacmaliklar-anonymous-merenin-cilesi-01.jpg)
 
 Fotoğrafa bakar bakmaz köşelerdeki karaltıları görüp irkildim. Vizörden bir daha baktım, gerçekten oradalar. Sanki fotoğraflarda da, vizörde de gördüğüm bu karaltılar bir fotoğraf daha çekersem gidecekmiş gibi son derece naif bir şekilde bir fotoğraf daha çektim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img src="{{ site.baseurl }}/images/orta-siddetli-sacmaliklar-anonymous-merenin-cilesi-02.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/orta-siddetli-sacmaliklar-anonymous-merenin-cilesi-02.jpg)
 
 Haliyle karaltıların bir yere gittiği yoktu (o kadar pozitivist bir insanımdır ki gitselerdi daha çok üzülebilirdim, o ayrı).
 

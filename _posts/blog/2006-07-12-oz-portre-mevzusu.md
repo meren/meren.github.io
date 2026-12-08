@@ -28,20 +28,16 @@ Bu gün kendimi ikinci kez kendimin fotoğrafını çekmek için fotoğraf için
 
 İlki 2003 yılında idi, Çanakkale'de, ikincisi de 2006 yılında New Orleans'ta:
 
-<p align="center">
-  <a href="{{ site.baseurl }}/images/oz-portre-mevzusu-1-Self_Portrait_by_evreniz-781626.jpg"><img  src="{{ site.baseurl }}/images/oz-portre-mevzusu-1-Self_Portrait_by_evreniz-775948.jpg" border="0" alt="" /></a>
-</p>
+[![]({{ site.baseurl }}/images/oz-portre-mevzusu-1-Self_Portrait_by_evreniz-775948.jpg)](<{{ site.baseurl }}/images/oz-portre-mevzusu-1-Self_Portrait_by_evreniz-781626.jpg>)
 
-<p align="center">
-  <a href="{{ site.baseurl }}/images/oz-portre-mevzusu-1-Self-Portrait-New-Orleans-744185.jpg"><img src="{{ site.baseurl }}/images/oz-portre-mevzusu-1-Self-Portrait-New-Orleans-738618.jpg" border="0" alt="" /></a>
-</p>
+[![]({{ site.baseurl }}/images/oz-portre-mevzusu-1-Self-Portrait-New-Orleans-738618.jpg)](<{{ site.baseurl }}/images/oz-portre-mevzusu-1-Self-Portrait-New-Orleans-744185.jpg>)
 
 Bu arada aklıma geldi, [Mehtap Baki](http://www.fotokritik.com/profil.php?id=30641&pid=hepsi), ismi "Otoportre" olan yukardaki ilk fotoğrafım için şunları yazmıştı:
 
 > Kendini vizörün arkasına saklamayan, kendinden ne çıkacak acaba diye merakla yansımasına bakan bir adam görüyorum ben burada... Ama dediğim gibi vizörün arkasına saklamadığı için, kendine içerden değil de dışarıdan bakıyor, yani özportreden çok "otoportre"...
-> 
+>
 > Kapalı pencerenin üstündeki yüzün arkasındaki karanlık, yandaki açık pencereden sızıyor, dışı mavi-kırmızı, içi siyah... Öndeki halatlarla, çizgilerin belli bir düzende dağılamaması -paralellik olamaması, üçgenler oluşmaması- bize bir karmaşayı haber veriyor gibi... Ama sade bir karmaşa...
-> 
+>
 > Fazla mı anlam yüklemeye çalıştım bilmiyorum, ama fotorafçıların kendilerinden çok şey verdikleri "portre"lerine bakmayı onlara dair ipuçları bulmayı seviyorum... Fotoğrafçı diye geçinen herkesi fotoğrafçı sayarsak, her içinde sureti görünen kareyi "kendi"leri sanıyorlar...
 
 Bence de öz portre tamamen sureti fotoğraflamak değil, hatta belki de bununla hiç ilgisi yok. Önemli olan bunu yapmanın milyonlarca yolundan hangisinin tercih edildiği. Bunun arkasındaki nedenleri sorgulayarak insan kendisini çok enteresan bir yerde bulabiliyor.

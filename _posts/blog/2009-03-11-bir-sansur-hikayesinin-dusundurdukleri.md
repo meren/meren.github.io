@@ -18,13 +18,7 @@ categories:
 
 Bilmiyorsanız gidip [Türkçe Vikipedi'den öğren](http://tr.wikipedia.org/wiki/6-7_Eyl%C3%BCl_Olaylar%C4%B1)ebilirsiniz. Fakat İngilizce biliyorsanız muhakkak [İngilizce Vikipedi'den oku](http://en.wikipedia.org/wiki/Istanbul_Pogrom)manızı tavsiye ederim.
 
-<table border="0" width="100%">
-  <tr>
-    <td align="center">
-      <img title="6-7 Eylül Olayları'nda yağmalanan bir kilise" src="{{ site.baseurl }}/images/bir-sansur-hikayesinin-dusundurdukleri-Athenagoras.jpg" alt="" />
-    </td>
-  </tr>
-</table>
+![]({{ site.baseurl }}/images/bir-sansur-hikayesinin-dusundurdukleri-Athenagoras.jpg "6-7 Eylül Olayları'nda yağmalanan bir kilise")
 
 Peki içinde bulunduğumuz Mart ayı itibarı ile bir sonraki ve bir önceki Eylül aylarından 6'şar ay uzakta iken bu mevzunun bu günlükte ne işi var?
 
@@ -45,7 +39,7 @@ Kendilerine bu yazıda her ne kadar tüzel bir kişilik olarak yer veriyor olsam
 Fotoritim Dergisi'nin Koray'ın yorumunu yayınlamama gerekçesi ise şu (bu Koray'ın "_neden yayınlanmadı yorumum_" sorusu üzerine verilen yanıt, nezaket gösterip o sormadan haber verdiklerini düşünmenizi istemiyorum bu noktada):
 
 > _Aşağıda yer alan yorumunuz; "suçlama içermesi", "polemik yaratıcı olması" ve "hukuksal neticeler doğurması" sebepleri ile yayınlanmamıştır._
-> 
+>
 > (...)
 
 Bu kadar _izafi_ kavramları bu kadar _cahilce_ kullanmak için sıkı bir tahsil gerekiyor olmalı.

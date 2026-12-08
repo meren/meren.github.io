@@ -19,9 +19,7 @@ categories:
   - Düşünce / Yorum
   - Leziz Bağlantı İçerebilir
 ---
-<div class="tag_list">
-  Fotoğrafı tanımlama konusunda uzun süredir sıkıntılar yaşıyorum. Bu sıkıntıları(mı)n özünde, fotoğraf ve onun kapsadığı değerler için üretilebilecek tanımlar arasında en doğru olanının hangisi olduğunu bulma zorundalığı hissinden ziyade, benim kendi içimde eksikliğini hissettiğim şeyin ne olduğunu bulma arzusu ve sıkıntısı yatıyor aslında. Sanırım.
-</div>
+Fotoğrafı tanımlama konusunda uzun süredir sıkıntılar yaşıyorum. Bu sıkıntıları(mı)n özünde, fotoğraf ve onun kapsadığı değerler için üretilebilecek tanımlar arasında en doğru olanının hangisi olduğunu bulma zorundalığı hissinden ziyade, benim kendi içimde eksikliğini hissettiğim şeyin ne olduğunu bulma arzusu ve sıkıntısı yatıyor aslında. Sanırım.
 
 Bu bir nevi ortaokulda kendimize sorduğumuz "Bu hayat ile ne yapacağım ben? Onu nereye, ne yapmak için harcayacağım?" sorusuna benziyor. Bunlara ortaokulda da net yanıtlar verememiş bir mühendisin bir hobi olarak kalması gereken bir mevzu ile ilgili benzer bir tuzağa düşmüş olması gerçeği, arada bir "hayat sürprizlerle dolu değil" diyen ben ile bir tokat samimiyetinde buluşmuştur. Her neyse.
 
@@ -42,7 +40,7 @@ Yeniden araştırdım, yeniden okudum. Düşüncelerim bir form kazanmaya başla
 Henri Cartier-Bresson şöyle diyordu yaklaşık 50 yıl önce yazdığı kitapta:
 
 > **Bana göre** fotoğraf, bir olayın anlamının ona kazandırdığı ifadenin ortaya çıkardığı eşsiz formların bir organizasyonuna, saniyenin kesirleri arasında yapılan eşzamanlı bir tanıklıktır.
-> 
+>
 > İnanıyorum ki yaşamak eyleminin doğası yüzünden, birisinin yaptığı keşif çevresindeki dünyayı keşfi ile uyum içerisinde gerçekleşir, ki bu (çevresindeki dünya ile ilgili görüşeri) hem çevresindeki dünya ile ilgili keşiflerini (dışardaki dünyayı görme şeklimizi, içimizdeki dünyayı) hem de keşif ettiği dünyanın kendisini (dışardaki, gerçek dünyayı) etkileyebilir; bizim içimizdeki ve bizim dışımızdaki bu iki dünya arasında bir denge tutturulmalıdır. Bu çift taraflı ve devamlı sürecin bir sonucu olarak bu iki dünya tek bir forma dönüşür: işte bizim iletmemiz gereken dünya da budur.
 
 Evet. Bence de böyle bir dengenin var olduğunu bilmek gerekli, benim de tam olarak canımı sıkan şey tam da bu idi işte. Ben bu yüzden [Andrzej Dragan](http://andrzejdragan.com/) gibi bir fotoğrafçı olmayacağım. Mesela yine bu yüzden [Mehmet Turgut](http://mehmetturgut.com/)'un çektiği fotoğraflar bana bir şey ifade etmiyor. Ve yine bu yüzden [Elliott Erwitt](http://www.elliotterwitt.com/entry.html)'in hastasıyım ve eski fotoğraflarımın %95'ini çöpe atoyorum.
