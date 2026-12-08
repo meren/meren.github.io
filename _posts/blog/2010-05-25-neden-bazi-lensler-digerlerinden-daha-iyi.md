@@ -149,7 +149,7 @@ Diğeri de enine kromatik bozukluk ("_leteral chromatic aberration_"). Bu bazı 
 
 ![]({{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-08_lateral_chromatic_aberration.jpg)
 
-Kromatik bozukluklar karşımıza [şu](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-800px-Purple_fringing.jpg>) ya da [şu](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-Chromatic_aberration_%28comparison%29.jpg>) ya da özellikle [şunun](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-800px-Chromatic_aberration_1_14_2009.jpg>) gibi renk ayrımı problemleri çıkarıyorlar. Ayrıca YouTube'de kromatik bozukluğun nasıl gerçekleştiğini gösteren harika bir diğer video buldum: <http://www.youtube.com/watch?v=yOR4WHgRfvI>. Bu videoda da görebileceğiniz gibi kromatik bozukluk da diğer bir çok bozukluk gibi diyaframın açık olduğu durumlarda daha etkili oluyor.
+Kromatik bozukluklar karşımıza [şu](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-800px-Purple_fringing.jpg>) ya da [şu](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-Chromatic_aberration_comparison.jpg>) ya da özellikle [şunun](<{{ site.baseurl }}/images/neden-bazi-lensler-digerlerinden-daha-iyi-800px-Chromatic_aberration_1_14_2009.jpg>) gibi renk ayrımı problemleri çıkarıyorlar. Ayrıca YouTube'de kromatik bozukluğun nasıl gerçekleştiğini gösteren harika bir diğer video buldum: <http://www.youtube.com/watch?v=yOR4WHgRfvI>. Bu videoda da görebileceğiniz gibi kromatik bozukluk da diğer bir çok bozukluk gibi diyaframın açık olduğu durumlarda daha etkili oluyor.
 
 * * *
 

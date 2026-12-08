@@ -23,8 +23,6 @@ Geçtiğimiz aylardan birisinde New Orleans'ta henüz kurulma aşamasında olan 
 
 _Sonradan eklenen not: Bu arada aşağıdaki paragrafı görmezden gelebilirsiniz (sayfaya akın akın yabancı ziyaretçi geliyor, onlar için küçük bir açıklama bu)._
 
-> ![](http://meren.org/english.gif)
->
 > My dear visitor who doesn't know any Turkish: I know you have no idea about what's going on here. You just clicked that link on one of your friends' Facebook profile and ended up here. But it's OK. You don't need to know Turkish in order to appreciate the images, so please take a look. Maybe after that you'd like to go visit my [home page](http://meren.org) (which would make much more sense to you ;)).
 
 Model ajansının sahibi beni Jamie'nin fotoğrafları vasıtası ile bulmuş. Hani şu güzelliğini belgelemek uğrunda [kamyonetin altında can vereyazdığım model](http://meren.org/blog/2009/12/trafik-kazasi-gecirip-modellerle-calismak/) olan Jamie (neyse ki beni bulan adamlar Türkçe bilmiyorlar (hoş [şöyle](http://www.lowepro.com/community/unbelievable-stories/your-bag-saved-my-life) bir şey de var ya, neyse)).

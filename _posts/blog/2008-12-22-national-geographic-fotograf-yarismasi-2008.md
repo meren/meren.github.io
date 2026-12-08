@@ -41,7 +41,7 @@ Bu arada Katrina Kasırgası'nı dünyanın belleğine fotoğrafları ile kazıy
 
 "Doğa" kategorisinin birincisi ise aşağıdaki fotoğrafı ile Kanada'dan Wendy Erlendson:
 
-![]({{ site.baseurl }}/images/national-geographic-fotograf-yarismasi-2008-NG-2008-nature_winner-Untitled%28Cow%29-Wendy_Erlendson.jpg)
+![]({{ site.baseurl }}/images/national-geographic-fotograf-yarismasi-2008-NG-2008-nature_winner-Untitled-Cow-Wendy_Erlendson.jpg)
 _"Untitled" © Wendy Erlendson_
 
 İneklerden korkan ve bu fotoğrafı da bir çitin arkasından çeken sayın Wendy hanımablamız, birincilik getiren fotoğrafı için şunları işitiyor:

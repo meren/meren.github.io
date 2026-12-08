@@ -19,7 +19,7 @@ Geçenlerde Kanada'da merkezli [Geez Magazine](http://www.geezmagazine.org/) isi
 
 Şans, aynı fotoğraf [Lübnan ile Dayanışma Sergisi](http://www.meren.org/blog/2006/09/lubnan-ile-dayanisma-sergisi/)'nde de yer almıştı:
 
-![]({{ site.baseurl }}/images/geez-magazine-07-Dreams-and-Cookies-II.jpg "Dreams and Cookies II")
+![]({{ site.baseurl }}/images/lubnan-ile-dayanisma-sergisi-hayaller-ve-kurabiyeler-792458.jpg "Dreams and Cookies II")
 
 Bu tip çalışmalarda yer almayı çok seviyor olduğum için hiç düşünmeden "tabi" dedim. "Topluma sanat yoluyla ulaşmak ve anlatmak" amacı güden hiç bir girişimden para filan beklemiyorum zaten, eğer bir katkım oluyorsa ne mutlu bana. Fakat kendilerinden eğer mümkün olursa derginin üç sayısını göndermelerini rica ettim. Bu gün eve döndüğümde dergileri posta kutumda beni beklerlerken buldum.
 

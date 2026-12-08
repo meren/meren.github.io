@@ -25,7 +25,7 @@ Bir çoğunuzun duyduğunu tahmin ettiğim bir şey daha var bu sıralar gündem
 
 Ayrıca yine Meren kulunuz, bu günlüğün sahibi olan ve bu satırları yazan şahıs, [Fotokritik](http://www.fotokritik.com)'te Erdal Kınacı'dan aşağıdaki fotoğrafı ile ilgili şunları duymuş olmanın haklı gururunu yaşıyor, sizinle de paylaşmak istiyor:
 
-![]({{ site.baseurl }}/images/erdal-kinaci-10-Still-Angry.jpg)
+![]({{ site.baseurl }}/images/still-angry-81-Still_Angry_by_evreniz.jpg)
 
 > Merhaba;
 
