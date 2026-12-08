@@ -7,9 +7,19 @@ layout: default
   <ul class="post-list">
   {% for post in site.posts %}
     {% if post.categories contains "blogpost" %}
+      {% comment %} the post's first image, shown as a 400x400 center crop by CSS (no copies are made) {% endcomment %}
+      {% assign img_parts = post.content | split: '<img src="' %}
       <li>
-        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }} :: {{ post.categories | join: " / " }} </span>
-        <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+        <a class="post-thumb" href="{{ post.url | prepend: site.baseurl }}" aria-hidden="true" tabindex="-1">
+          {% if img_parts.size > 1 %}
+            {% assign thumb = img_parts[1] | split: '"' | first %}
+            <img src="{{ thumb }}" alt="" loading="lazy" decoding="async">
+          {% endif %}
+          <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+        </a>
+        <div class="post-summary">
+          <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+        </div>
       </li>
     {% endif %}
   {% endfor %}

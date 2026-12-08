@@ -13,7 +13,7 @@
         font-family: $base-font-family;
         font-size: $base-font-size;
         line-height: $base-line-height;
-        font-weight: 300;
+        font-weight: 400;
         color: $text-color;
         background-color: $background-color !important;
         -webkit-text-size-adjust: 100%;
@@ -86,15 +86,19 @@
 /* Block Quotes
  * ============================================== */
     blockquote {
-        color: #BBB;
-        border-left: 4px solid $brand-color;
-        padding-left: $spacing-unit / 2;
-        font-size: 17px;
-        letter-spacing: -1px;
+        margin: $spacing-unit 0;
+        padding: 2px 0 2px $spacing-unit * 0.8;
+        border-left: 3px solid #D5DEE3;
+        color: #5F6368;
         font-style: italic;
 
         > :last-child {
             margin-bottom: 0;
+        }
+
+        // emphasis inside italic text is set upright, so it still stands out
+        em {
+            font-style: normal;
         }
     }
 
