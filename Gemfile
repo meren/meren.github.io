@@ -12,3 +12,9 @@ gem 'jekyll-redirect-from'
 gem 'jekyll-gist'
 
 gem "jekyll", "~> 3.9"
+
+# no longer bundled with Ruby 3.4+, but needed by Jekyll 3.9
+gem "csv"
+gem "base64"
+gem "bigdecimal"
+gem "webrick"
