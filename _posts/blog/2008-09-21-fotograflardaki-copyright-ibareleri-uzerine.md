@@ -13,7 +13,7 @@ categories:
   - Düşünce / Yorum
   - Öğreten Adam Modu
 ---
-> &#8220;Ben fotoğrafçının, fotoğraflarını anlamsız copyright ibareleri ile kirletmeyenini severim&#8221;
+> "Ben fotoğrafçının, fotoğraflarını anlamsız copyright ibareleri ile kirletmeyenini severim"
 
 Şahsen ben bu eğilimi izleyiciye yapılan bir saygısızlık olarak addediyorum. Yapan bir çok kişinin olaya bu açıdan bakmadığını, fotoğraflarının kullanım haklarına dair bir kısıt olduğunu hatırlatmak üzere yaptıklarını biliyorum, fakat bu iyi niyet dahi işin saçmalığından ya da saygısızlığından bir şey eksiltmiyor bence.
 
@@ -27,10 +27,10 @@ categories:
 
 Bir şey çalıyor, Joe Pass ya da John Abercrombie ya da ne bileyim Jaco Pastorius filan olmadığı aşikar, fakat fena da değil gibi, dinliyorsunuz. Sonra bir ara birisi karga gibi sesi ile müziği bastırıp şöyle diyor:
 
-> &#8220;Bu arada bu parçayı ben yazdım. Adım Mehmet. Web sayfam da var&#8221;
+> "Bu arada bu parçayı ben yazdım. Adım Mehmet. Web sayfam da var"
 
 Sonra müzik devam ediyor..
 
-Bu Amerika&#8217;daki hava alanlarında tabi tutulduğunuz güvenlik önlemlerine benziyor. Kötü niyetlileri durdurmayan, olanın kendi halinde vatandaşa olduğu saçma prosedürler. Nitekim çalmaya, izinsiz kullanmaya niyetlenen kişinin o copyright satırını kaldırması hiç de zor değil.
+Bu Amerika'daki hava alanlarında tabi tutulduğunuz güvenlik önlemlerine benziyor. Kötü niyetlileri durdurmayan, olanın kendi halinde vatandaşa olduğu saçma prosedürler. Nitekim çalmaya, izinsiz kullanmaya niyetlenen kişinin o copyright satırını kaldırması hiç de zor değil.
 
-Güvenlikten ziyade &#8220;_fotoğrafımı birisi görür, beğenir, diğerlerini de görmek isterse elinde bir isim, bir adres olsun_&#8221; amacı güdüyor da olabilirsiniz. O zaman size şöyle bir şey söylemek isterim: eğer yeterince iyi işler çıkarıyorsanız insanlar sizi zaten bulur. Bulmuyorlarsa da bulmasınlar, büyüklük sizde kalsın.
+Güvenlikten ziyade "_fotoğrafımı birisi görür, beğenir, diğerlerini de görmek isterse elinde bir isim, bir adres olsun_" amacı güdüyor da olabilirsiniz. O zaman size şöyle bir şey söylemek isterim: eğer yeterince iyi işler çıkarıyorsanız insanlar sizi zaten bulur. Bulmuyorlarsa da bulmasınlar, büyüklük sizde kalsın.

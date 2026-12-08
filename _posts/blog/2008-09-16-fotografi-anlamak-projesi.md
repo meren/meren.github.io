@@ -1,6 +1,6 @@
 ---
 id: 118
-title: '&#8220;Fotoğrafı Anlamak&#8221;'
+title: '"Fotoğrafı Anlamak"'
 date: 2008-09-16T23:55:58+00:00
 author: A. Murat Eren
 layout: post
@@ -13,9 +13,9 @@ categories:
   - Leziz Bağlantı İçerebilir
   - Süper Olay
 ---
-&#8220;Fotoğrafı Anlamak&#8221; isimli bir projeye girişmiştim bir zaman evvel; öyle o sıralarda okuyup etkilendiğim şeyleri Türkçe olarak bir araya getireyim, başkaları da sebeplensin gayesi ile. Belgenin çok sahipsiz kaldığını fark ettim bu gün.
+"Fotoğrafı Anlamak" isimli bir projeye girişmiştim bir zaman evvel; öyle o sıralarda okuyup etkilendiğim şeyleri Türkçe olarak bir araya getireyim, başkaları da sebeplensin gayesi ile. Belgenin çok sahipsiz kaldığını fark ettim bu gün.
 
-Kendi kendime dedim ki, &#8220;_Üşenmeyip şunu görünür bir yere alayım. Arayan kolayca bulsun, aramayanın da gözüne çarpsın_&#8221; sonra da ekledim, &#8220;_Hem belki altındaki yorum kısmı yeni fikirlere ve/veya tartışmalara ev sahipliği yapar_&#8220;.
+Kendi kendime dedim ki, "_Üşenmeyip şunu görünür bir yere alayım. Arayan kolayca bulsun, aramayanın da gözüne çarpsın_" sonra da ekledim, "_Hem belki altındaki yorum kısmı yeni fikirlere ve/veya tartışmalara ev sahipliği yapar_".
 
 Sol taraftaki menüye bağlantısını ekledim. Beni oralara getirme diyen RSS takipçileri de [şuradan](http://www.meren.org/blog/fotografi-anlamak/) ulaşabilirler görmek istiyorlarsa.
 

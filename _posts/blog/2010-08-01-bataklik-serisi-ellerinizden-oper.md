@@ -21,7 +21,7 @@ tags:
   - new orleans
   - panorama
 ---
-Bir takım işlerin sonunu getirebiliyor olmak bence yaşlılık alameti. Eskiden her başladığımı &#8220;_sonra devam ederim_&#8221; diyerek yarım bırakır, dönüp de bir daha yüzüne bakmazdım. Bataklık serisini yarım bırakmadım, döndüm ve bitirdim.
+Bir takım işlerin sonunu getirebiliyor olmak bence yaşlılık alameti. Eskiden her başladığımı "_sonra devam ederim_" diyerek yarım bırakır, dönüp de bir daha yüzüne bakmazdım. Bataklık serisini yarım bırakmadım, döndüm ve bitirdim.
 
 Meraklısı için hikayesi ve başlangıcı [burada](http://meren.org/blog/2010/04/batakligin-gozune-bakip-hmm-demek/). Son gidişimde ayağıma toslayan Armadillo [burada](http://ff.im/nT7hB), bir ağaçtan öbür ağaca ağ germiş yüzsüz örümcekler [şurada](http://ff.im/nURu8), serinin tamamı ise aşağıda (büyük halleri için üstlerine tıklayabilir, sağ ve sol ok tuşları ile ilerleyebilirsiniz).
 

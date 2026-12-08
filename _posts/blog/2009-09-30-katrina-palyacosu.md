@@ -18,17 +18,17 @@ tags:
   - az ışık
   - d300
 ---
-Katrina Kasırgası sırasında, Pontchantrain Gölü kasırganın yarattığı basınç ile kabarıp şehre taşmış, insanların boğulmasına, tüm şehrin haftalar boyunca su altında kalmasına, telafisi mümkün olmayan zararlara neden olmuştu. Bunun sebebi ise bu tip baskınları durdurmak için yapılmış levee&#8217;lerin görevlerini yerine getirmemesi idi.
+Katrina Kasırgası sırasında, Pontchantrain Gölü kasırganın yarattığı basınç ile kabarıp şehre taşmış, insanların boğulmasına, tüm şehrin haftalar boyunca su altında kalmasına, telafisi mümkün olmayan zararlara neden olmuştu. Bunun sebebi ise bu tip baskınları durdurmak için yapılmış levee'lerin görevlerini yerine getirmemesi idi.
 
-Levee, bildiğiniz &#8220;su seti&#8221; demek. New Orleans -çok zeki insanlar tarafından- Mississippi Nehri ile Pontchartrain Gölü arasında kalan deniz seviyesinden daha alçaktaki [çanak şeklindeki bir bataklığın içine](http://tinyurl.com/yl99dqh) kurulduğundan, bu su setleri kasırgalar esnasında çok hayati bir önem taşıyor.
+Levee, bildiğiniz "su seti" demek. New Orleans -çok zeki insanlar tarafından- Mississippi Nehri ile Pontchartrain Gölü arasında kalan deniz seviyesinden daha alçaktaki [çanak şeklindeki bir bataklığın içine](http://tinyurl.com/yl99dqh) kurulduğundan, bu su setleri kasırgalar esnasında çok hayati bir önem taşıyor.
 
-Fakat nasıl ki Türkiye&#8217;de beklenen İstanbul depremi için dişe dokunur bir önlem alınmıyor, New Orleans&#8217;ın politikacaları da levee sistemini yıllarca boşlamışlar&#8230;
+Fakat nasıl ki Türkiye'de beklenen İstanbul depremi için dişe dokunur bir önlem alınmıyor, New Orleans'ın politikacaları da levee sistemini yıllarca boşlamışlar...
 
 Sonra da ne olduğunu biliyorsunuz, Katrina Kasırgarsı yüzünden her yeri su bastı ve ortalığın canına okundu. Her neyse.
 
-New Orleans&#8217;ta &#8220;[The Levee](http://www.nolevee.com/)&#8221; adında, politikacıların ve etraflarındaki insanların gerçek sorunlara dair ortaya koydukları umursamazlık ile dalga geçen aylık bir yayın var (hatta sloganları da &#8220;_we don&#8217;t hold anything back_&#8220;). Yayının Palyaço Katrina isimli bir de maskotları var (arada bir de ciddi tepkiler çekiyormuş yaptıkları bu benzetme) (dördüncü fotoğraftaki hatun kişi).
+New Orleans'ta "[The Levee](http://www.nolevee.com/)" adında, politikacıların ve etraflarındaki insanların gerçek sorunlara dair ortaya koydukları umursamazlık ile dalga geçen aylık bir yayın var (hatta sloganları da "_we don't hold anything back_"). Yayının Palyaço Katrina isimli bir de maskotları var (arada bir de ciddi tepkiler çekiyormuş yaptıkları bu benzetme) (dördüncü fotoğraftaki hatun kişi).
 
-Birkaç gün önce bir arkadaşım vasıtası ile bu ayki sayılarında yayınlamayı düşündükleri Palyaço Katrina ve onu bu günlere getiren diğer palyaçolar (şehrin yöneticileri ve önde gelen isimleri oluyor onlar da) ile ilgili bir yazının fotoğraflarını çekmekle ilgilenip ilgilenmeyeceğimi sormuşlardı, ben de &#8220;_elbette_&#8221; demiştim. Bu gün o çekimleri yaptık, fotoğrafları az önce kendilerine gönderdim, dergi de yarın baskıya giriyor.
+Birkaç gün önce bir arkadaşım vasıtası ile bu ayki sayılarında yayınlamayı düşündükleri Palyaço Katrina ve onu bu günlere getiren diğer palyaçolar (şehrin yöneticileri ve önde gelen isimleri oluyor onlar da) ile ilgili bir yazının fotoğraflarını çekmekle ilgilenip ilgilenmeyeceğimi sormuşlardı, ben de "_elbette_" demiştim. Bu gün o çekimleri yaptık, fotoğrafları az önce kendilerine gönderdim, dergi de yarın baskıya giriyor.
 
 Çok keyifli bir proje idi, hepimiz çok eğlendik. Hemen çekimlerden bir kaç fotoğrafı sizinle de paylaşayım istedim:
 

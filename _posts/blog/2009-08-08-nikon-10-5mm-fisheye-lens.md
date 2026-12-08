@@ -19,11 +19,11 @@ categories:
 tags:
   - 10mm f/2.8
 ---
-Sonunda dayanamayıp kendime Nikon&#8217;un DX (full-frame olmayan sensörlere sahip olan) fotoğraf makineleri için ürettiği mükemmel 10.5mm f/2.8 balıkgözü (fisheye) lensi aldım. Bir kaç yıl evvel Sigma 10-20mm lensi satın alırken aklımı en çok kurcalayan Nikon 10.5&#8217;e sonunda kavuşmuş olmaktan ötürü çok mutluyum (bu yüzden sizi ilerleyen günlerde fotoğraflara boğacağım).
+Sonunda dayanamayıp kendime Nikon'un DX (full-frame olmayan sensörlere sahip olan) fotoğraf makineleri için ürettiği mükemmel 10.5mm f/2.8 balıkgözü (fisheye) lensi aldım. Bir kaç yıl evvel Sigma 10-20mm lensi satın alırken aklımı en çok kurcalayan Nikon 10.5'e sonunda kavuşmuş olmaktan ötürü çok mutluyum (bu yüzden sizi ilerleyen günlerde fotoğraflara boğacağım).
 
 Hemen bu akşam çektiğim iki fotoğrafı buraya koyarak açılışı yapayım hatta.
 
-New Orleans&#8217;ın güzide salsa dansçılarından [Tümay](http://tumaytunur.com/blog/) az sonra büyük bir talihsizlik eseri kaybedeceğinden habersiz olduğu oyunu kazanmaya çalışıyor:
+New Orleans'ın güzide salsa dansçılarından [Tümay](http://tumaytunur.com/blog/) az sonra büyük bir talihsizlik eseri kaybedeceğinden habersiz olduğu oyunu kazanmaya çalışıyor:
 
 <table border="0" width="100%">
   <tr>
@@ -33,7 +33,7 @@ New Orleans&#8217;ın güzide salsa dansçılarından [Tümay](http://tumaytunur
   </tr>
 </table>
 
-[Düygü](http://biyolokum.com) başarılı bir vuruşun arefesinde konsantre olmakta (bu arada en sağ taraftaki hatun kişi de Amanda Davis, kendisi yeni ev arkadaşımız, bir kaç yılını Japonya&#8217;da geçirmiş, Japonca bilen, [Miyazaki](http://en.wikipedia.org/wiki/Hayao_Miyazaki) filan seven müthiş tatlı bir insandır):
+[Düygü](http://biyolokum.com) başarılı bir vuruşun arefesinde konsantre olmakta (bu arada en sağ taraftaki hatun kişi de Amanda Davis, kendisi yeni ev arkadaşımız, bir kaç yılını Japonya'da geçirmiş, Japonca bilen, [Miyazaki](http://en.wikipedia.org/wiki/Hayao_Miyazaki) filan seven müthiş tatlı bir insandır):
 
 <table border="0" width="100%">
   <tr>
@@ -57,11 +57,11 @@ Balıkgözü lens kullanmanın zor olduğunu, öyle her yiğidin harcı olmadı�
 
 Geniş açılı lensleri kullanırken kadrajı doğru şekilde tasarlamak ve oturtmak güç, hele balıkgözü olunca etraftaki her şey kadrajın içerisine giriyor ve bu karmaşa içerisinde aranan ahengi yakalamaya çalışmak daha ciddi bir konsantrasyon gerektiriyor. Yeterince deneyimi olmayan fotoğrafçılara en son tavsiye edeceğim lens budur herhalde.
 
-Yıllar önce birisinden birisini tercih etmek zorunda olduğum ve kara kara &#8220;_Sigma 10-20mm mi alsam yoksa Nikon 10.5mm balıkgözü mü_&#8221; diye düşünürken Sigma 10-20mm&#8217;de karar kılmış olmakla ne kadar doğru bir karar verdiğimi şimdi çok daha net görüyorum. Ayrıca bu gün ikisinden birisini tercih etmek zorunda kalsam yine Sigma&#8217;yı tercih ederdim.. Onunla yapılabilecek şeyler daha genişken bu lensin kullanım alanı nispeten sınırlı. Bir diğer deyişle Sigma 10-20mm benim için bir olmazsa olmaz iken Nikon 10.5 bir anlamda lüks&#8230;
+Yıllar önce birisinden birisini tercih etmek zorunda olduğum ve kara kara "_Sigma 10-20mm mi alsam yoksa Nikon 10.5mm balıkgözü mü_" diye düşünürken Sigma 10-20mm'de karar kılmış olmakla ne kadar doğru bir karar verdiğimi şimdi çok daha net görüyorum. Ayrıca bu gün ikisinden birisini tercih etmek zorunda kalsam yine Sigma'yı tercih ederdim.. Onunla yapılabilecek şeyler daha genişken bu lensin kullanım alanı nispeten sınırlı. Bir diğer deyişle Sigma 10-20mm benim için bir olmazsa olmaz iken Nikon 10.5 bir anlamda lüks...
 
 Her neyse.
 
-Bu gün bir şey acayip kafamı kurcaladı. Bu lenslerden birisi 10mm, diğeri ise 10.5mm, bunu biliyoruz. Ayrıca bunu da biliyoruz: bir lensin odak uzaklığı arttıkça gördüğü alan miktarı daralır. Dolayısıyla teorik olarak, Sigma&#8217;nın 10mm&#8217;de 10.5mm olan Nikon lensin gördüğünden daha geniş bir alanı görmesini beklemek gerekir.
+Bu gün bir şey acayip kafamı kurcaladı. Bu lenslerden birisi 10mm, diğeri ise 10.5mm, bunu biliyoruz. Ayrıca bunu da biliyoruz: bir lensin odak uzaklığı arttıkça gördüğü alan miktarı daralır. Dolayısıyla teorik olarak, Sigma'nın 10mm'de 10.5mm olan Nikon lensin gördüğünden daha geniş bir alanı görmesini beklemek gerekir.
 
 Koskoca internette aynı yerin Sigma 10-20 ile ve Nikon 10.5 ile çekilmiş fotoğrafını bulamadım, sinir oldum. Üşenmedim yanıma bir üçayak alıp evin önüne indim. Fotoğraf makinesinin yerini hiç değiştirmeden bir Sigma 10-20mm ile, bir de Nikon 10.5mm ile çekim yaptım.
 
@@ -95,7 +95,7 @@ Görüş açılarındaki muazzam fark ortada. Elbette görüş açısı deyince 
   </tr>
 </table>
 
-Lens ve içerisinde kullanılan optikler &#8220;dikdörtgen&#8221; olmadığı halde bizim açılarından bahsettiğimiz görüntünün daire ya da kare değil de dikdörtgen olmasının sebebi aslında doğrudan makinenin sensörünün -ya da kullanılan filmin- geometrisi ile ilgili. Dolayısıyla bir lensin görüş açısından bahsederken onun odak uzaklığı ile olduğu kadar o lensin takılı olduğu makinenin görüntü saklama işlevini yerine getiren medyasının boyutları ile de ilgilenmemiz gerekiyor. Hatta biraz düşününce görüş açısı ile odak uzaklığı arasında &#8220;ters&#8221;, sensör/film boyutu ile &#8220;doğru&#8221; bir orantı olduğu sonucuna varmak da mümkün.
+Lens ve içerisinde kullanılan optikler "dikdörtgen" olmadığı halde bizim açılarından bahsettiğimiz görüntünün daire ya da kare değil de dikdörtgen olmasının sebebi aslında doğrudan makinenin sensörünün -ya da kullanılan filmin- geometrisi ile ilgili. Dolayısıyla bir lensin görüş açısından bahsederken onun odak uzaklığı ile olduğu kadar o lensin takılı olduğu makinenin görüntü saklama işlevini yerine getiren medyasının boyutları ile de ilgilenmemiz gerekiyor. Hatta biraz düşününce görüş açısı ile odak uzaklığı arasında "ters", sensör/film boyutu ile "doğru" bir orantı olduğu sonucuna varmak da mümkün.
 
 Yukarıdaki şekle bir daha şöyle alıcı gözle bakacak olursanız (sensör boyutunu ve lensin odak uzaklığını bildiğimiz durumlarda) herhangi bir lensin bize sağlayacağı görüş açısını bulmanın aslında çok basit bir trigonometri problemi olduğunu görebilirsiniz. Hatta formülü de şöyle olur (lensin odak uzaklığı _f_, seçtiğimiz sensör uzunluğu _d_ ise):
 
@@ -127,7 +127,7 @@ Bu durumda uzun kenar (_x_) ve kısa kenar (_y_) uzunluğunu bildiğimiz bir sen
   </tr>
 </table>
 
-Benim [D300](http://meren.org/blog/2008/12/nikon-d300/)&#8216;üm üzerindeki sensörün kısa kenarı 15.8mm, uzun kenarı ise 23.6mm. Bu durumda Sigma 10-20mm lensimin odak uzaklığı 10mm&#8217;de iken bana sağlayacağı diagonal görüş açısı şu şekilde bulunabilir:
+Benim [D300](http://meren.org/blog/2008/12/nikon-d300/)'üm üzerindeki sensörün kısa kenarı 15.8mm, uzun kenarı ise 23.6mm. Bu durumda Sigma 10-20mm lensimin odak uzaklığı 10mm'de iken bana sağlayacağı diagonal görüş açısı şu şekilde bulunabilir:
 
 <table border="0" width="100%">
   <tr>
@@ -141,9 +141,9 @@ Bu hesabın da sonucu 109.6 derece çıkıyor.
 
 Odak uzaklığının 10.5mm olduğu koşulda ise bu hesabın sonucu 107 derece çıkıyor (yani görüş açısı azıcık da olsa daralıyor).
 
-Fakat Nikon sitesinde 10.5mm&#8217;lik balıkgözü lensinin diagonal görüş açısının 180 derece olduğu ile övünüyor, 107 nerede 180 nerede (yalan da söylemiyorlar, gerçekten öyle).
+Fakat Nikon sitesinde 10.5mm'lik balıkgözü lensinin diagonal görüş açısının 180 derece olduğu ile övünüyor, 107 nerede 180 nerede (yalan da söylemiyorlar, gerçekten öyle).
 
-Zira yukarıda lise fiziğinden optik, lise matematiğinden de trigonometri ile yapılabilecek basit hesaplar ancak düz projeksiyon oluşturan, yani görüntüyü eğip bükmeyen lensler için geçerli olabilir. Bütün gün &#8220;_nasıl olur da Nikon 10.5mm odak uzaklığı ile Sigma&#8217;nın 10mm odak uzaklığına sahip lensinden daha geniş bir alanı görebilir_&#8221; diye sorup durdum. Duymam gereken şey şuymuş: &#8220;_Meren, Sigma lens rectilinear (düz çizgilerle, diktörtgensel) görüntü oluştururken Nikon lens hemispherical (eğri, küresel) görüntü oluşturuyor, bak biraz düşün bunun üzerine rahatlayacaksın_&#8220;.
+Zira yukarıda lise fiziğinden optik, lise matematiğinden de trigonometri ile yapılabilecek basit hesaplar ancak düz projeksiyon oluşturan, yani görüntüyü eğip bükmeyen lensler için geçerli olabilir. Bütün gün "_nasıl olur da Nikon 10.5mm odak uzaklığı ile Sigma'nın 10mm odak uzaklığına sahip lensinden daha geniş bir alanı görebilir_" diye sorup durdum. Duymam gereken şey şuymuş: "_Meren, Sigma lens rectilinear (düz çizgilerle, diktörtgensel) görüntü oluştururken Nikon lens hemispherical (eğri, küresel) görüntü oluşturuyor, bak biraz düşün bunun üzerine rahatlayacaksın_".
 
 ..
 

@@ -33,11 +33,9 @@ Giyimime pek önem verdiğimi söyleyemem. Zaten giysi ile aramda çok nadiren d
   </tr>
 </table>
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
-Rhode Island&#8217;[da](http://meren.org/blog/2010/10/rhode-island-providence-sonbahar-vesaire/) olduğum günlerden birisinde araba kiralayıp Massachusetts eyaletindeki [Cape Cod](http://tinyurl.com/32p3mjf)&#8216;a doğru gitmiştik. Yolda kaybolduk. En sonunda bir yerden okyanusa çıktık. Güneş batıyordu. Kum tepeleri, okyanus, rüzgar. Eternal Sunshine of the Spottless Mind isimli filmi bilirsiniz belki. Montauk&#8217;ı da hatırlarsınız o zaman. İşte o hesap. Bunu da yaşadım işte. Bir zaman. Ve fotoğrafını çektim. Vesaire.
+Rhode Island'[da](http://meren.org/blog/2010/10/rhode-island-providence-sonbahar-vesaire/) olduğum günlerden birisinde araba kiralayıp Massachusetts eyaletindeki [Cape Cod](http://tinyurl.com/32p3mjf)'a doğru gitmiştik. Yolda kaybolduk. En sonunda bir yerden okyanusa çıktık. Güneş batıyordu. Kum tepeleri, okyanus, rüzgar. Eternal Sunshine of the Spottless Mind isimli filmi bilirsiniz belki. Montauk'ı da hatırlarsınız o zaman. İşte o hesap. Bunu da yaşadım işte. Bir zaman. Ve fotoğrafını çektim. Vesaire.
 
 <table border="0" width="100%">
   <tr>
@@ -47,11 +45,9 @@ Rhode Island&#8217;[da](http://meren.org/blog/2010/10/rhode-island-providence-so
   </tr>
 </table>
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
-Duygu geçen hafta doktoradan mezun oldu. Aynı gün bir ara [Tümay](http://tumaytunur.com/) ile zaman algısı ve hafıza arasındaki ilişkiden konuşuyorduk. O nöron seviyesinde zaman algısının episodik belleğin bir yan ürünü olduğunu ima ediyordu. Ben de toplumsal hafızada iz bırakan hadiselerin geçmişi nasıl da kompartmanlara böldüğünden, o kompartmanların nasıl da toplumun zaman algısını şekillendirdiğinden bahsediyordum. Bireyler için de aynı hesaptı. Bir nöron, bir birey, bir toplum. En çok kafa karıştıran da bu _her seviyede rastlanan örüntüler_ değil mi zaten. İnsan genellikle umursamaz, müstakil. Öyle mutlu. Fakat arada bir de olsa çaresiz bir şekilde &#8220;_ölçeğin neresindeyim_&#8221; diye soruyor. _Başını ve sonunu bulalım, biz size döneceğiz._ Duygu&#8217;nun doktoraya başlayışı dün gibi mesela. Koskoca doktora, bitişi ile geçen yıllar bir diğer kompartman artık. Gönülden tebrikler_._ _Hala inanamıyorum_. Geçer :) _İnanamayışım mı?_ Evet, o da&#8230;
+Duygu geçen hafta doktoradan mezun oldu. Aynı gün bir ara [Tümay](http://tumaytunur.com/) ile zaman algısı ve hafıza arasındaki ilişkiden konuşuyorduk. O nöron seviyesinde zaman algısının episodik belleğin bir yan ürünü olduğunu ima ediyordu. Ben de toplumsal hafızada iz bırakan hadiselerin geçmişi nasıl da kompartmanlara böldüğünden, o kompartmanların nasıl da toplumun zaman algısını şekillendirdiğinden bahsediyordum. Bireyler için de aynı hesaptı. Bir nöron, bir birey, bir toplum. En çok kafa karıştıran da bu _her seviyede rastlanan örüntüler_ değil mi zaten. İnsan genellikle umursamaz, müstakil. Öyle mutlu. Fakat arada bir de olsa çaresiz bir şekilde "_ölçeğin neresindeyim_" diye soruyor. _Başını ve sonunu bulalım, biz size döneceğiz._ Duygu'nun doktoraya başlayışı dün gibi mesela. Koskoca doktora, bitişi ile geçen yıllar bir diğer kompartman artık. Gönülden tebrikler_._ _Hala inanamıyorum_. Geçer :) _İnanamayışım mı?_ Evet, o da...
 
 <table border="0" width="100%">
   <tr>
@@ -61,11 +57,9 @@ Duygu geçen hafta doktoradan mezun oldu. Aynı gün bir ara [Tümay](http://tu
   </tr>
 </table>
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
-Her birimiz, farklı yönlerden gelip farklı yönlere doğru giden, tutarlı alternatif geçmiş ve geleceklerin yaşandığı yüzlerce ipliğin içinden geçtiği yüzükler gibiyiz. Olasılıkların fink attığı kuantum bulutunun içerisinde ilerledikçe o bir yığın ipin kısa bir süreliğine de olsa hizaya geldiği yer oluyoruz. Sanki bu şekilde bakınca her şey elimizin altındaymış gibi; _bilmek_ de bir ihtimal sanki. Fakat kainat uzay ve zamanın çok eser miktarlarına dahi öylesine devasa, öylesine inanılmaz boyutta veriler sığdırıyor ki makul bir patika belirleyip &#8220;_geleceğe dair_&#8221; olana odaklanmak yerine bir atkıya gönül verip gün batışını izlemek daha bilge duruyor. Yüzük ilerliyor. Ağır ağır. İçinde bir ipliğin bağladığı tarihi yaşarken bir atkıya tutunup ötekine seyirtiyor, ardından bir gün batımında bir diğerine geçiyoruz.
+Her birimiz, farklı yönlerden gelip farklı yönlere doğru giden, tutarlı alternatif geçmiş ve geleceklerin yaşandığı yüzlerce ipliğin içinden geçtiği yüzükler gibiyiz. Olasılıkların fink attığı kuantum bulutunun içerisinde ilerledikçe o bir yığın ipin kısa bir süreliğine de olsa hizaya geldiği yer oluyoruz. Sanki bu şekilde bakınca her şey elimizin altındaymış gibi; _bilmek_ de bir ihtimal sanki. Fakat kainat uzay ve zamanın çok eser miktarlarına dahi öylesine devasa, öylesine inanılmaz boyutta veriler sığdırıyor ki makul bir patika belirleyip "_geleceğe dair_" olana odaklanmak yerine bir atkıya gönül verip gün batışını izlemek daha bilge duruyor. Yüzük ilerliyor. Ağır ağır. İçinde bir ipliğin bağladığı tarihi yaşarken bir atkıya tutunup ötekine seyirtiyor, ardından bir gün batımında bir diğerine geçiyoruz.
 
 <table border="0" width="100%">
   <tr>
@@ -75,11 +69,9 @@ Her birimiz, farklı yönlerden gelip farklı yönlere doğru giden, tutarlı al
   </tr>
 </table>
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
-Gell-Mann &#8211; Hartle doktrini &#8220;_bir ölçüm basit olarak hangi tutarlı tarihçe içerisinde yer aldığınızı ifşa eder_&#8221; diyor. İşte tam da bu yüzden, her ne kadar beynimizin işlem zamanının %90&#8217;ı yaşanmamış diyaloglar içinde millete laf yetiştirmek ve anlamsız geçmiş/gelecek kaygıları üretmek ile geçiyor olsa da, aslında her an sadece neyi yaşıyor olduğumuzla ilgilenmeliyiz. Bir sincap gibi. Yoksa zaten başı sonu bir muamma olan ölçeğin ucu iyice kaçıyor.
+Gell-Mann – Hartle doktrini "_bir ölçüm basit olarak hangi tutarlı tarihçe içerisinde yer aldığınızı ifşa eder_" diyor. İşte tam da bu yüzden, her ne kadar beynimizin işlem zamanının %90'ı yaşanmamış diyaloglar içinde millete laf yetiştirmek ve anlamsız geçmiş/gelecek kaygıları üretmek ile geçiyor olsa da, aslında her an sadece neyi yaşıyor olduğumuzla ilgilenmeliyiz. Bir sincap gibi. Yoksa zaten başı sonu bir muamma olan ölçeğin ucu iyice kaçıyor.
 
 <table border="0" width="100%">
   <tr>
@@ -89,9 +81,7 @@ Gell-Mann &#8211; Hartle doktrini &#8220;_bir ölçüm basit olarak hangi tutarl
   </tr>
 </table>
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
 Beynimin bir bölgesi var, her yoğunlaştığımda bana son derece rasgele, son derece saçma bir imaj gösteriyor. _Beynim_ dediğim de, bu gün var, yarın yok.
 
@@ -103,12 +93,10 @@ Beynimin bir bölgesi var, her yoğunlaştığımda bana son derece rasgele, son
   </tr>
 </table>
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
 <div style="padding: 0px; padding-left: 30px;">
-  <em> Kelimeler, albayım, bazı anlamlara gelmiyor. &#8220;Kelimeler, albayım, hangi anlama geliyor?&#8221; &#8220;Efendim?&#8221; &#8220;KELİMELER! Albayım. Hangi anlamda kullanıyoruz onları?&#8221; &#8220;Hangi kelimeler Hikmet?&#8221; Sizi neden yanımda dolaştırıyorum bilmem ki.<br /> &#8220;Bütün kelimeler. Genel anlamda kelime.&#8221;<br /> &#8220;Ne demek istiyorsun oğlum?&#8221;<br /> &#8220;Kelimeler canım işte. Mesela kelebek.&#8221;<br /> &#8220;Ne kelebeği?&#8221;<br /> &#8220;Kelebek canım, bildiğimiz kelebek.&#8221; Ellerini açtı, kapadı.<br /> &#8220;Ha, o kelebek mi?&#8221;<br /> &#8220;Evet, o kelebek&#8221;<br /> &#8220;Kelimenin aslı mı nereden geliyor?&#8221;<br /> Bu soruya tutunalım hiç olmazsa: &#8220;Evet.&#8221; </em>
+  <em> Kelimeler, albayım, bazı anlamlara gelmiyor. "Kelimeler, albayım, hangi anlama geliyor?" "Efendim?" "KELİMELER! Albayım. Hangi anlamda kullanıyoruz onları?" "Hangi kelimeler Hikmet?" Sizi neden yanımda dolaştırıyorum bilmem ki.<br /> "Bütün kelimeler. Genel anlamda kelime."<br /> "Ne demek istiyorsun oğlum?"<br /> "Kelimeler canım işte. Mesela kelebek."<br /> "Ne kelebeği?"<br /> "Kelebek canım, bildiğimiz kelebek." Ellerini açtı, kapadı.<br /> "Ha, o kelebek mi?"<br /> "Evet, o kelebek"<br /> "Kelimenin aslı mı nereden geliyor?"<br /> Bu soruya tutunalım hiç olmazsa: "Evet." </em>
 </div>
 
 <p style="text-align: right;">

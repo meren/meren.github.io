@@ -1,6 +1,6 @@
 ---
 id: 534
-title: 'Katalin &#038; OC'
+title: 'Katalin & OC'
 date: 2009-06-28T14:55:48+00:00
 author: A. Murat Eren
 layout: post
@@ -19,15 +19,15 @@ tags:
   - misafir
   - proje
 ---
-Daha önceki yazılarımdan birisinde [couch surfing](http://www.meren.org/blog/2009/01/amerikayi-bastan-basa-yurumek/) denen müthiş oluşumdan bahsetmiş, Amerika&#8217;yı baştan başa yürüyerek geçen misafirimizin hikayesini anlatmıştım (bu arada kendisi yaklaşık 6500 kilometrelik seyahatini geçen haftalardan birisinde sağ salim bitirdi, yürüdüğü mesafe harita üzerinde yaklaşık olarak [şöyle](http://tinyurl.com/lg6j6z) görünüyor).
+Daha önceki yazılarımdan birisinde [couch surfing](http://www.meren.org/blog/2009/01/amerikayi-bastan-basa-yurumek/) denen müthiş oluşumdan bahsetmiş, Amerika'yı baştan başa yürüyerek geçen misafirimizin hikayesini anlatmıştım (bu arada kendisi yaklaşık 6500 kilometrelik seyahatini geçen haftalardan birisinde sağ salim bitirdi, yürüdüğü mesafe harita üzerinde yaklaşık olarak [şöyle](http://tinyurl.com/lg6j6z) görünüyor).
 
-Bu sabah havalimanına bıraktığımız misafirimiz Macaristan&#8217;dan bir konferans için gelmiş olan Katalin isimli bir hatun kişi idi.
+Bu sabah havalimanına bıraktığımız misafirimiz Macaristan'dan bir konferans için gelmiş olan Katalin isimli bir hatun kişi idi.
 
-Couch surfing üzerinden tanıştığımız her kişi yeni bir şey getirdi hayatımıza. Bir çok harika insan ile dost olduk, gittiğimizde kalacak yerimiz olan ülke sayısı arttı. Bir doktora öğrencisi olan Katalin&#8217;in de çok enteresan bir araştırma konusu vardı örneğin, yeni şeyler öğrenmenin sonu yok.
+Couch surfing üzerinden tanıştığımız her kişi yeni bir şey getirdi hayatımıza. Bir çok harika insan ile dost olduk, gittiğimizde kalacak yerimiz olan ülke sayısı arttı. Bir doktora öğrencisi olan Katalin'in de çok enteresan bir araştırma konusu vardı örneğin, yeni şeyler öğrenmenin sonu yok.
 
 Onun burada geçirdiğim zaman zarfında neden bu güne kadar couch surfing üzerinden tanıştığımız insanlarla iligli bir projeye daha önce başlamadığımı düşünüp üzüldüm açıkçası. Zararın gerçekten neresinden dönülürse kâr olup olmadığını test etmek amacıyla Katalin ile bu projeye başlamaya karar verdim. Kafamdaki proje evimizde misafir ettiğimiz insanların portreleri, nereden gelip nereye gittikleri, ne ile meşgul oldukları ve onlardan neler öğrendiğimiz ile ilgili olacak. Şimdilik bir şey yazmayacağım ama şöyle 9-10 kişi olduğunda yayınlarım herhalde.
 
-Bu arada Katalin&#8217;in portresini koyabilirim ama:
+Bu arada Katalin'in portresini koyabilirim ama:
 
 <table border="0" width="100%">
   <tr>
@@ -37,9 +37,9 @@ Bu arada Katalin&#8217;in portresini koyabilirim ama:
   </tr>
 </table>
 
-Bu arada Katalin gelirken bize bir çıkartma getirmiş. Hani şu üzerinde ülke kodları olan ve arabalara yapıştırılan çıkartmalardan. Öğrendik üzerinde OC yazan bı çıkartma Budapeşte&#8217;deki sanatçı bir arkadaşı olan Sári&#8217;nin devam eden bir sanat projesinin parçasıymış ve OC &#8220;_Other Country_&#8221; (&#8220;diğer ülke&#8221;) anlamına geliyormuş.
+Bu arada Katalin gelirken bize bir çıkartma getirmiş. Hani şu üzerinde ülke kodları olan ve arabalara yapıştırılan çıkartmalardan. Öğrendik üzerinde OC yazan bı çıkartma Budapeşte'deki sanatçı bir arkadaşı olan Sári'nin devam eden bir sanat projesinin parçasıymış ve OC "_Other Country_" ("diğer ülke") anlamına geliyormuş.
 
-&#8220;_Bunu arabana yapıştırdığın zaman Sári&#8217;nin sergisinde kullanması için bir fotoğrafını çekmem gerekli_&#8221; dediğinde gözlerim parladı. Kati&#8217;nin elindeki point-and-shoot fotoğraf makinesine bakıp &#8220;_istersen ben de bir fotoğrafını çekerim, hoşuna giderse onu gönderebiliriz_&#8221; dedim.
+"_Bunu arabana yapıştırdığın zaman Sári'nin sergisinde kullanması için bir fotoğrafını çekmem gerekli_" dediğinde gözlerim parladı. Kati'nin elindeki point-and-shoot fotoğraf makinesine bakıp "_istersen ben de bir fotoğrafını çekerim, hoşuna giderse onu gönderebiliriz_" dedim.
 
 Bir lab dönüşü de aşağıdaki iki fotoğrafı çektim:
 
@@ -61,6 +61,6 @@ Bir lab dönüşü de aşağıdaki iki fotoğrafı çektim:
   </tr>
 </table>
 
-Kati fotoğrafları görünce çok beğendi ve hemen Sári&#8217;ye gönderdik.
+Kati fotoğrafları görünce çok beğendi ve hemen Sári'ye gönderdik.
 
-Velhasılı Avrupa&#8217;daki bir sanat sergisinde bu fotoğraflardan birisinin boy göstermesi çok muhtemel&#8230; Evinde birisini misafir ediyorsun, bir de bakıyorsun Avrupa&#8217;da bir sanat projesinin ucundan da olsa parçası olmuşsun. Gel de couch surfing&#8217;in hastası olma şimdi.
+Velhasılı Avrupa'daki bir sanat sergisinde bu fotoğraflardan birisinin boy göstermesi çok muhtemel... Evinde birisini misafir ediyorsun, bir de bakıyorsun Avrupa'da bir sanat projesinin ucundan da olsa parçası olmuşsun. Gel de couch surfing'in hastası olma şimdi.

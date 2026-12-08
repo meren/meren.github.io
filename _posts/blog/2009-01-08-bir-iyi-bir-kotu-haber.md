@@ -14,7 +14,7 @@ categories:
   - Leziz Bağlantı İçerebilir
   - Süper Olay
 ---
-Hangisinin iyi, hangisinin ise kötü haber olduğu kişiden kişiye değişecektir muhakkak fakat ben kendimce bir sırayı şu şekilde oluşturdum: iyi haber, Türkiye&#8217;de geçirdiğim kısa tatil sona erdi ve New Orleans&#8217;taki evime geri döndüm (yani yeniden günlüğümün başındayım), kötü haber, gelirken hasret kaldığım bass gitarımı da getirdim (yani muhtemelen fotoğrafa azıcık daha az zaman ayırabileceğim).
+Hangisinin iyi, hangisinin ise kötü haber olduğu kişiden kişiye değişecektir muhakkak fakat ben kendimce bir sırayı şu şekilde oluşturdum: iyi haber, Türkiye'de geçirdiğim kısa tatil sona erdi ve New Orleans'taki evime geri döndüm (yani yeniden günlüğümün başındayım), kötü haber, gelirken hasret kaldığım bass gitarımı da getirdim (yani muhtemelen fotoğrafa azıcık daha az zaman ayırabileceğim).
 
 <table border="0" width="100%">
   <tr>
@@ -24,8 +24,8 @@ Hangisinin iyi, hangisinin ise kötü haber olduğu kişiden kişiye değişecek
   </tr>
 </table>
 
-10 yılı aşkın süredir çaldığım bas gitarımı yanımda getirmekle kalmadım, gelir gelmez fotoğrafta gördüğünüz 300 Watt&#8217;lık Fender BXR 300C bas gitar amfisini de çok uygun bir fiyata satın aldım (her ne kadar kısık sesle de çalıyor olsam ses kalitesinin ve performansının hastası oldum).
+10 yılı aşkın süredir çaldığım bas gitarımı yanımda getirmekle kalmadım, gelir gelmez fotoğrafta gördüğünüz 300 Watt'lık Fender BXR 300C bas gitar amfisini de çok uygun bir fiyata satın aldım (her ne kadar kısık sesle de çalıyor olsam ses kalitesinin ve performansının hastası oldum).
 
 Fotoğrafa olan ilgim bu durumdan nasıl etkilenir bilemiyorum tam olarak fakat ikisini birbirine paralel götürmeye gayret edeceğim :)
 
-_Bir dakika sonra gelen edit_: Az önce [Anıl](http://www.anileraslan.com/) GTalk&#8217;tan gönderdi, ben de size, izleyebilecek olanlarınıza ileteyim: [Yaşamaya Dair, Nazım Hikmet](http://fr.youtube.com/watch?v=XOCYwZM-w7U). Şiirden de şairden de hoşlaşmayan ve fakat Nazım Hikmet aşığı bir insan olarak vakit ayırmanızı dilerim.
+_Bir dakika sonra gelen edit_: Az önce [Anıl](http://www.anileraslan.com/) GTalk'tan gönderdi, ben de size, izleyebilecek olanlarınıza ileteyim: [Yaşamaya Dair, Nazım Hikmet](http://fr.youtube.com/watch?v=XOCYwZM-w7U). Şiirden de şairden de hoşlaşmayan ve fakat Nazım Hikmet aşığı bir insan olarak vakit ayırmanızı dilerim.

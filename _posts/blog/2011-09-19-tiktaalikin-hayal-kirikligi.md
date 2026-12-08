@@ -1,6 +1,6 @@
 ---
 id: 2284
-title: 'Tiktaalik&#8217;in Hayal Kırıklığı'
+title: "Tiktaalik'in Hayal Kırıklığı"
 date: 2011-09-19T06:51:16+00:00
 author: A. Murat Eren
 layout: post
@@ -32,9 +32,9 @@ Yıllar geçtikçe bir yerlerde uzun uzun -çoğunlukla amaçsızca- oturmak dah
   </tr>
 </table>
 
-İskeleye sebeb-i ziyaretim ise MBL&#8217;deki profesörüm olan Mitchell Sogin&#8217;in bir gece önce attığı &#8220;_yarın yelkenliye çıkalım mı_&#8221; e-postası idi. Evden yola çıkış saatimizden 1 saat evvel çıkmış ve iskeleye _oturmaya_ gitmiştim işte. Düşün dur. Evet, düşündüm durdum. Çok düşünceliyimdir. Ama kadınlara kapı açmam mesela. Kendisine kapı açılsın isteyeni de, açanı da sevmem ayrıca (he, oturursun ondan sonra iskelelerde öyle).
+İskeleye sebeb-i ziyaretim ise MBL'deki profesörüm olan Mitchell Sogin'in bir gece önce attığı "_yarın yelkenliye çıkalım mı_" e-postası idi. Evden yola çıkış saatimizden 1 saat evvel çıkmış ve iskeleye _oturmaya_ gitmiştim işte. Düşün dur. Evet, düşündüm durdum. Çok düşünceliyimdir. Ama kadınlara kapı açmam mesela. Kendisine kapı açılsın isteyeni de, açanı da sevmem ayrıca (he, oturursun ondan sonra iskelelerde öyle).
 
-Aşağıdaki Mitch&#8217;in yelkenlisi. Tam içinde yaşamalık böyle. Ama içinde yaşamıyor. Bence bana versin ben yaşayayım.
+Aşağıdaki Mitch'in yelkenlisi. Tam içinde yaşamalık böyle. Ama içinde yaşamıyor. Bence bana versin ben yaşayayım.
 
 <table width="100%" border="0">
   <tr>
@@ -54,7 +54,7 @@ Mitch protist evrimi üzerine çalışan, aynı zamanda mikrobiyal ekoloji düny
   </tr>
 </table>
 
-İskeleye münasebetlerinde iplerin filan ayarlanmasından yolculuk esnasında yelkenlerin açılıp kapanmasına kadar yelkenliye dair bütün işler bana aitti bugün. O yüzden çok sık fotoğraf çekemedim, fakat MBL&#8217;in hemen arkasındaki kapalı marina olan Eel Pond&#8217;da da birkaç tanesi olan şu yüzen kulübelerin fotoğrafına günlükte yer vermeyi ne zamandır istiyordum, o yüzden elimdeki ipleri filan yere bırakıp bunu çektim mesela:
+İskeleye münasebetlerinde iplerin filan ayarlanmasından yolculuk esnasında yelkenlerin açılıp kapanmasına kadar yelkenliye dair bütün işler bana aitti bugün. O yüzden çok sık fotoğraf çekemedim, fakat MBL'in hemen arkasındaki kapalı marina olan Eel Pond'da da birkaç tanesi olan şu yüzen kulübelerin fotoğrafına günlükte yer vermeyi ne zamandır istiyordum, o yüzden elimdeki ipleri filan yere bırakıp bunu çektim mesela:
 
 <table width="100%" border="0">
   <tr>
@@ -74,13 +74,11 @@ Hakkında o kadar ileri geri konuşmama rağmen neredeyse [20mm f/2.8](http://me
   </tr>
 </table>
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
-Eel Pond&#8217;un çıkışında açılan kapanan bir köprü var böyle. Tam [burada](http://tinyurl.com/3ftw2qg). Her yarım saatte bir -eğer bir bekleyen varsa- araç ve yaya trafiğini durdurup köprüyü açan bir görevli var. O sırada acil bir işiniz filan varsa ve tam açıldığı ana denk gelirseniz 5-10 dakika bekliyorsunuz tekneler girip çıkana kadar. Benim şahsen hayatımın şu döneminde hiçbir acil işim yok, fakat ben bile bisikletle tin tin laboratuvara giderken uzaktan köprünün açılmaya başladığını gördüğümde sinirden bisikletin önünü filan kaldırıyorum (bu davranışa psikolojide &#8216;_akrobasinir_&#8216; diyor olabiliriz).
+Eel Pond'un çıkışında açılan kapanan bir köprü var böyle. Tam [burada](http://tinyurl.com/3ftw2qg). Her yarım saatte bir -eğer bir bekleyen varsa- araç ve yaya trafiğini durdurup köprüyü açan bir görevli var. O sırada acil bir işiniz filan varsa ve tam açıldığı ana denk gelirseniz 5-10 dakika bekliyorsunuz tekneler girip çıkana kadar. Benim şahsen hayatımın şu döneminde hiçbir acil işim yok, fakat ben bile bisikletle tin tin laboratuvara giderken uzaktan köprünün açılmaya başladığını gördüğümde sinirden bisikletin önünü filan kaldırıyorum (bu davranışa psikolojide '_akrobasinir_' diyor olabiliriz).
 
-Fakat tenkedeyseniz kenarda bekleşmekte olan insanların bir kısmı sizi kızgın bakışlarla süzerken bir kısmı fotoğraf filan çekiyormuş, bugün ben bunu gördüm (fotoğrafın solundaki kişiler muazzam şekilde destekliyor bu dediğimi). Dönüş yolunda da birçoğu ile karşılaştığım kızgın kızgın bakar teyze ve amcalara dönüp &#8220;_selam, tekne benim değil, miçoyum ben, yani benim de hayatım orada sizin gibi köprü insin diye beklemekle geçiyor_&#8221; filan diyesim geldi, ama demedim.
+Fakat tenkedeyseniz kenarda bekleşmekte olan insanların bir kısmı sizi kızgın bakışlarla süzerken bir kısmı fotoğraf filan çekiyormuş, bugün ben bunu gördüm (fotoğrafın solundaki kişiler muazzam şekilde destekliyor bu dediğimi). Dönüş yolunda da birçoğu ile karşılaştığım kızgın kızgın bakar teyze ve amcalara dönüp "_selam, tekne benim değil, miçoyum ben, yani benim de hayatım orada sizin gibi köprü insin diye beklemekle geçiyor_" filan diyesim geldi, ama demedim.
 
 <table width="100%" border="0">
   <tr>
@@ -90,7 +88,7 @@ Fakat tenkedeyseniz kenarda bekleşmekte olan insanların bir kısmı sizi kızg
   </tr>
 </table>
 
-Köprünün altında da bir takım yazılar var. Şu &#8220;_summer people some are not_&#8221; yazısını Türkçe&#8217;ye çevir deseler &#8220;_içtim cappucino&#8217;yu öptüm Al Pacino&#8217;yu_&#8221; filan derim herhalde. Eğer aşağıdaki köprü bu geyiklerin dünyanın tüm liselilerinin üzerine çökmüş, din, dil, ırk ayrımı yapmayan kara bir bulut olduğunun şahidi değilse nedir sevgili okur (_güncelleme (20/09/2011)_: ben iki saat düşünüp kelime oyunlu geyiklerden bulamayınca Al Pacino demiştim, fakat Onur Şatır yorum olarak çok daha uygun bir çeviri göndermiş köprü yazısı için: &#8220;_Kaptan Kemal konuşuyor, çıkarın beni bu kaptan!_&#8220;).
+Köprünün altında da bir takım yazılar var. Şu "_summer people some are not_" yazısını Türkçe'ye çevir deseler "_içtim cappucino'yu öptüm Al Pacino'yu_" filan derim herhalde. Eğer aşağıdaki köprü bu geyiklerin dünyanın tüm liselilerinin üzerine çökmüş, din, dil, ırk ayrımı yapmayan kara bir bulut olduğunun şahidi değilse nedir sevgili okur (_güncelleme (20/09/2011)_: ben iki saat düşünüp kelime oyunlu geyiklerden bulamayınca Al Pacino demiştim, fakat Onur Şatır yorum olarak çok daha uygun bir çeviri göndermiş köprü yazısı için: "_Kaptan Kemal konuşuyor, çıkarın beni bu kaptan!_").
 
 <table width="100%" border="0">
   <tr>
@@ -100,9 +98,7 @@ Köprünün altında da bir takım yazılar var. Şu &#8220;_summer people some 
   </tr>
 </table>
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
 Bu yelkenli olayı çok acayip bir hadise. İskelede sakin sakin duran, yelkenler kapalı iken efendi efendi giden bu arkadaşımız, yelkenler açılıp da rüzgar gücü ile gitmeye başladığında bir cengaver kesiliyor. Daha önce hiç düşünmemiştim, fakat yandan esen rüzgar yelkenlerin üzerinde teknenin suda 8-9 deniz mili hızla gideceği kadar bir güç uyguladığı zaman elbette tekne rüzgarın şiddetiyle yana yatıyor. Ama öyle böyle değil, 45 derece filan yatıyor. Çok değişik bir his. İlk olduğunda alabora olacağız sanmıştım (fakat hiç bozuntuya vermemiş, içimden korkmuş, ve cahilliğimi bir kez daha çevremdekilerden gizlemeyi böylece başarmıştım).
 
@@ -124,7 +120,7 @@ Rüzgar belli bir şiddete eriştiğinde normalde dışarılara baktığınız k
   </tr>
 </table>
 
-Mitch ve benim dışımda teknede olan diğer kişi Anna idi. Kendisi bizim enstitüde veri tabanı kraliçesi olarak vazife görüyor. Aslında bir &#8216;programlama dilleri dil bilimcisi&#8217;, yani konvansiyonel dil bilimcinin programlama dilleri üzerinde uzmanlaşmış olanı, fakat bir süre sonra sıkılıp farklı bir şey yapmaya karar vermiş. Anna&#8217;nın hikayesi MBL&#8217;de sıkça dinlediğim &#8220;_artık farklı bir şey yapmak istiyordum, bir şekilde buraya geldim&#8221;_ temalı hikayelerden sadece birisi. Bugüne kadar tanıdığım en iyi programcılardan birisi olan Susan, biyoenformatik ve mikrobiyal ekolojiye heves sarmadan önce orman korucusu imiş. Susan ile beraber çalışan ve zehir gibi projeler yürüten bir başka araştırmacı Andy, önceki hayatında bir veterinermiş. Değişik insanlar.
+Mitch ve benim dışımda teknede olan diğer kişi Anna idi. Kendisi bizim enstitüde veri tabanı kraliçesi olarak vazife görüyor. Aslında bir 'programlama dilleri dil bilimcisi', yani konvansiyonel dil bilimcinin programlama dilleri üzerinde uzmanlaşmış olanı, fakat bir süre sonra sıkılıp farklı bir şey yapmaya karar vermiş. Anna'nın hikayesi MBL'de sıkça dinlediğim "_artık farklı bir şey yapmak istiyordum, bir şekilde buraya geldim"_ temalı hikayelerden sadece birisi. Bugüne kadar tanıdığım en iyi programcılardan birisi olan Susan, biyoenformatik ve mikrobiyal ekolojiye heves sarmadan önce orman korucusu imiş. Susan ile beraber çalışan ve zehir gibi projeler yürüten bir başka araştırmacı Andy, önceki hayatında bir veterinermiş. Değişik insanlar.
 
 <table width="100%" border="0">
   <tr>
@@ -134,7 +130,7 @@ Mitch ve benim dışımda teknede olan diğer kişi Anna idi. Kendisi bizim enst
   </tr>
 </table>
 
-Mitch de önceki hayatında mikrobiyolog imiş. Doktorasını yaşamı prokaryot ve ökaryotlar olarak iki gruba bölmenin yanlış olduğunu, bakteriler, archaea ve ökaryotlar olacak şekilde üç gruba bölünmesi gerektiğini bulan ve dünyaya kabul ettiren [Carl Woese](http://en.wikipedia.org/wiki/Carl_Woese)&#8216;un yanında yapmış. Kendisi de boş değil. Biyoloji, mikrobiyoloji ya da ekoloji ile ilgileniyorsanız -ve İngilizce&#8217;niz müsaade edecekse- Mitch&#8217;in Carl Zimmer&#8217;a konuk olduğu [podcast](http://www.microbeworld.org/index.php?option=com_content&view=article&id=673:mts52-mitchell-sogin-&catid=37:meet-the-scientist&Itemid=155)&#8216;i dinlemenizi tavsiye ederim.
+Mitch de önceki hayatında mikrobiyolog imiş. Doktorasını yaşamı prokaryot ve ökaryotlar olarak iki gruba bölmenin yanlış olduğunu, bakteriler, archaea ve ökaryotlar olacak şekilde üç gruba bölünmesi gerektiğini bulan ve dünyaya kabul ettiren [Carl Woese](http://en.wikipedia.org/wiki/Carl_Woese)'un yanında yapmış. Kendisi de boş değil. Biyoloji, mikrobiyoloji ya da ekoloji ile ilgileniyorsanız -ve İngilizce'niz müsaade edecekse- Mitch'in Carl Zimmer'a konuk olduğu [podcast](http://www.microbeworld.org/index.php?option=com_content&view=article&id=673:mts52-mitchell-sogin-&catid=37:meet-the-scientist&Itemid=155)'i dinlemenizi tavsiye ederim.
 
 <table width="100%" border="0">
   <tr>
@@ -178,14 +174,12 @@ Bir keresinde sitem etmişti, bu da [M. Müjdat Üzel](http://www.istockphoto.co
 
 Hadi bakalım.
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
-Hep kendi başıma iskelelerde oturduğumu da düşünmenizi istemem bu arada. Mesela geçtiğimiz Cumartesi gecesi bir Paladin misali büyük bir naiflik ve cesaret örneğini aynı anda göstererek &#8220;_evde oturacağıma halkımın arasına karışayım_&#8221; deyip dışarı çıktım. Halk filan bulamayıp geri döndüm. Baksan İnternet&#8217;te filandırlar. _Ben iyiyim de halk kötü_.
+Hep kendi başıma iskelelerde oturduğumu da düşünmenizi istemem bu arada. Mesela geçtiğimiz Cumartesi gecesi bir Paladin misali büyük bir naiflik ve cesaret örneğini aynı anda göstererek "_evde oturacağıma halkımın arasına karışayım_" deyip dışarı çıktım. Halk filan bulamayıp geri döndüm. Baksan İnternet'te filandırlar. _Ben iyiyim de halk kötü_.
 
-Başarısız halkın arasına karışma denemesinden üzgün ve süzgün bir biçimde dönerken yolda &#8220;_sosyal ilişkiler söz konusu olunca beceriksiz sayılabilecek insanlara İnternet&#8217;in en büyük armağanlarından birisi, aynı zamanda onlara attığı en büyük kazık bence_&#8221; diye düşünüyordum (evet, böyle TRT spikeri gibi düşünürüm ben hep, + sosyal ilişkilerde de pek beceriksizimdir). İnternet&#8217;in birinci dünya insanlarına verdiği kayda değer armağanlardan birisi, aynı anda onlarca insanla iletişim halinde olabilmek lüksü (bu lüksün keyfini İnternet sahibi olacak kadar şanslı bir insan olarak birçok mecrada sürüyorum). Fakat bu aynı zamanda İnternet&#8217;in attığı en büyük kazık da oluyor bir yerde. Zira İnternet kalabalığına aldanınca, gerçek dünyanın çetrefilli insan ilişkileri yumağı içinde uzun bir süre evvel kaybedilmiş olan ipin ucunu aramakla vakit kaybetmek zorunda olmadığını düşünüyor insan (benimle, seninle kim uğraşır, bir düşün). Bugünkü koşulların hüküm sürdüğü ideal bir dünya bunu da kaldırır yani; sonuçta kim diyebilir konvansiyonel iletişim makbul olan iletişimdir, ve ilelebet öyle kalacaktır diye.
+Başarısız halkın arasına karışma denemesinden üzgün ve süzgün bir biçimde dönerken yolda "_sosyal ilişkiler söz konusu olunca beceriksiz sayılabilecek insanlara İnternet'in en büyük armağanlarından birisi, aynı zamanda onlara attığı en büyük kazık bence_" diye düşünüyordum (evet, böyle TRT spikeri gibi düşünürüm ben hep, + sosyal ilişkilerde de pek beceriksizimdir). İnternet'in birinci dünya insanlarına verdiği kayda değer armağanlardan birisi, aynı anda onlarca insanla iletişim halinde olabilmek lüksü (bu lüksün keyfini İnternet sahibi olacak kadar şanslı bir insan olarak birçok mecrada sürüyorum). Fakat bu aynı zamanda İnternet'in attığı en büyük kazık da oluyor bir yerde. Zira İnternet kalabalığına aldanınca, gerçek dünyanın çetrefilli insan ilişkileri yumağı içinde uzun bir süre evvel kaybedilmiş olan ipin ucunu aramakla vakit kaybetmek zorunda olmadığını düşünüyor insan (benimle, seninle kim uğraşır, bir düşün). Bugünkü koşulların hüküm sürdüğü ideal bir dünya bunu da kaldırır yani; sonuçta kim diyebilir konvansiyonel iletişim makbul olan iletişimdir, ve ilelebet öyle kalacaktır diye.
 
-Dünya&#8217;nın tamamı ile kıyaslandığında çok küçük bir kesimi için gerçekleşiyor da olsa, iletişimde İnternet&#8217;in vesile olduğu bir değişime tanıklık ediyoruz. Hem takip etmek hem de bir parçası olmak hem garip hem de keyifli bence. Ama serde var binlerce yıllık sosyal alışkanlıklar. İnternet&#8217;le hayatımıza giren yeni iletişim kültürünün temsilcisi olan -ve benim de kendimi içinde hissettiğim- nesil, sosyal anlamda bocalamak ve doğru araçları bulamamak konusunda bir geçiş formu gibi. Bu neslin çilesini karaya çıkan ilk canlıların çilesine benzetiyorum bazen (bunları söylerken de aklımdan 375 milyon yıl önce yaşadığı düşünülen, henüz pek bir işlevi olmayan ayakları ile sudan yeni çıkmış pala bıyıklı bir _[Tiktaalik](http://en.wikipedia.org/wiki/Tiktaalik)_ geçiyor: &#8220;bakın arkadaşım, _su için şöyle böyle dediniz, tamam dedik, bunun kestanesi var, yosunu var dediniz, eyvallah dedik, karaya çıkacağız gelir misiniz dediniz, tarlayı çapanı sattık savdık düştük ardınıza, ama yani bu karada da şimdi sürünecek miyiz biz yani bu yaştan sonra? şu ayaklara bak, bu ne? yani tarih yazsın bu ayıbı!_&#8220;).
+Dünya'nın tamamı ile kıyaslandığında çok küçük bir kesimi için gerçekleşiyor da olsa, iletişimde İnternet'in vesile olduğu bir değişime tanıklık ediyoruz. Hem takip etmek hem de bir parçası olmak hem garip hem de keyifli bence. Ama serde var binlerce yıllık sosyal alışkanlıklar. İnternet'le hayatımıza giren yeni iletişim kültürünün temsilcisi olan -ve benim de kendimi içinde hissettiğim- nesil, sosyal anlamda bocalamak ve doğru araçları bulamamak konusunda bir geçiş formu gibi. Bu neslin çilesini karaya çıkan ilk canlıların çilesine benzetiyorum bazen (bunları söylerken de aklımdan 375 milyon yıl önce yaşadığı düşünülen, henüz pek bir işlevi olmayan ayakları ile sudan yeni çıkmış pala bıyıklı bir _[Tiktaalik](http://en.wikipedia.org/wiki/Tiktaalik)_ geçiyor: "bakın arkadaşım, _su için şöyle böyle dediniz, tamam dedik, bunun kestanesi var, yosunu var dediniz, eyvallah dedik, karaya çıkacağız gelir misiniz dediniz, tarlayı çapanı sattık savdık düştük ardınıza, ama yani bu karada da şimdi sürünecek miyiz biz yani bu yaştan sonra? şu ayaklara bak, bu ne? yani tarih yazsın bu ayıbı!_").
 
-_Tiktaalik_&#8216;in hayal kırıklığı. Tarih yazar tabi bunu, yazmaz mı be.
+_Tiktaalik_'in hayal kırıklığı. Tarih yazar tabi bunu, yazmaz mı be.

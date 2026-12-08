@@ -28,32 +28,30 @@ Yanaklarından yaşlar süzülüyordu.
   </tr>
 </table>
 
-&#8220;_Mücevherlerini, en sevdiği mobilayaları, hatta bir keresinde karne ile aldığı eti bile sattım &#8211;sırf kendime sigara alabilmek için_,&#8221; dedi.
-  
-&#8220;_Hepimiz utandığımız şeyler yaptık_,&#8221; dedim.
-  
-&#8220;_Sigarayı onun hatırı için bırakmazdım_,&#8221; dedi Heinz.
-  
-&#8220;_Hepimizin kötü alışkanlıkları var,_&#8221; dedim.
-  
-&#8220;_Apartmanı vuran bomba onu öldürüp beni bir motorsiklet dışında hiçbir şeysiz bıraktığında,_&#8221; dedi, &#8220;_karaborsacı adam motorsiklet karşılığında bana 4000 sigara vermeyi teklif etti_&#8220;.
-  
-&#8220;_Biliyorum,_&#8221; dedim. Bunu her sarhoş olduğunda söylerdi.
-  
-&#8220;_Ve bir anda sigarayı bıraktım_&#8220;, dedi, &#8220;_çünkü motorsikleti işte o kadar sevdim_&#8220;.
-  
-&#8220;_Hepimiz bir şeylere sarılıyoruz,_&#8221; dedim.
-  
-&#8220;_Yanlış şeylere&#8211;_&#8221; dedi, &#8220;_ve sarılmalara çok geç başlıyoruz. Sana, inanmak için var olan herşey içinden gerçekten inandığım tek şeyi söyleyeceğim_&#8220;.
-  
-&#8220;_Tamam_,&#8221; dedim.
-  
-&#8220;_İnsanların hepsi deli_,&#8221; dedi. &#8220;_Herhangi bir şeyi herhangi bir zamanda yaparlar, ve sebep arayanlara Tanrı yardımcı olsun_&#8220;.
+"_Mücevherlerini, en sevdiği mobilayaları, hatta bir keresinde karne ile aldığı eti bile sattım –sırf kendime sigara alabilmek için_," dedi.
 
-<p style="text-align: center;">
-  ***
-</p>
+"_Hepimiz utandığımız şeyler yaptık_," dedim.
+
+"_Sigarayı onun hatırı için bırakmazdım_," dedi Heinz.
+
+"_Hepimizin kötü alışkanlıkları var,_" dedim.
+
+"_Apartmanı vuran bomba onu öldürüp beni bir motorsiklet dışında hiçbir şeysiz bıraktığında,_" dedi, "_karaborsacı adam motorsiklet karşılığında bana 4000 sigara vermeyi teklif etti_".
+
+"_Biliyorum,_" dedim. Bunu her sarhoş olduğunda söylerdi.
+
+"_Ve bir anda sigarayı bıraktım_", dedi, "_çünkü motorsikleti işte o kadar sevdim_".
+
+"_Hepimiz bir şeylere sarılıyoruz,_" dedim.
+
+"_Yanlış şeylere–_" dedi, "_ve sarılmalara çok geç başlıyoruz. Sana, inanmak için var olan herşey içinden gerçekten inandığım tek şeyi söyleyeceğim_".
+
+"_Tamam_," dedim.
+
+"_İnsanların hepsi deli_," dedi. "_Herhangi bir şeyi herhangi bir zamanda yaparlar, ve sebep arayanlara Tanrı yardımcı olsun_".
+
+* * *
 
 <p style="text-align: right;">
-  <em><strong>Kurt Vonnegut</strong>&#8216;ın Mother Night isimli romanı, 21. bölümde bir yerler&#8230;</em>
+  <em><strong>Kurt Vonnegut</strong>'ın Mother Night isimli romanı, 21. bölümde bir yerler...</em>
 </p>

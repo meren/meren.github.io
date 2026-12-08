@@ -1,6 +1,6 @@
 ---
 id: 673
-title: 'French Quarter Dolaylarında&#8230;'
+title: 'French Quarter Dolaylarında...'
 date: 2009-08-12T16:17:02+00:00
 author: A. Murat Eren
 layout: post
@@ -44,7 +44,7 @@ Bu [baratrion](http://baratrion.org) efendi için gelsin.
   </tr>
 </table>
 
-Bu da yarışmaya İstanbul&#8217;dan katılan [Elif Üzer](http://nuzerel.blogspot.com/) için gelsin.
+Bu da yarışmaya İstanbul'dan katılan [Elif Üzer](http://nuzerel.blogspot.com/) için gelsin.
 
 <table border="0" width="100%">
   <tr>

@@ -16,7 +16,7 @@ tags:
   - mesaj
   - new orleans
 ---
-Sizlere New Orleans&#8217;tan, anonim kişilerce şehrin bir çok yerindeki direklere asılmış olan bir temenni getirdim. Kendisi bence düşünme yetisi olan canlılara verilebilecek en güzel öğütlerden biri. Ayrıca dedikodulara göre bu mesaj en çok da mesajın kendisi yerine başkaları için olduğunu düşünenler içinmiş ;)
+Sizlere New Orleans'tan, anonim kişilerce şehrin bir çok yerindeki direklere asılmış olan bir temenni getirdim. Kendisi bence düşünme yetisi olan canlılara verilebilecek en güzel öğütlerden biri. Ayrıca dedikodulara göre bu mesaj en çok da mesajın kendisi yerine başkaları için olduğunu düşünenler içinmiş ;)
 
 <table border="0" width="100%">
   <tr>
@@ -26,4 +26,4 @@ Sizlere New Orleans&#8217;tan, anonim kişilerce şehrin bir çok yerindeki dire
   </tr>
 </table>
 
-> &#8220;Yanılıyor olabileceğinizi düşünün&#8221;
+> "Yanılıyor olabileceğinizi düşünün"

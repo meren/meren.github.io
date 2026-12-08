@@ -15,17 +15,15 @@ categories:
  - Leziz Bağlantı İçerebilir
  - Süper Olay
 ---
-Benim [Oğuz Dinç](http://www.oguzdinc.com/) isimli, son derece sakin, son derece insan gibi insan bir dostum var; tanısanız çok seversiniz. Oğuz&#8217;un renkli kişiliklerinden birisi de yazar kimliği. Kendisinin Çitlembik Yayınları tarafından yayınlanmış [Maria&#8217;nın Yıldızları](http://www.oguzdinc.com/kitaplar_my.html) (2005) ve [Yalnızlığın Kırmızı İzi](http://www.oguzdinc.com/kitaplar_yki.html) (2007) isimli iki öykü kitabı, [Karlar ve Adımlar](http://www.oguzdinc.com/e_kitaplar_kva.html) (2008) isimli bir şiir kitabı var (Karlar ve Adımlar aynı zamanda e-Kitap olarak da [indirilebiliyor](http://www.oguzdinc.com/karlar_ve%20_adimlar_oguz_dinc_siirler.rar)).
+Benim [Oğuz Dinç](http://www.oguzdinc.com/) isimli, son derece sakin, son derece insan gibi insan bir dostum var; tanısanız çok seversiniz. Oğuz'un renkli kişiliklerinden birisi de yazar kimliği. Kendisinin Çitlembik Yayınları tarafından yayınlanmış [Maria'nın Yıldızları](http://www.oguzdinc.com/kitaplar_my.html) (2005) ve [Yalnızlığın Kırmızı İzi](http://www.oguzdinc.com/kitaplar_yki.html) (2007) isimli iki öykü kitabı, [Karlar ve Adımlar](http://www.oguzdinc.com/e_kitaplar_kva.html) (2008) isimli bir şiir kitabı var (Karlar ve Adımlar aynı zamanda e-Kitap olarak da [indirilebiliyor](http://www.oguzdinc.com/karlar_ve%20_adimlar_oguz_dinc_siirler.rar)).
 
 En son sessiz sedasız, kendi başına bir e-Kitap daha yayınladı: [Gün İzleri](http://www.oguzdinc.com/e_kitaplar_gunizleri.html).
 
 İçinde 11 kısa öykünün yer aldığı kitabı yüzümde bir tebessümle okudum. Muhakkak okumaktan keyif alan, yeni insanlar keşfetmek isteyen birilerinin ilgisini çeker diyerek bir öyküsünü yayınlayayım istedim.
 
-Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi eminim. Fakat kendisini sizinle tanıştırmak adına onu bu şekilde rahatsız etmeyi göze alıyorum. Diğer taraftan Internet&#8217;le arası pek olmadığından görebilir mi, görürse ne zaman görür ondan da pek emin değilim açıkçası :)
+Oğuz'un bu günlük yazısını görünce mahcup olacağından adım gibi eminim. Fakat kendisini sizinle tanıştırmak adına onu bu şekilde rahatsız etmeyi göze alıyorum. Diğer taraftan Internet'le arası pek olmadığından görebilir mi, görürse ne zaman görür ondan da pek emin değilim açıkçası :)
 
-<p style="text-align: center;">
- ***
-</p>
+* * *
 
 <p style="text-align: center;">
 <div>
@@ -38,7 +36,7 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- &#8211; <em>Ateş edebileceğim bir oyun var mı?</em>
+ – <em>Ateş edebileceğim bir oyun var mı?</em>
 </p>
 
 <p>
@@ -54,7 +52,7 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- &#8211; <em>Tabii, diyor, bir sürü oyun var, istediğiniz makineye geçin.</em>
+ – <em>Tabii, diyor, bir sürü oyun var, istediğiniz makineye geçin.</em>
 </p>
 
 <p>
@@ -66,23 +64,23 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- &#8211; <em>Var efendim</em>, diyor genç.
+ – <em>Var efendim</em>, diyor genç.
 </p>
 
 <p>
- &#8220;Efendim&#8221; hitabının altında yatan gerçekler; yabancıyım, yaşım ilerliyor, somurtuyorum, her an hizmet bekleyen tatsız bir tip olup çıkmışım.
+ "Efendim" hitabının altında yatan gerçekler; yabancıyım, yaşım ilerliyor, somurtuyorum, her an hizmet bekleyen tatsız bir tip olup çıkmışım.
 </p>
 
 <p>
- &#8211; <em>Sizi en iyisi alt salona alayım&#8230;</em>
+ – <em>Sizi en iyisi alt salona alayım...</em>
 </p>
 
 <p>
- İstanbul güvensizliğimle tereddüt ediyorum. Uyuşturucu yaşı beşe inmiş, haplar, tozlar&#8230; Ya aşağıda sopa yeyip soyulursam&#8230; Ya organ mafyası damağımı alırsa , bir daha da Bolulu Hasan Usta&#8217;da kazandibi yiyemezsem?&#8230;
+ İstanbul güvensizliğimle tereddüt ediyorum. Uyuşturucu yaşı beşe inmiş, haplar, tozlar... Ya aşağıda sopa yeyip soyulursam... Ya organ mafyası damağımı alırsa , bir daha da Bolulu Hasan Usta'da kazandibi yiyemezsem?...
 </p>
 
 <p>
- &#8211; <em>Tamam, inelim&#8230;</em>
+ – <em>Tamam, inelim...</em>
 </p>
 
 <p>
@@ -90,7 +88,7 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- &#8211; <em>Şöyle buyurun efendim.</em>
+ – <em>Şöyle buyurun efendim.</em>
 </p>
 
 <p>
@@ -98,23 +96,23 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- &#8211; <em>Kulaklık yok mu?</em><br /> &#8211; <em>Yok efendim, maalesef&#8230;</em>
+ – <em>Kulaklık yok mu?</em><br /> – <em>Yok efendim, maalesef...</em>
 </p>
 
 <p>
- Nasıl kopacağım o zaman dünyadan&#8230; Kulağımın dibinde nasıl vızıldayacak mermiler?
+ Nasıl kopacağım o zaman dünyadan... Kulağımın dibinde nasıl vızıldayacak mermiler?
 </p>
 
 <p>
- &#8211; <em>Hoparlörden ses veririz, ortamda duyarsınız.</em>
+ – <em>Hoparlörden ses veririz, ortamda duyarsınız.</em>
 </p>
 
 <p>
- İyi&#8230;
+ İyi...
 </p>
 
 <p>
- &#8211; <em>Ben ayarlarından anlamam, başlatabilir misiniz oyunu?<br /> &#8211; Tabii efendim&#8230;</em>
+ – <em>Ben ayarlarından anlamam, başlatabilir misiniz oyunu?<br /> – Tabii efendim...</em>
 </p>
 
 <p>
@@ -134,7 +132,7 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- &#8211; <em>Rus cephesi mi?<br /> &#8211; Galiba efendim.<br /> &#8211; Rus muyuz, Alman mı?<br /> &#8211; Amerikalı ya da ngiliz galiba&#8230;</em>
+ – <em>Rus cephesi mi?<br /> – Galiba efendim.<br /> – Rus muyuz, Alman mı?<br /> – Amerikalı ya da ngiliz galiba...</em>
 </p>
 
 <p>
@@ -146,23 +144,23 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- &#8211; <em>İçecek bir şey alır mısınız?<br /> &#8211; Ayran var mı?</em>
+ – <em>İçecek bir şey alır mısınız?<br /> – Ayran var mı?</em>
 </p>
 
 <p>
- Gencin saygısı birden sarsılıyor. Rusya&#8217;da savaşırken ayran mı içilir&#8230;
+ Gencin saygısı birden sarsılıyor. Rusya'da savaşırken ayran mı içilir...
 </p>
 
 <p>
- &#8211; <em>Ayranımız yok maalesef&#8230;</em>
+ – <em>Ayranımız yok maalesef...</em>
 </p>
 
 <p>
- Saldırganlığı arttıran bir şey mi içsem acaba, Vietnam&#8217;da Amerikalı askerler içiyormuş ya&#8230; Veya enerji içeceği mi içsem? <em>Red Bull</em> içip kızıl boğaya mı dönüşsem, <em>Burn</em> içip ateş topuna mı?
+ Saldırganlığı arttıran bir şey mi içsem acaba, Vietnam'da Amerikalı askerler içiyormuş ya... Veya enerji içeceği mi içsem? <em>Red Bull</em> içip kızıl boğaya mı dönüşsem, <em>Burn</em> içip ateş topuna mı?
 </p>
 
 <p>
- &#8211; <em>Neyiniz var?</em>
+ – <em>Neyiniz var?</em>
 </p>
 
 <p>
@@ -170,7 +168,7 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- &#8211; <em>Soda lütfen&#8230;</em>
+ – <em>Soda lütfen...</em>
 </p>
 
 <p>
@@ -178,15 +176,15 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- Cephedeyiz. Rus&#8217;muşum. Almanlar Moskova&#8217;ya yaklaşmış, savaşın en kızgın dönemi. Adım Vasili. Ekranda anneme yazdığım mektup çıkıyor, adımı oradan öğreniyorum. Mektup ngilizce yazılmış. Belki Vasili, Moskova Üniversitesi ngiliz Dili ve Edebiyatında okuyordur, annesi de bölüm başkanıdır&#8230; Hoop, başlıyoruz.
+ Cephedeyiz. Rus'muşum. Almanlar Moskova'ya yaklaşmış, savaşın en kızgın dönemi. Adım Vasili. Ekranda anneme yazdığım mektup çıkıyor, adımı oradan öğreniyorum. Mektup ngilizce yazılmış. Belki Vasili, Moskova Üniversitesi ngiliz Dili ve Edebiyatında okuyordur, annesi de bölüm başkanıdır... Hoop, başlıyoruz.
 </p>
 
 <p>
- Bir kamyondayım. Kamyonun arkası açılıyor. Önce talim alanına gelmişiz. Eğitime verilen öneme bak. Sıkılır mıyım ki, geçsem mi burayı&#8230; Neyse, şimdi savaşta yanlış düğmeye basarım, ateş edeceğime su içerim, dalağım şişer.
+ Bir kamyondayım. Kamyonun arkası açılıyor. Önce talim alanına gelmişiz. Eğitime verilen öneme bak. Sıkılır mıyım ki, geçsem mi burayı... Neyse, şimdi savaşta yanlış düğmeye basarım, ateş edeceğime su içerim, dalağım şişer.
 </p>
 
 <p>
- Başımda kalın sesli bir Rus subayı var. Kamyondan cevval bir şekilde atlayacağıma aval aval etrafı seyrettiğim için basıyor fırçayı; &#8220;Vasili, hızlı ol, adam ol, kafanı kırarım.&#8221;
+ Başımda kalın sesli bir Rus subayı var. Kamyondan cevval bir şekilde atlayacağıma aval aval etrafı seyrettiğim için basıyor fırçayı; "Vasili, hızlı ol, adam ol, kafanı kırarım."
 </p>
 
 <p>
@@ -194,11 +192,11 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- Tüfeği de öğrendik. &#8220;Şimdi el bombası eğitimi&#8230;&#8221; ki kasa patatesin yanına gidiyoruz. Karşıdaki yıkıntılara patates atıp eğitim yapacağız. Herhalde tarihte böyleydi. Durumu sineye çekip, hedefe üç tane kumpirlik patates fırlatıyorum. &#8220;Almanları böyle yenemeyiz yalnız&#8230;&#8221; diye fikir vereceğim sırada saldırı haberi geliyor. Nihayet savaş başlıyor.
+ Tüfeği de öğrendik. "Şimdi el bombası eğitimi..." ki kasa patatesin yanına gidiyoruz. Karşıdaki yıkıntılara patates atıp eğitim yapacağız. Herhalde tarihte böyleydi. Durumu sineye çekip, hedefe üç tane kumpirlik patates fırlatıyorum. "Almanları böyle yenemeyiz yalnız..." diye fikir vereceğim sırada saldırı haberi geliyor. Nihayet savaş başlıyor.
 </p>
 
 <p>
- Moskova yakınlarında bir sürü yoldaşla beraber koşturuyorum. Elimde tamburalı makineli. Naziler yıkık bir binadalar. Yan binadan ateş açıyoruz. Tamburalıyla saydırıyorum. Tatatata! Tatatatatata!&#8230; Tetiğe asıldıkça ekran titriyor.
+ Moskova yakınlarında bir sürü yoldaşla beraber koşturuyorum. Elimde tamburalı makineli. Naziler yıkık bir binadalar. Yan binadan ateş açıyoruz. Tamburalıyla saydırıyorum. Tatatata! Tatatatatata!... Tetiğe asıldıkça ekran titriyor.
 </p>
 
 <p>
@@ -210,7 +208,7 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- Dibimde el bombası patladı, ekran kızardı, hay Allah, hop, yan yattık. Neyse, hadi bi daha&#8230;
+ Dibimde el bombası patladı, ekran kızardı, hay Allah, hop, yan yattık. Neyse, hadi bi daha...
 </p>
 
 <p>
@@ -218,7 +216,7 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- &#8211; <em>Affedersiniz efendim, biraz sesi kısabilir miyiz?</em> diyerek hoparlörün düğmesini çeviriyor. &#8220;<em>Yukarı çok ses geliyor da&#8230;</em>&#8221;
+ – <em>Affedersiniz efendim, biraz sesi kısabilir miyiz?</em> diyerek hoparlörün düğmesini çeviriyor. "<em>Yukarı çok ses geliyor da...</em>"
 </p>
 
 <p>
@@ -226,7 +224,7 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- &#8211; <em>Yani, siz savaşın içinde olduğunuz için, hissetmiyorsunuz tabii&#8230;</em>
+ – <em>Yani, siz savaşın içinde olduğunuz için, hissetmiyorsunuz tabii...</em>
 </p>
 
 <p>
@@ -238,7 +236,7 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- Ses yüksekmiş efendim&#8230;
+ Ses yüksekmiş efendim...
 </p>
 
 <p>
@@ -246,11 +244,11 @@ Oğuz&#8217;un bu günlük yazısını görünce mahcup olacağından adım gibi
 </p>
 
 <p>
- Yukarıda kim şikâyetçi olmuştur ki&#8230; <em>Çet</em> yapan tipitip bir kız vardı, belki odur.
+ Yukarıda kim şikâyetçi olmuştur ki... <em>Çet</em> yapan tipitip bir kız vardı, belki odur.
 </p>
 
 <p>
- Gözlerim ekrandaki macerayı izlerken, sakinleşen zihnimden son günlerin haber bültenleri, Ortadoğu&#8217;daki savaşların fotoğrafları geçmeye başlıyor.
+ Gözlerim ekrandaki macerayı izlerken, sakinleşen zihnimden son günlerin haber bültenleri, Ortadoğu'daki savaşların fotoğrafları geçmeye başlıyor.
 </p>
 
 <p>

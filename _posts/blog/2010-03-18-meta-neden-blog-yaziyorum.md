@@ -18,13 +18,13 @@ tags:
   - meren
   - röportaj
 ---
-Birkaç hafta evvel İstanbul Bilgi Üniversitesi Haber Merkezi &#8220;HaberVesaire&#8221; bünyesinde muhabirlik yapan Görkem Keser&#8217;den bir ileti aldım. Bloglar üzerine hazırladığı haberde yer vermek üzere Meren&#8217;in Fotoğraf Günlüğü ile ilgili birkaç soru sormak istemişti. Memnuniyetle kabul ettim elbette.
+Birkaç hafta evvel İstanbul Bilgi Üniversitesi Haber Merkezi "HaberVesaire" bünyesinde muhabirlik yapan Görkem Keser'den bir ileti aldım. Bloglar üzerine hazırladığı haberde yer vermek üzere Meren'in Fotoğraf Günlüğü ile ilgili birkaç soru sormak istemişti. Memnuniyetle kabul ettim elbette.
 
-Bu soruları ve yanıtlarını duymayı en çok hak edenlerin bu günlüğü takip edenler olduğunu düşünerek bu kısa röportajı günlük üzerinden de yayınlayayım dedim (hem ne bileyim, &#8220;_aa biz seni yanlış tanımışız_&#8221; türünden bir yanlış anlaşma varsa geç olmadan çıksın meydana).
+Bu soruları ve yanıtlarını duymayı en çok hak edenlerin bu günlüğü takip edenler olduğunu düşünerek bu kısa röportajı günlük üzerinden de yayınlayayım dedim (hem ne bileyim, "_aa biz seni yanlış tanımışız_" türünden bir yanlış anlaşma varsa geç olmadan çıksın meydana).
 
-Fakat röportaja geçmeden önce, resimlerine bakmaya gelenler eli boş dönmesin diye bir fotoğraf&#8230;
+Fakat röportaja geçmeden önce, resimlerine bakmaya gelenler eli boş dönmesin diye bir fotoğraf...
 
-Bu fotoğrafı haftalar önce French Quarter&#8217;dan aceleyle eve dönmeye çalışırken çekmiştim. Acele etmemin sebebi de başlamak üzere olan yağmurdu. New Orleans&#8217;ta yağmur bulutları çizgi filmlerdeki gibi hareket ediyorlar. Yağmurun size geldiğini resmen görebiliyorsunuz. Veya mesela arabayla girerken bir anda sağanak yağmur duruyor, önünüze baktığınızda güneşi, dikiz aynasından yağmuru görebiliyorsunuz, vesaire. Teorik olarak mevzunun bu şekilde gerçekleşiyor olmasında bir gariplik yok elbette, fakat işin pratiğinin bu kadar net ve keskin olabildiğine ilk kez New Orleans&#8217;ta şahit oldum. Aşağıdaki fotoğrafta da Bourbon Sokağı&#8217;nın sonundan haldır haldır gelen yağmuru görüyorsunuz (önde ise Saints aşığı iki sevgili kavga ediyor; ne az sonra ıslanacaklarından haberleri var ne de Saints&#8217;in [birkaç ay sonra](http://meren.org/blog/2010/02/super-bowl-esnasinda-french-quarter-new-orleans/) Super Bowl&#8217;u kazanacağından):
+Bu fotoğrafı haftalar önce French Quarter'dan aceleyle eve dönmeye çalışırken çekmiştim. Acele etmemin sebebi de başlamak üzere olan yağmurdu. New Orleans'ta yağmur bulutları çizgi filmlerdeki gibi hareket ediyorlar. Yağmurun size geldiğini resmen görebiliyorsunuz. Veya mesela arabayla girerken bir anda sağanak yağmur duruyor, önünüze baktığınızda güneşi, dikiz aynasından yağmuru görebiliyorsunuz, vesaire. Teorik olarak mevzunun bu şekilde gerçekleşiyor olmasında bir gariplik yok elbette, fakat işin pratiğinin bu kadar net ve keskin olabildiğine ilk kez New Orleans'ta şahit oldum. Aşağıdaki fotoğrafta da Bourbon Sokağı'nın sonundan haldır haldır gelen yağmuru görüyorsunuz (önde ise Saints aşığı iki sevgili kavga ediyor; ne az sonra ıslanacaklarından haberleri var ne de Saints'in [birkaç ay sonra](http://meren.org/blog/2010/02/super-bowl-esnasinda-french-quarter-new-orleans/) Super Bowl'u kazanacağından):
 
 <table border="0" width="100%">
   <tr>
@@ -34,7 +34,7 @@ Bu fotoğrafı haftalar önce French Quarter&#8217;dan aceleyle eve dönmeye ça
   </tr>
 </table>
 
-Peki. Görkem Keser&#8217;in soruları ve benim yanıtlarım burada:
+Peki. Görkem Keser'in soruları ve benim yanıtlarım burada:
 
 <div style="margin-left: 100px; margin-right: 100px; padding-left: 20px; padding-right: 20px; border-left: 1px #DDD solid;border-right: 1px #DDD solid;">
   <blockquote>
@@ -74,7 +74,7 @@ Peki. Görkem Keser&#8217;in soruları ve benim yanıtlarım burada:
   </blockquote>
   
   <p>
-    Kimi yazılar diğerlerine nazaran daha az okunuyor. Az okunanlar ise genellikle okunmayı -kimi çok okunanlara göre- daha çok hak edenler oluyor. &#8220;Hayatın bir diğer cilvesi&#8221; diyor ve geçiyorum. Bir şeylerden olumsuz olarak etkilenmekte çok zorlanan bir insanım :(
+    Kimi yazılar diğerlerine nazaran daha az okunuyor. Az okunanlar ise genellikle okunmayı -kimi çok okunanlara göre- daha çok hak edenler oluyor. "Hayatın bir diğer cilvesi" diyor ve geçiyorum. Bir şeylerden olumsuz olarak etkilenmekte çok zorlanan bir insanım :(
   </p>
   
   <blockquote>
@@ -102,4 +102,4 @@ Peki. Görkem Keser&#8217;in soruları ve benim yanıtlarım burada:
   </p>
 </div>
 
-Ayrıca Görkem Keser ve Güventürk Görgülü&#8217;nün konuştukları tüm günlüklerden derledikleri haber burada: <http://www.habervesaire.com/haber/1771/>
+Ayrıca Görkem Keser ve Güventürk Görgülü'nün konuştukları tüm günlüklerden derledikleri haber burada: <http://www.habervesaire.com/haber/1771/>

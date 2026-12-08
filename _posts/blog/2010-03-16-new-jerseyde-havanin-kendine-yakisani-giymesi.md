@@ -1,6 +1,6 @@
 ---
 id: 1269
-title: 'New Jersey&#8217;de Havanın Kendine Yakışanı Giymesi'
+title: "New Jersey'de Havanın Kendine Yakışanı Giymesi"
 date: 2010-03-16T07:01:50+00:00
 author: A. Murat Eren
 layout: post
@@ -22,9 +22,9 @@ tags:
   - new york
   - princeton
 ---
-Geçen hafta, eski dost Çağlar&#8217;ı kısa bir süre önce çalışmaya başladığı Princeton Üniversitesi&#8217;nde ziyaret etmek için New Jersey&#8217;e gittim. Fakat hava bize öyle bir oyun oynadı ki anlatamam. 3 gün boyunca yağmur yağdı, seller aktı, Meren ve Çağlar da camdan baktı. Öyle böyle değil.
+Geçen hafta, eski dost Çağlar'ı kısa bir süre önce çalışmaya başladığı Princeton Üniversitesi'nde ziyaret etmek için New Jersey'e gittim. Fakat hava bize öyle bir oyun oynadı ki anlatamam. 3 gün boyunca yağmur yağdı, seller aktı, Meren ve Çağlar da camdan baktı. Öyle böyle değil.
 
-Çağlar ile [Pardus](http://www.pardus.org.tr)&#8216;ta çalıştığımız dönemde aynı evde yaşamış, bu birkaç yıllık süreçte hafta sonları filan da dahil olmak üzere neredeyse tüm vaktimizi bir arada geçirmiş, daha sonra hasbelkader ayrı yollara gidince araya giren mesafeler yüzünden uzun süre görüşememiştik. Şimdi ise kendisi -neredeyse- ayağıma gelmişti. Dolayısıyla hava koşullarına, işlerin yoğunluğuna filan aldırmadan yarattığım ilk boşlukta kendisini görmeye gittim.
+Çağlar ile [Pardus](http://www.pardus.org.tr)'ta çalıştığımız dönemde aynı evde yaşamış, bu birkaç yıllık süreçte hafta sonları filan da dahil olmak üzere neredeyse tüm vaktimizi bir arada geçirmiş, daha sonra hasbelkader ayrı yollara gidince araya giren mesafeler yüzünden uzun süre görüşememiştik. Şimdi ise kendisi -neredeyse- ayağıma gelmişti. Dolayısıyla hava koşullarına, işlerin yoğunluğuna filan aldırmadan yarattığım ilk boşlukta kendisini görmeye gittim.
 
 <table border="0" width="100%">
   <tr>
@@ -34,7 +34,7 @@ Geçen hafta, eski dost Çağlar&#8217;ı kısa bir süre önce çalışmaya ba�
   </tr>
 </table>
 
-Çağlar&#8217;ı görmeye gidince anladım ki Amerika&#8217;nın en eski dördüncü üniversitesi olan Princeton Üniversitesi&#8217;nin kampüsü de çok leziz imiş. &#8220;_Eskiye rağbet olsa bit pazarına nur yağardı_&#8221; diyebilirsiniz, fakat neo-gotik mimarinin izlerine kampüs içerisinde her yerde rastlamak mümkün. Belki biraz da havanın mendeburluğunun etkisi ile olacak, kampüs içinde her yürüyüşümüzde az ilerden bir şövalye atı ile geçecekmiş tedirginliğini üzerimden bir türlü atamadım (bu süreçte [John Nash](http://en.wikipedia.org/wiki/John_Forbes_Nash,_Jr.)&#8216;e daha bir kanım ısındı).
+Çağlar'ı görmeye gidince anladım ki Amerika'nın en eski dördüncü üniversitesi olan Princeton Üniversitesi'nin kampüsü de çok leziz imiş. "_Eskiye rağbet olsa bit pazarına nur yağardı_" diyebilirsiniz, fakat neo-gotik mimarinin izlerine kampüs içerisinde her yerde rastlamak mümkün. Belki biraz da havanın mendeburluğunun etkisi ile olacak, kampüs içinde her yürüyüşümüzde az ilerden bir şövalye atı ile geçecekmiş tedirginliğini üzerimden bir türlü atamadım (bu süreçte [John Nash](http://en.wikipedia.org/wiki/John_Forbes_Nash,_Jr.)'e daha bir kanım ısındı).
 
 <table border="0" width="100%">
   <tr>
@@ -64,7 +64,7 @@ Bu da Princeton Merkez Camii (rektör beyler burada ikamet ediyorlarmış):
   </tr>
 </table>
 
-Aşağıdaki bina da Nassau Hall. Princeton&#8217;ın en eski binası. 1754 yılında inşa edilmiş olan bina Amerikan Bağımsızlık Savaşı sırasında büyük rol oynamış (&#8220;_bir bina bir savaş sırasında nasıl bir &#8216;rol&#8217; oynayabilir meren? tarih öğretmeni mi oldun başımıza?_&#8221; dediğiniz duyar gibi oluyorum, fakat durmayacağım, evet, tarih öğretmeni oldum ben artık). Evet. Zamanında bizi de kuşatmaya kalkışmış olan pis İngiliz kuvvetlerine karşı yürütülen Amerikan Bağımsızlık Savaşı, henüz emperyalist olmayan Amerikan askerinin üstün gayreti ve kahraman mücadelesi ile 1783 yılında sona erip de &#8220;Şanlı Amerika Birleşik Devletleri&#8221; ilk kurulduğunda, Princeton bu genç ülkenin başkenti ilan edilmiş. Nassau Hall da devlet erkanına ev sahipliği yapan senato binası olmuş. Tabi Amerika emperyalizm yolunu tercih edince Ş harfi düşmüş, ŞABD, bildiğimiz ABD halini almış ve Nassau Hall da kaderine terk edilmiş (dikkatli bakarsanız kullanılmaya kullanılmaya nasıl da yosun tutuğunu görebilirsiniz):
+Aşağıdaki bina da Nassau Hall. Princeton'ın en eski binası. 1754 yılında inşa edilmiş olan bina Amerikan Bağımsızlık Savaşı sırasında büyük rol oynamış ("_bir bina bir savaş sırasında nasıl bir 'rol' oynayabilir meren? tarih öğretmeni mi oldun başımıza?_" dediğiniz duyar gibi oluyorum, fakat durmayacağım, evet, tarih öğretmeni oldum ben artık). Evet. Zamanında bizi de kuşatmaya kalkışmış olan pis İngiliz kuvvetlerine karşı yürütülen Amerikan Bağımsızlık Savaşı, henüz emperyalist olmayan Amerikan askerinin üstün gayreti ve kahraman mücadelesi ile 1783 yılında sona erip de "Şanlı Amerika Birleşik Devletleri" ilk kurulduğunda, Princeton bu genç ülkenin başkenti ilan edilmiş. Nassau Hall da devlet erkanına ev sahipliği yapan senato binası olmuş. Tabi Amerika emperyalizm yolunu tercih edince Ş harfi düşmüş, ŞABD, bildiğimiz ABD halini almış ve Nassau Hall da kaderine terk edilmiş (dikkatli bakarsanız kullanılmaya kullanılmaya nasıl da yosun tutuğunu görebilirsiniz):
 
 <table border="0" width="100%">
   <tr>
@@ -74,7 +74,7 @@ Aşağıdaki bina da Nassau Hall. Princeton&#8217;ın en eski binası. 1754 yıl
   </tr>
 </table>
 
-Sevgili okur, New Jersey&#8217;de geçirdiğim süre boyunca hangi camdan dışarı baktıysam aşağıdaki sahne ile karşılaştım:
+Sevgili okur, New Jersey'de geçirdiğim süre boyunca hangi camdan dışarı baktıysam aşağıdaki sahne ile karşılaştım:
 
 <table border="0" width="100%">
   <tr>
@@ -94,9 +94,9 @@ Sevgili okur, New Jersey&#8217;de geçirdiğim süre boyunca hangi camdan dışa
   </tr>
 </table>
 
-Bununla beraber, zamanında nice badireler atlatmış bir ikili olarak yağmurun bizi durdurmasına müsaade edemezdik&#8230; Aslına bakarsanız pek de güzel ederdik de, konuştuğumuz herkesin ağız birliği etmişcesine dile getirdiği &#8220;_evde ne işiniz var_&#8220;, &#8220;_ben kar fırtınası olsa bile çıkardım_&#8221; türünden eleştirilerine daha fazla dayanamadık. Biz de eskilerin bir öğretisi olan &#8220;_yemek buldun mu ye, dayak gördün mü kaç_&#8221; anlayışını &#8220;_yağmur yağdı mı saklan, durdu mu gez_&#8221; şeklinde uyarlayıp yola düştük. Hedefimiz trenle bir buçuk saat uzaklıkta olan New York idi (her şeyin yanında bu yolculuk bana, yeni sahip olduğum fakat kendisinden biraz daha kullandıktan sonra bahsedeceğim lensimi de deneme fırsatı verecekti. Zaten takip eden üç fotoğraftaki karşıtlık, keskinlik ve ton farkının dikkatli gözlerden kaçacağını sanmıyorum).
+Bununla beraber, zamanında nice badireler atlatmış bir ikili olarak yağmurun bizi durdurmasına müsaade edemezdik... Aslına bakarsanız pek de güzel ederdik de, konuştuğumuz herkesin ağız birliği etmişcesine dile getirdiği "_evde ne işiniz var_", "_ben kar fırtınası olsa bile çıkardım_" türünden eleştirilerine daha fazla dayanamadık. Biz de eskilerin bir öğretisi olan "_yemek buldun mu ye, dayak gördün mü kaç_" anlayışını "_yağmur yağdı mı saklan, durdu mu gez_" şeklinde uyarlayıp yola düştük. Hedefimiz trenle bir buçuk saat uzaklıkta olan New York idi (her şeyin yanında bu yolculuk bana, yeni sahip olduğum fakat kendisinden biraz daha kullandıktan sonra bahsedeceğim lensimi de deneme fırsatı verecekti. Zaten takip eden üç fotoğraftaki karşıtlık, keskinlik ve ton farkının dikkatli gözlerden kaçacağını sanmıyorum).
 
-Times Square&#8217;de şöyle bir etrafımıza baktım. Fotoğraf makinesinden memnun olmayan bir amca, Fotokritik&#8217;e gönderdiği koşulda &#8220;_bunun kadrajı eğri -2/-2/-2/-2_&#8221; şeklinde yorumlar alma ihtimali olan fotoğraflar çekiyor, ismi belki de Kâmuran olan eşi içinden &#8220;_Behsat bey, artık çeksen de gitsek_&#8221; diyordu. Belki Kâmuran teyze ve Behsat amcanın Ayça isminde bir kızları da vardı. Ama o kadarını bilmem mümkün değildi tabi (çünkü kadraj içerisinde Ayça olabilecek birisi yoktu):
+Times Square'de şöyle bir etrafımıza baktım. Fotoğraf makinesinden memnun olmayan bir amca, Fotokritik'e gönderdiği koşulda "_bunun kadrajı eğri -2/-2/-2/-2_" şeklinde yorumlar alma ihtimali olan fotoğraflar çekiyor, ismi belki de Kâmuran olan eşi içinden "_Behsat bey, artık çeksen de gitsek_" diyordu. Belki Kâmuran teyze ve Behsat amcanın Ayça isminde bir kızları da vardı. Ama o kadarını bilmem mümkün değildi tabi (çünkü kadraj içerisinde Ayça olabilecek birisi yoktu):
 
 <table border="0" width="100%">
   <tr>
@@ -106,7 +106,7 @@ Times Square&#8217;de şöyle bir etrafımıza baktım. Fotoğraf makinesinden m
   </tr>
 </table>
 
-Diğer tarafta ise olay yerine bir adet profesyonel fotoğrafçı ve onun reflektör tutan asistanı ile gelmiş olan bir model vardı. Onun da adı Berke idi. Behsat amca fotoğraf makinesinden, Berke bey ise fotoğrafçısından memnun değildi. &#8220;_Yani ben sana daha ne yapayım bilemiyorum ki Muzafferciğim_&#8221; diyordu sanki. Muhtemelen bir poz alma / poz verme durumu söz konusu idi. Eh. New York büyük bir şehirdi, burada kimse kimsenin gönlünü yapamıyordu. Alışmak lazımdı. Berke beyden çok daha deneyimli olan Muzaffer bey ona anlayışlı bir ifade ile bakıyordu.
+Diğer tarafta ise olay yerine bir adet profesyonel fotoğrafçı ve onun reflektör tutan asistanı ile gelmiş olan bir model vardı. Onun da adı Berke idi. Behsat amca fotoğraf makinesinden, Berke bey ise fotoğrafçısından memnun değildi. "_Yani ben sana daha ne yapayım bilemiyorum ki Muzafferciğim_" diyordu sanki. Muhtemelen bir poz alma / poz verme durumu söz konusu idi. Eh. New York büyük bir şehirdi, burada kimse kimsenin gönlünü yapamıyordu. Alışmak lazımdı. Berke beyden çok daha deneyimli olan Muzaffer bey ona anlayışlı bir ifade ile bakıyordu.
 
 <table border="0" width="100%">
   <tr>
@@ -116,7 +116,7 @@ Diğer tarafta ise olay yerine bir adet profesyonel fotoğrafçı ve onun reflek
   </tr>
 </table>
 
-Bu tip şeyler Çağlar&#8217;ın canını sıkmaya elbette yetmiyordu.
+Bu tip şeyler Çağlar'ın canını sıkmaya elbette yetmiyordu.
 
 <table border="0" width="100%">
   <tr>
@@ -126,7 +126,7 @@ Bu tip şeyler Çağlar&#8217;ın canını sıkmaya elbette yetmiyordu.
   </tr>
 </table>
 
-Sonra yine yağmur başladı. Sonra yine durdu. SoHo&#8217;ya gittik. Oradan China Town&#8217;a yürüdük. Yerini yolda &#8220;_merhaba, burada yaşıyorsunuz belli ki, acaba bize yemek yemek için nereyi tavsiye edersiniz?_&#8221; diyerek öğrendiğim salaş bir restoranda Çin yemeği yedikten sonra kendimizi Brooklyn Köprüsü&#8217;nde bulduk. Biz donarken kısacık şortlu abla ve abilerin nasıl da koştuklarına bakıp &#8220;_vay be_&#8221; dedik (&#8220;_merenbey de hep bikinili fotoğraf koyuyor_&#8221; diye kızmayın diye onları koymuyorum).
+Sonra yine yağmur başladı. Sonra yine durdu. SoHo'ya gittik. Oradan China Town'a yürüdük. Yerini yolda "_merhaba, burada yaşıyorsunuz belli ki, acaba bize yemek yemek için nereyi tavsiye edersiniz?_" diyerek öğrendiğim salaş bir restoranda Çin yemeği yedikten sonra kendimizi Brooklyn Köprüsü'nde bulduk. Biz donarken kısacık şortlu abla ve abilerin nasıl da koştuklarına bakıp "_vay be_" dedik ("_merenbey de hep bikinili fotoğraf koyuyor_" diye kızmayın diye onları koymuyorum).
 
 <table border="0" width="100%">
   <tr>
@@ -136,4 +136,4 @@ Sonra yine yağmur başladı. Sonra yine durdu. SoHo&#8217;ya gittik. Oradan Chi
   </tr>
 </table>
 
-Sonra döndük. Gelme sırasını Çağlar&#8217;a başarı ile devrettikten sonra New Orleans&#8217;a döndüm. Meğersem bir ton iş beni bekliyormuştu.
+Sonra döndük. Gelme sırasını Çağlar'a başarı ile devrettikten sonra New Orleans'a döndüm. Meğersem bir ton iş beni bekliyormuştu.

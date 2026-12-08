@@ -1,6 +1,6 @@
 ---
 id: 1316
-title: 'Elizabeth &#038; Michael'
+title: 'Elizabeth & Michael'
 date: 2010-04-03T09:07:44+00:00
 author: A. Murat Eren
 layout: post
@@ -21,7 +21,7 @@ tags:
 ---
 Geçenlerde yine bir evlilik merasimini fotoğraflıyordum. Scott gelin, nedime ve saz arkadaşlarının hazırlıkları ile ilgilenirken bana da damat, sağdıç ve saz arkadaşları düştü. Gelin ve damadın evlilik günü kiliseden önce birbirlerini görmelerinin uğursuzluk getirdiğine inanıldığı için gelin ve damat çoğunlukla ayrı ayrı yerlerde hazırlanıyorlar.
 
-Damat giller pek leziz bir evde oturuyorlardı. Kiliseden sonraki resepsiyon için de evlerinin bahçelerini kullanmaya karar vermişlerdi. Bahçedeki çadırın açıklaması o. Amerikan bayrağının yanındaki bayrak da New Orleans&#8217;ın Amerikan Fisbal takımı olan Saints&#8217;e ait. Hatırlayacağınız gibi Saints, bu sene Amerikan Turkcell süper fisbal ligini duman ederek [birincilik telini evine götürmeye](http://meren.org/blog/2010/02/super-bowl-esnasinda-french-quarter-new-orleans/) hak kazanmıştı. O yüzden dalgalan sen de şafaklar gibi ey şanlı şampiyın Saints diyor ve bu bayrakları her evde görmeyi yadırgamıyoruz.
+Damat giller pek leziz bir evde oturuyorlardı. Kiliseden sonraki resepsiyon için de evlerinin bahçelerini kullanmaya karar vermişlerdi. Bahçedeki çadırın açıklaması o. Amerikan bayrağının yanındaki bayrak da New Orleans'ın Amerikan Fisbal takımı olan Saints'e ait. Hatırlayacağınız gibi Saints, bu sene Amerikan Turkcell süper fisbal ligini duman ederek [birincilik telini evine götürmeye](http://meren.org/blog/2010/02/super-bowl-esnasinda-french-quarter-new-orleans/) hak kazanmıştı. O yüzden dalgalan sen de şafaklar gibi ey şanlı şampiyın Saints diyor ve bu bayrakları her evde görmeyi yadırgamıyoruz.
 
 <table border="0" width="100%">
   <tr>
@@ -51,7 +51,7 @@ Köpekleri de benim gibi ne yapacağını bilemiyor olacak bir süre benim peşi
   </tr>
 </table>
 
-Bu merasimi en çok eldivenleri ile hatırlayacak olabilirim. Her merasimde nedime ve sağdıç daha önceden gelin ve damat tarafından belirlenen elbiseleri giyiyorlar. Bu sefer birileri menüye eldivenleri de eklemişti belli ki. Sağdıç ve dadaşlar sürekli bu eldivenleri takıyor, daha sonra dayanamayıp çıkarıyorlardı. Havaya, eldivensiz huzursuz_,_ eldivenlerle ise rahatsız hissetmenin ikilemi hakimdi dostlar. Evet. Hava kurşun gibi ağır. Ben diyorum ki ona: takayım şu eldiveni layığıyla. O diyor ki bana: takarsan kül olursun, yana yana. Eh ama. Sen takmazsan &#8230; ben takmazsam &#8230; aah ah.
+Bu merasimi en çok eldivenleri ile hatırlayacak olabilirim. Her merasimde nedime ve sağdıç daha önceden gelin ve damat tarafından belirlenen elbiseleri giyiyorlar. Bu sefer birileri menüye eldivenleri de eklemişti belli ki. Sağdıç ve dadaşlar sürekli bu eldivenleri takıyor, daha sonra dayanamayıp çıkarıyorlardı. Havaya, eldivensiz huzursuz_,_ eldivenlerle ise rahatsız hissetmenin ikilemi hakimdi dostlar. Evet. Hava kurşun gibi ağır. Ben diyorum ki ona: takayım şu eldiveni layığıyla. O diyor ki bana: takarsan kül olursun, yana yana. Eh ama. Sen takmazsan ... ben takmazsam ... aah ah.
 
 <table border="0" width="100%">
   <tr>
@@ -71,7 +71,7 @@ Bu merasimi en çok eldivenleri ile hatırlayacak olabilirim. Her merasimde nedi
   </tr>
 </table>
 
-Pastanın epesinde muhteşem figürler varmış meğersem. İsveçli olsaymış olurmuş kişisinin son dokunuşları esnasında fark ettim. &#8220;_Yenir mi bunlar apla?_&#8221; diye sorasım geldi. Sonra çok akıllı bir insan olduğum için vazgeçtim (aynı şeyi çiçekler için sormak da aklıma gelmişti, ondan da vazgeçmiştim (siz o akıllıyı kafadan 2 ile çarpın yani)).
+Pastanın epesinde muhteşem figürler varmış meğersem. İsveçli olsaymış olurmuş kişisinin son dokunuşları esnasında fark ettim. "_Yenir mi bunlar apla?_" diye sorasım geldi. Sonra çok akıllı bir insan olduğum için vazgeçtim (aynı şeyi çiçekler için sormak da aklıma gelmişti, ondan da vazgeçmiştim (siz o akıllıyı kafadan 2 ile çarpın yani)).
 
 <table border="0" width="100%">
   <tr>
@@ -81,7 +81,7 @@ Pastanın epesinde muhteşem figürler varmış meğersem. İsveçli olsaymış 
   </tr>
 </table>
 
-Aşağıdaki fotoğrafta baba, elindeki listeyi kontrol ediyor. Düğün merasimleri öncesinde elinde arada bir göz atılması gereken bir kağıt ile gezen insan sayısında patlama yaşandığına inanıyorum. Kimi mikrofon kendisine geçtiği zaman ne söyleyeceğini, bir diğeri nelerin kontrol edilmesi gerektiğini okuyor elindekinden. Öyle ki ben elimde bir liste olmadığı için kendimi ziyadesiyle küçük hissediyorum mesela&#8230;  Asırlar sonra Gladyatör isimli bir Hollywood filminde oğlu tarafından boğularak öldürülecek olan sevimli ihtiyar Marcus Aurelius, bir yaverini ne zaman birileri ona iltifat ederse hemen kulağına eğilip &#8220;_sen yalnızca bir insansın, yalnızca bir insan (&#8216;you&#8217;re just a man, just a man&#8217;)_&#8221; demekle görevlendirmiş. Kendisini gereğinden fazla büyük görmemesi, aslında ne olduğunu unutmaması için. 2010 yılında benim için bunun karşılığı düğün merasimleri öncesi elimde bir liste olmadan dolaşmak işte. En nihayetinde ben de sadece bir insanım. Marcus Aurelius kına yaksın.
+Aşağıdaki fotoğrafta baba, elindeki listeyi kontrol ediyor. Düğün merasimleri öncesinde elinde arada bir göz atılması gereken bir kağıt ile gezen insan sayısında patlama yaşandığına inanıyorum. Kimi mikrofon kendisine geçtiği zaman ne söyleyeceğini, bir diğeri nelerin kontrol edilmesi gerektiğini okuyor elindekinden. Öyle ki ben elimde bir liste olmadığı için kendimi ziyadesiyle küçük hissediyorum mesela...  Asırlar sonra Gladyatör isimli bir Hollywood filminde oğlu tarafından boğularak öldürülecek olan sevimli ihtiyar Marcus Aurelius, bir yaverini ne zaman birileri ona iltifat ederse hemen kulağına eğilip "_sen yalnızca bir insansın, yalnızca bir insan ('you're just a man, just a man')_" demekle görevlendirmiş. Kendisini gereğinden fazla büyük görmemesi, aslında ne olduğunu unutmaması için. 2010 yılında benim için bunun karşılığı düğün merasimleri öncesi elimde bir liste olmadan dolaşmak işte. En nihayetinde ben de sadece bir insanım. Marcus Aurelius kına yaksın.
 
 <table border="0" width="100%">
   <tr>

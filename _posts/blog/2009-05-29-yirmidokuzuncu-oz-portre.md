@@ -17,7 +17,7 @@ tags:
   - meren
   - self portre
 ---
-Entropiye karşı umutsuz bir savaş veriyoruz ve hiç birimiz bu savaştan galip ayrılmayacağız. Eninde sonunda hepimiz Dünya&#8217;dan ödünç aldığımız molekülleri ona geri iade edeceğiz; pek keyifli duyulmasa da bu gerçeği zaman zaman hatırlamak bir şekilde hayatımızda yer etmiş bir sürü gereksizliği ortaya çıkarıp gözlerimizin önüne seriyor bence.
+Entropiye karşı umutsuz bir savaş veriyoruz ve hiç birimiz bu savaştan galip ayrılmayacağız. Eninde sonunda hepimiz Dünya'dan ödünç aldığımız molekülleri ona geri iade edeceğiz; pek keyifli duyulmasa da bu gerçeği zaman zaman hatırlamak bir şekilde hayatımızda yer etmiş bir sürü gereksizliği ortaya çıkarıp gözlerimizin önüne seriyor bence.
 
 <table border="0" width="100%">
   <tr>

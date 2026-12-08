@@ -25,7 +25,7 @@ Bu yazı daha önceki yazılardan birisinde bahsettiğim Pinhole mevzusunun digi
 
 İlk önce bir pinhole kamera ile çekilen görüntünün net olması için etkili olan -bir önceki yazıda da bahsi geçen- kriterlerin arasında nasıl bir ilişki olduğundan bahsedelim. Üstünkörü bir bakış ile pinhole deliğinin çapı ve bu deliğin sensöre olan uzaklığının netlik ile ilgili bir ilişki içerisinde olacağı optik ya da matematik konularından hoşlanan birisi tarafından kolayca görülebilir. Hatta aynı kişi biraz hayal meyal de olsa deliğin çapının, deliğin ışığa duyarlı yüzeye uzaklığının karekökü ile orantılı olduğunu da hissedebilir sanırım :)
 
-Optik konularında yaptığı alışmalar ile ün salmış olan Slovak bilim insanı Jozef Maximilián Petzval (1807 &#8211; 1891), yaptığı çalışmalar sonucunda bir Pinhe düzeneğinin net fotoğraflar üretbilmesi için delik çapı ve deliğin ışığa duyarlı yüzeye uzaklığı arasındaki bağıntıyı formulize etmiş (elleri dert görmesin):
+Optik konularında yaptığı alışmalar ile ün salmış olan Slovak bilim insanı Jozef Maximilián Petzval (1807 – 1891), yaptığı çalışmalar sonucunda bir Pinhe düzeneğinin net fotoğraflar üretbilmesi için delik çapı ve deliğin ışığa duyarlı yüzeye uzaklığı arasındaki bağıntıyı formulize etmiş (elleri dert görmesin):
 
 <p style="text-align: center;">
   <img class="aligncenter" style="margin: 0px auto 10px; display: block; text-align: center;" src="{{ site.baseurl }}/images/nikon-d70-ile-pinhole-37c667efddbefe1e9eec48477aefbcd1.png" border="0" alt="" />
@@ -41,7 +41,7 @@ Gördüğünüz gibi, deliğin açıldığı yüzeyin Z eksenindeki boyu, yani k
 
 Deliğin kaç milimetre olduğunu hesaplayabilmemiz için bilmemiz gereken değerlerden birisi olan _lambda_, yani sensörün duyarlı olduğu ışık dalgaboyunun değerini biliyoruz (CCD sensör üzerindeki IR-cut yüzey çıkartılmadığı durumda): **650nm**.
 
-Diğer bilinmeyen ise _f_, yani deliğin sensöre olan uzaklığı. Bu noktada aslında deliği nasıl bir şeye açacağımızı bilmemiz gerekiyor. Ben şimdilik Nikon&#8217;un body-cap&#8217;i yani hiç bir lens takılı değilken kameranın içine toz girmemesi için kullandığımız kapaktan faydalanarak bir pinhole yapacağımızı öngördüğüm için uzaklığı body-cap&#8217;ten sensöre kadarki mesafe olarak alıyorum. O da tüm digital Nikon&#8217;larda yaklaşık olarak **5.5cm**.
+Diğer bilinmeyen ise _f_, yani deliğin sensöre olan uzaklığı. Bu noktada aslında deliği nasıl bir şeye açacağımızı bilmemiz gerekiyor. Ben şimdilik Nikon'un body-cap'i yani hiç bir lens takılı değilken kameranın içine toz girmemesi için kullandığımız kapaktan faydalanarak bir pinhole yapacağımızı öngördüğüm için uzaklığı body-cap'ten sensöre kadarki mesafe olarak alıyorum. O da tüm digital Nikon'larda yaklaşık olarak **5.5cm**.
 
 Evet, bu veriler ışığında elde edilen verileri formüldek yerlerine yerleştirdiğimizde şöyle bir sonuç elde ediyoruz:
 
@@ -53,15 +53,15 @@ Evet, bu veriler ışığında elde edilen verileri formüldek yerlerine yerleş
   = 0.035cm<strong>
 d = 0.35mm</strong></pre>
 
-Yani, eğer Nikon bir body&#8217;nin body-cap&#8217;i dolaylarında bir deliğe sahip olacaksak, çekeceğimiz fotoğrafların net olması için bu deliğin çapının 0.35mm, yani milimetrenin üçte biri büyüklüğünde olması gerekiyormuş.
+Yani, eğer Nikon bir body'nin body-cap'i dolaylarında bir deliğe sahip olacaksak, çekeceğimiz fotoğrafların net olması için bu deliğin çapının 0.35mm, yani milimetrenin üçte biri büyüklüğünde olması gerekiyormuş.
 
 Evet. Geldiğimiz nokta itibarı ile kullanacağımız yüzey üzerine, çok küçük uzunluklardan bahsediyor olsak da yaklaşık olarak ne kadarlık bir delik açtığımızda çekeceğimiz fotoğrafların net çıkacağını biliyoruz.
 
 Peki ya lensin görüş açısı?
 
-Bu tamamen pinhole lensin sensöre olan uzaklığı ile ilgili. Nikon için yapılabilecek pinhole lensler cihazın fiziksel sınırları nedeni ile 5 santimetreden daha yakın olamıyor sensöre (body-cap&#8217;e takılan içbükey malzemeler ile son fiziksel sınır zorlanıyor, fakat daha fazla yaklaşmasının önünde hiç bir şeye çarpmadan inip kalkmak zorunda olan bir &#8220;ayna&#8221; engeli var; makinenizin içine bakıp çekim esnasında nasıl çalıştığını hayal ederseniz kolayca neden 5 santimetreden daha fazla yaklaşamadığımızı anlarsınız, elbette bunun da hacky yolları var, fakat bu noktada zaten risk altında olan makinemizi daha fazla riske atmak istemiyoruz).
+Bu tamamen pinhole lensin sensöre olan uzaklığı ile ilgili. Nikon için yapılabilecek pinhole lensler cihazın fiziksel sınırları nedeni ile 5 santimetreden daha yakın olamıyor sensöre (body-cap'e takılan içbükey malzemeler ile son fiziksel sınır zorlanıyor, fakat daha fazla yaklaşmasının önünde hiç bir şeye çarpmadan inip kalkmak zorunda olan bir "ayna" engeli var; makinenizin içine bakıp çekim esnasında nasıl çalıştığını hayal ederseniz kolayca neden 5 santimetreden daha fazla yaklaşamadığımızı anlarsınız, elbette bunun da hacky yolları var, fakat bu noktada zaten risk altında olan makinemizi daha fazla riske atmak istemiyoruz).
 
-Deliğin sensöre olan uzaklığını değiştiremiyor olduğumuza ve sensör alanı da sabit olduğuna göre (16mmx24mm) yapabileceğimiz bir şey yok. Elimizdeki pinhole lens bu koşullarda, yaklaşık 70-75mm&#8217;lik bir objektifin görüş açısına sahip oluyor (bu bilgi benim kendi gözlemlerim sonucu elde ettiğim bir veri, bunu sonraki haftalarda fırsat bulduğumda basit şekilde formulize etmeyi düşünüyorum, daha önceden etmiş olan birisi varsa öğrenmek isterim).
+Deliğin sensöre olan uzaklığını değiştiremiyor olduğumuza ve sensör alanı da sabit olduğuna göre (16mmx24mm) yapabileceğimiz bir şey yok. Elimizdeki pinhole lens bu koşullarda, yaklaşık 70-75mm'lik bir objektifin görüş açısına sahip oluyor (bu bilgi benim kendi gözlemlerim sonucu elde ettiğim bir veri, bunu sonraki haftalarda fırsat bulduğumda basit şekilde formulize etmeyi düşünüyorum, daha önceden etmiş olan birisi varsa öğrenmek isterim).
 
 Fakat bir başka sorun daha var, sensör yüzeyimiz çok küçük ve lens sensöre çok uzak. Bu yüzden pinhole etkisi olan, fotoğrafın köşelerinde bir karaltı ve ortasından uzaklaştıkça artan optik bozulma ile bizim fotoğraflarımızda karşılaşmıyoruz. Bunun nedeni üzerinde delik açılan malzemenin kalınlığı ile ilgili. Bunun nedeninin daha kolay anlaşılabilmesi ve kıyaslanabilmesi için üşenmedim ve buraya kadar okumuş olan siz meraklılar için iki adet çizim hazırladım:
 

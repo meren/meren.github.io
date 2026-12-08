@@ -22,21 +22,21 @@ tags:
 ---
 Efendim, bu satırları sizlere [erteleye erteleye bir hâl ol](http://meren.org/blog/2010/02/bir-procrastination-hikayesi-krew-du-vieux/)up da son üç günde hazırlandığım sunumdan çıkmış bir Meren olarak yazıyorum. Nedenini anlayamadığım bir şekilde ve hatta kendisini komik duruma düşürme pahasına sürekli her söylediğime muhalefet etmeye gayret eden bir istatistik profesörüne rağmen, sunumum mükemmel geçti.
 
-Fakat işin biyoloji kısmını anlatırken bilgisayarcılar, bilgisayar kısmını anlatırken biyologlar uyuyacak gibi baktılar bana&#8230; Halbuki bir biyolokman hekim olan ve bilgisayar konusundaki birikimi oradaki biyologlardan çok da fazla olmayan [Duygu](http://www.biyolokum.com/) kişisini Pazar gecesi alçıya alıp sunumumun provası için kobay olarak kullandığımda her şeyi çatır çatır anlamıştı&#8230; Peki bu gün insanlar uyumaya neden bu kadar hazırlardı?
+Fakat işin biyoloji kısmını anlatırken bilgisayarcılar, bilgisayar kısmını anlatırken biyologlar uyuyacak gibi baktılar bana... Halbuki bir biyolokman hekim olan ve bilgisayar konusundaki birikimi oradaki biyologlardan çok da fazla olmayan [Duygu](http://www.biyolokum.com/) kişisini Pazar gecesi alçıya alıp sunumumun provası için kobay olarak kullandığımda her şeyi çatır çatır anlamıştı... Peki bu gün insanlar uyumaya neden bu kadar hazırlardı?
 
-Çünkü, hepsi akşamdan kalma idi&#8230;
+Çünkü, hepsi akşamdan kalma idi...
 
-Evet. Dün gece güzide New Orleansçığımızın biricik Amerikan futbolu takımı [New Orleans Saints](http://en.wikipedia.org/wiki/New_Orleans_Saints), tarihinde ilk kez Amerika içinde çok büyük bir anlamı olan [Super Bowl](http://en.wikipedia.org/wiki/Super_bowl)&#8216;u kazanmış ve adını tarihe altın harflerle yazdırmıştı. Eğlenceler sabaha kadar sürmüş, New Orleans bu geceyi uykusuz geçirmişti&#8230; İşte benim semineri dinleyen insanlar ben onlara soyoluş ağaçlarından, ya da eigenvector&#8217;lerden bahsederken bana &#8220;_acaba sussan biz de iki dakika ağız tadıyla uyusak mı_&#8221; diyen gözlerle bakmalarının ardında yatan sebep buydu.
+Evet. Dün gece güzide New Orleansçığımızın biricik Amerikan futbolu takımı [New Orleans Saints](http://en.wikipedia.org/wiki/New_Orleans_Saints), tarihinde ilk kez Amerika içinde çok büyük bir anlamı olan [Super Bowl](http://en.wikipedia.org/wiki/Super_bowl)'u kazanmış ve adını tarihe altın harflerle yazdırmıştı. Eğlenceler sabaha kadar sürmüş, New Orleans bu geceyi uykusuz geçirmişti... İşte benim semineri dinleyen insanlar ben onlara soyoluş ağaçlarından, ya da eigenvector'lerden bahsederken bana "_acaba sussan biz de iki dakika ağız tadıyla uyusak mı_" diyen gözlerle bakmalarının ardında yatan sebep buydu.
 
-Amerika&#8217;nın Kuzeyi de böyle midir bilemiyorum, fakat Güney insanları için futbol anormal mühim bir şey. New Orleans&#8217;ta yaşayan Amerikalıların istisnasız her birinin Beşiktaş&#8217;ın Çarşı taraftar kitlesi kadar takımının yanında, ona her koşulda destek olan, ortalarda sürekli takımının tişörtü, şortu, şapkası ya da saç bandı ile dolaşan insanlar olduğunu söyleyebilirim&#8230; Bu elbette, hayatının neredeyse hiçbir aşamasında takım tutmamış olan benim anlayabileceğim bir motivasyon değil.
+Amerika'nın Kuzeyi de böyle midir bilemiyorum, fakat Güney insanları için futbol anormal mühim bir şey. New Orleans'ta yaşayan Amerikalıların istisnasız her birinin Beşiktaş'ın Çarşı taraftar kitlesi kadar takımının yanında, ona her koşulda destek olan, ortalarda sürekli takımının tişörtü, şortu, şapkası ya da saç bandı ile dolaşan insanlar olduğunu söyleyebilirim... Bu elbette, hayatının neredeyse hiçbir aşamasında takım tutmamış olan benim anlayabileceğim bir motivasyon değil.
 
-Zaten tam da bu nedenle, insanlar TV&#8217;leri başında Saints&#8217;in [Indianapolis Colts](http://en.wikipedia.org/wiki/Indianapolis_Colts)&#8216;a karşı verdiği birincilik teli mücadelesini büyük bir heyecanla izlerken ben, laboratuvarda, bildiğiniz inek misali çalışıyordum. Maç filan da hiç umurumda değildi.
+Zaten tam da bu nedenle, insanlar TV'leri başında Saints'in [Indianapolis Colts](http://en.wikipedia.org/wiki/Indianapolis_Colts)'a karşı verdiği birincilik teli mücadelesini büyük bir heyecanla izlerken ben, laboratuvarda, bildiğiniz inek misali çalışıyordum. Maç filan da hiç umurumda değildi.
 
-Fakat bir baktım Türkiye&#8217;den bir takım dostlar FriendFeed, Twitter, Facebook gibi sosyal mecralarda maçı takip etmeye, yorumlamaya başlamışlar. Bunu da görünce &#8220;_acaba,_ &#8221; dedim kendi kendime sevgili okur, ve devam ettim: &#8220;_gerçekten önemli bir şey mi kaçırıyorum lan?_&#8221; (kendi kendime konuşurken hep böyle sert bir mizacım vardır).
+Fakat bir baktım Türkiye'den bir takım dostlar FriendFeed, Twitter, Facebook gibi sosyal mecralarda maçı takip etmeye, yorumlamaya başlamışlar. Bunu da görünce "_acaba,_ " dedim kendi kendime sevgili okur, ve devam ettim: "_gerçekten önemli bir şey mi kaçırıyorum lan?_" (kendi kendime konuşurken hep böyle sert bir mizacım vardır).
 
 Neyse. Arabaya atlayıp eve gittim. Yol boyunca sokakların bomboş olduğunu, marketlerin, restoranların kapalı olduğunu şaşkınlıkla fark ettim. Tam anlamı ile in cin top oynuyordu. Bir anda şunu idrak ettim: Bu kadar büyük bir azimle tek bir hadiseye odaklanmış bir şehrin içerisinde bu hadiseye hiçbir ilgi göstermeden gezmek, fırtına tehlikesi yüzünden boşaltılmış bir şehrin sokaklarında Avarel misali dolaşmaktan farksızdı. Bir fotoğraf sever olarak bu olayı belgelemek, bir nevî benim vazifemdi.
 
-Duygu&#8217;yu da kandırdım ve beraber dışarı çıktık. Hedefimiz French Quarter idi. Fakat giderken arabayı durdurup bomboş Canal Street&#8217;in bir fotoğrafını çektim:
+Duygu'yu da kandırdım ve beraber dışarı çıktık. Hedefimiz French Quarter idi. Fakat giderken arabayı durdurup bomboş Canal Street'in bir fotoğrafını çektim:
 
 <table border="0" width="100%">
   <tr>
@@ -46,7 +46,7 @@ Duygu&#8217;yu da kandırdım ve beraber dışarı çıktık. Hedefimiz French Q
   </tr>
 </table>
 
-Canal Street hadi neyse, [Cafe du Monde](http://en.wikipedia.org/wiki/Cafe_du_monde)&#8216;a ne demeli:
+Canal Street hadi neyse, [Cafe du Monde](http://en.wikipedia.org/wiki/Cafe_du_monde)'a ne demeli:
 
 <table border="0" width="100%">
   <tr>
@@ -56,7 +56,7 @@ Canal Street hadi neyse, [Cafe du Monde](http://en.wikipedia.org/wiki/Cafe_du_mo
   </tr>
 </table>
 
-Bu arada Cafe du Monde&#8217;ın çalışanları mekânın tam karşısındaki bir lokantanın camından maçı izlemeye çalışıyorlardı:
+Bu arada Cafe du Monde'ın çalışanları mekânın tam karşısındaki bir lokantanın camından maçı izlemeye çalışıyorlardı:
 
 <table border="0" width="100%">
   <tr>
@@ -66,7 +66,7 @@ Bu arada Cafe du Monde&#8217;ın çalışanları mekânın tam karşısındaki b
   </tr>
 </table>
 
-&#8220;_Vay anasını_&#8221; diyerek [French Quarter](http://en.wikipedia.org/wiki/French_Quarter)&#8216;ın içlerine doğru gitmeye başladık. [Bourbon Street](http://www.youtube.com/watch?v=5yO_P0ZmuBc)&#8216;e, çığlıklara ve ışıklara doğru ilerliyorduk. Yol üzerinde rastladığımız barlar hiçbir yerde olmayan insanların aslında nerede olduklarına dair fikir veriyordu:
+"_Vay anasını_" diyerek [French Quarter](http://en.wikipedia.org/wiki/French_Quarter)'ın içlerine doğru gitmeye başladık. [Bourbon Street](http://www.youtube.com/watch?v=5yO_P0ZmuBc)'e, çığlıklara ve ışıklara doğru ilerliyorduk. Yol üzerinde rastladığımız barlar hiçbir yerde olmayan insanların aslında nerede olduklarına dair fikir veriyordu:
 
 <table border="0" width="100%">
   <tr>
@@ -96,7 +96,7 @@ Sokak üzerindeki kalabalığa, içine adım atılamayacak kadar dolmuş olan ba
   </tr>
 </table>
 
-Bu arada ben de bir yandan fotoğraf çekiyor bir yandan da maçtan geri kalmıyordum (bu şüphesiz benim maçı hiç izlemeyip sırf fotoğraf çektiğimi [düşünecek olan](http://twitter.com/erkantekman/status/8795678280) Erkan Tekman&#8217;ı ziyadesiyle utandıracaktı :p).
+Bu arada ben de bir yandan fotoğraf çekiyor bir yandan da maçtan geri kalmıyordum (bu şüphesiz benim maçı hiç izlemeyip sırf fotoğraf çektiğimi [düşünecek olan](http://twitter.com/erkantekman/status/8795678280) Erkan Tekman'ı ziyadesiyle utandıracaktı :p).
 
 Başlarda geride başlayan Saints arayı kapatmakla kalmamış, neredeyse şampiyonluğunu garantiler şekilde öne geçmeyi başarmıştı. Maçın bitmesine sadece dakikalar vardı.
 
@@ -108,7 +108,7 @@ Başlarda geride başlayan Saints arayı kapatmakla kalmamış, neredeyse şampi
   </tr>
 </table>
 
-İnsanlar hafiften kutlama havasına girmeye başlamışlardı. Fakat ortama garip bir sükûnet hakimdi; dersiniz ki insanların üzerine &#8220;_44 yıl sabrettik, maçın sonuna kadar da bekleriz_&#8221; türünden bir sabır hasıl olmuştu. Herkes birbirine tebessüm ediyordu, fakat bağırıp çağırmacılık, puroları yakmacılık henüz yok, at hırsızı gibi dolanmak vardı.
+İnsanlar hafiften kutlama havasına girmeye başlamışlardı. Fakat ortama garip bir sükûnet hakimdi; dersiniz ki insanların üzerine "_44 yıl sabrettik, maçın sonuna kadar da bekleriz_" türünden bir sabır hasıl olmuştu. Herkes birbirine tebessüm ediyordu, fakat bağırıp çağırmacılık, puroları yakmacılık henüz yok, at hırsızı gibi dolanmak vardı.
 
 <table border="0" width="100%">
   <tr>
@@ -118,7 +118,7 @@ Başlarda geride başlayan Saints arayı kapatmakla kalmamış, neredeyse şampi
   </tr>
 </table>
 
-Bu arada yoldan şu tişörtün geçtiğini gördüm (birileri, &#8220;_birileri bu tişörtü kesin alır_&#8221; diyerek girişimciliğin gözüne vurmuştu) (daha çekerken bu fotoğrafı çok beğendim ve içimden kendimi -şımartmadan- aferinledim):
+Bu arada yoldan şu tişörtün geçtiğini gördüm (birileri, "_birileri bu tişörtü kesin alır_" diyerek girişimciliğin gözüne vurmuştu) (daha çekerken bu fotoğrafı çok beğendim ve içimden kendimi -şımartmadan- aferinledim):
 
 <table border="0" width="100%">
   <tr>
@@ -138,7 +138,7 @@ Duygu bir ara içecek bir şeyler almak için yanımdan ayrılınca fırsat bu f
   </tr>
 </table>
 
-Ona kıvrak bir hareketle boyun askımda yazan Nikon yazısını gösterince işler değişti (muhtemelen beni Canon&#8217;cu sanmıştı).
+Ona kıvrak bir hareketle boyun askımda yazan Nikon yazısını gösterince işler değişti (muhtemelen beni Canon'cu sanmıştı).
 
 <table border="0" width="100%">
   <tr>
@@ -150,7 +150,7 @@ Ona kıvrak bir hareketle boyun askımda yazan Nikon yazısını gösterince iş
 
 Tam kendisinde çektiğim fotoğrafları gösterecektim ki Duygu geri geldi. Belki bir kavgaya tutuşurlar diye umdum, lakin birlik ve beraberlik havası bir tavus kuşu yüzünden bozulamayacak kadar sağlamdı (belli ki kızların benim için kavga ettiği günler çook geride kalmıştı, eh, ne yapaydım, sağlık olsundu).
 
-O sırada maç resmi olarak sona erdi. Bourbon Street&#8217;ten çığlıklar yükselmeye başladı. Ama öyle böyle değil. İnsanlar bir anda çılgına döndüler.
+O sırada maç resmi olarak sona erdi. Bourbon Street'ten çığlıklar yükselmeye başladı. Ama öyle böyle değil. İnsanlar bir anda çılgına döndüler.
 
 <table border="0" width="100%">
   <tr>
@@ -180,7 +180,7 @@ Bir dakika sonra ise ortalık mahşer yerine dönmüştü. Adım atacak yer yokt
   </tr>
 </table>
 
-Açıkçası dün gece Saints&#8217;in [birincilik telini](http://sozluk.sourtimes.org/show.asp?t=birincilik+teli) kazanması dışında başka bir takım &#8220;ilk&#8221;lere de tanık oldum. Arabaların önünü kesip &#8220;_WHO DAT?! [WHO DAT](http://en.wikipedia.org/wiki/Who_Dat%3F)?! çak bi beş, çak çak çak wohoooooo yeaaaaah_&#8221; diyen siyahlar, direklere çıkıp oralarda ağlayarak sevinen ablalar, vapurlar filan&#8230;
+Açıkçası dün gece Saints'in [birincilik telini](http://sozluk.sourtimes.org/show.asp?t=birincilik+teli) kazanması dışında başka bir takım "ilk"lere de tanık oldum. Arabaların önünü kesip "_WHO DAT?! [WHO DAT](http://en.wikipedia.org/wiki/Who_Dat%3F)?! çak bi beş, çak çak çak wohoooooo yeaaaaah_" diyen siyahlar, direklere çıkıp oralarda ağlayarak sevinen ablalar, vapurlar filan...
 
 <table border="0" width="100%">
   <tr>
@@ -200,7 +200,7 @@ Bu arada bu ülkede en çok saygı duyduğum şeylerden birisi yaşlıların da 
   </tr>
 </table>
 
-Dönüş yoluna koyulduğumuzda trafiğin tam anlamı ile felç olmasına sadece 5 dakika filan kalmıştı. Çünkü biz French Quarter&#8217;dan ayrılırken şehrin -içinde muhtemelen bir gün sonra katılacakları seminerde &#8216;_o son birayı içmeyecektik yav_&#8216; diyeceklerin de bulunduğu- geri kalanı, French Quarter&#8217;a doğru geliyordu.
+Dönüş yoluna koyulduğumuzda trafiğin tam anlamı ile felç olmasına sadece 5 dakika filan kalmıştı. Çünkü biz French Quarter'dan ayrılırken şehrin -içinde muhtemelen bir gün sonra katılacakları seminerde '_o son birayı içmeyecektik yav_' diyeceklerin de bulunduğu- geri kalanı, French Quarter'a doğru geliyordu.
 
 <table border="0" width="100%">
   <tr>

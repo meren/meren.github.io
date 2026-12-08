@@ -20,9 +20,9 @@ tags:
   - gezi
   - haber
 ---
-[Önceki günlük yazım](http://www.meren.org/blog/2009/07/bekle-bizi-artvin-geliyoruz/)ın ardından çıktığımız ve üç gün süren yorucu yolculuğumuzun ardından Barhal&#8217;a (Altıparmak Köyü) vardık, 5 gündür de buradayız (hatta sevgili [Bora Bilgin](http://benbugunbunuogrendim.blogspot.com/) ve ailesi de bizimle idi, onları da bu gün uğurladık)&#8230; Bu gün Kara Göl&#8217;e çıkmayı planlarken yağmur ve soğuk havanın azizliğine uğrayıp olduğumuz yere çakılınca fırsattan istifade edip bir kaç fotoğraf yayınlayayım da nasıl bir yerde olduğumuz daha iyi anlaşılsın dedim ;) (yolculuk yazısı ve daha fazla fotoğraf Amerika&#8217;ya döndüğümüzde).
+[Önceki günlük yazım](http://www.meren.org/blog/2009/07/bekle-bizi-artvin-geliyoruz/)ın ardından çıktığımız ve üç gün süren yorucu yolculuğumuzun ardından Barhal'a (Altıparmak Köyü) vardık, 5 gündür de buradayız (hatta sevgili [Bora Bilgin](http://benbugunbunuogrendim.blogspot.com/) ve ailesi de bizimle idi, onları da bu gün uğurladık)... Bu gün Kara Göl'e çıkmayı planlarken yağmur ve soğuk havanın azizliğine uğrayıp olduğumuz yere çakılınca fırsattan istifade edip bir kaç fotoğraf yayınlayayım da nasıl bir yerde olduğumuz daha iyi anlaşılsın dedim ;) (yolculuk yazısı ve daha fazla fotoğraf Amerika'ya döndüğümüzde).
 
-Samceliyat yaylası (Satibe&#8217;nin altı).
+Samceliyat yaylası (Satibe'nin altı).
 
 <table border="0" width="100%">
   <tr>
@@ -32,7 +32,7 @@ Samceliyat yaylası (Satibe&#8217;nin altı).
   </tr>
 </table>
 
-Aho&#8217;dan Barhal ve Altıparmak Dağları:
+Aho'dan Barhal ve Altıparmak Dağları:
 
 <table border="0" width="100%">
   <tr>
@@ -42,7 +42,7 @@ Aho&#8217;dan Barhal ve Altıparmak Dağları:
   </tr>
 </table>
 
-Doleys&#8217;te büyükbabamın kendi elleri ile inşa ettiği, içinde babamın doğduğu evin kapısı:
+Doleys'te büyükbabamın kendi elleri ile inşa ettiği, içinde babamın doğduğu evin kapısı:
 
 <table border="0" width="100%">
   <tr>
@@ -52,4 +52,4 @@ Doleys&#8217;te büyükbabamın kendi elleri ile inşa ettiği, içinde babamın
   </tr>
 </table>
 
-Şimdilik bu kadar, takip etmeye devam edin&#8230;
+Şimdilik bu kadar, takip etmeye devam edin...

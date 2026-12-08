@@ -21,17 +21,15 @@ Değerli okur, yazı boyunca çok sinirli olacağım için şimdiden özür dile
 
 Gerekli uyarıyı yaptıktan sonra artık başlayabilirim.
 
-Efendim, mesleğim icabı vaktimin çok ciddi bir kısmını bilgisayar başında oturarak geçiren bir insan olduğumdan ötürü üzerimde yavaş yavaş artan, beni &#8220;_sağlıklı yaşam_&#8221; gereklerini yerine getiren bir insan olmaya telkin etmeye çalışan bir mahalle baskısı vardı. Ne kadar kaçsam da bu baskı, tabağımdaki domates, masamdaki mandalina, yenisi alınmayan diet kolalar şeklinde sık sık karşıma çıkıyordu. Bu güzel Cumartesi gününde ise tüm bunlara bir yenisi eklendi: işe bisikletle gitmek.
+Efendim, mesleğim icabı vaktimin çok ciddi bir kısmını bilgisayar başında oturarak geçiren bir insan olduğumdan ötürü üzerimde yavaş yavaş artan, beni "_sağlıklı yaşam_" gereklerini yerine getiren bir insan olmaya telkin etmeye çalışan bir mahalle baskısı vardı. Ne kadar kaçsam da bu baskı, tabağımdaki domates, masamdaki mandalina, yenisi alınmayan diet kolalar şeklinde sık sık karşıma çıkıyordu. Bu güzel Cumartesi gününde ise tüm bunlara bir yenisi eklendi: işe bisikletle gitmek.
 
-Karşı koymak için derman da bir yere kadardı sevgili dostlar. Bir şey 40 kere söylenince insanın kaçacak yeri kalmıyordu. İşte bu gün işler öyle bir noktaya geldi ki &#8220;_iyi, peki, tamam, bisikletle gideceğim, yeter ki beni rahat bırakın!_&#8221; demek zorunda kaldım. Hatamı kabul ediyorum ve biliyorum, _onlar_ kazanmıştı.
+Karşı koymak için derman da bir yere kadardı sevgili dostlar. Bir şey 40 kere söylenince insanın kaçacak yeri kalmıyordu. İşte bu gün işler öyle bir noktaya geldi ki "_iyi, peki, tamam, bisikletle gideceğim, yeter ki beni rahat bırakın!_" demek zorunda kaldım. Hatamı kabul ediyorum ve biliyorum, _onlar_ kazanmıştı.
 
 Fakat boş durmaya niyetim yoktu. Belki o kör vicdanlarının gönül gözü açılır da, beni böylesine bir ızdıraba bir daha mahkûm etmeye yeltenmezler ümidi ile bu deneyimi fotoğraflamaya ve başıma gelenleri hem onlara hem de örnek olması için sizlere aktarmaya karar verdim.
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
-Aşağıdaki fotoğraf evden yeni çıkmış halim. Ne kadar sinirli olduğumdan daha önemli bir şey daha var bu fotoğrafta: o da arkadaki cenaze arabası. Ben bu fotoğrafı çekerken arkadaki cenaze arabasının orada olmadığına yemin edebilirim. Bilmem mesajı alan tek kişi ben miyim&#8230;
+Aşağıdaki fotoğraf evden yeni çıkmış halim. Ne kadar sinirli olduğumdan daha önemli bir şey daha var bu fotoğrafta: o da arkadaki cenaze arabası. Ben bu fotoğrafı çekerken arkadaki cenaze arabasının orada olmadığına yemin edebilirim. Bilmem mesajı alan tek kişi ben miyim...
 
 <table border="0" width="100%">
   <tr>
@@ -91,7 +89,7 @@ Saygı görmek benim için hayattaki en öncelikli şeylerden birisi olduğu iç
   </tr>
 </table>
 
-Bir kaç ağaç dalı, bir iki su birikintisi ve çok büyük bir çakıl taşından kıl payı kurtulmuş bir şekilde ilerliyordum. Fakat tam &#8220;_galiba başarıyorum_&#8221; derken karşıma ilkinden çok çok daha tehlikeli bir ağaç çıktı. Kafamı vurup bisikletten düşmeme ramak kala keskin bir manevra ile bisikletin önünü kaldırarak dalın üzerinden geçmeyi başardım. Benim yerimde bir başkası olsa ne yapardı bilemiyorum :(
+Bir kaç ağaç dalı, bir iki su birikintisi ve çok büyük bir çakıl taşından kıl payı kurtulmuş bir şekilde ilerliyordum. Fakat tam "_galiba başarıyorum_" derken karşıma ilkinden çok çok daha tehlikeli bir ağaç çıktı. Kafamı vurup bisikletten düşmeme ramak kala keskin bir manevra ile bisikletin önünü kaldırarak dalın üzerinden geçmeyi başardım. Benim yerimde bir başkası olsa ne yapardı bilemiyorum :(
 
 <table border="0" width="100%">
   <tr>
@@ -101,7 +99,7 @@ Bir kaç ağaç dalı, bir iki su birikintisi ve çok büyük bir çakıl taşı
   </tr>
 </table>
 
-Daha fazla risk alamayacağımı anladığım için çareyi &#8220;_kendi enerjileri ile ilerleyen aptallar_&#8221; yoluna çıkmakta buldum. Burası araba yoluna benziyordu, fakat bir yarış parkuru gibi başladığı noktaya dönen bir daire idi aslında. Bu insanlar muhtemelen bir balığın akvaryumu turlaması gibi aslında bir yere gittiklerini filan sanıyorlar, fakat sadece daireler çiziyor olduklarını fark etmiyorlardı. Acıdım. Durup bir tanesine söyleyecek gibi oldum. Sonra vazgeçtim. Aptal insanlara hiç tahammülüm yoktu.
+Daha fazla risk alamayacağımı anladığım için çareyi "_kendi enerjileri ile ilerleyen aptallar_" yoluna çıkmakta buldum. Burası araba yoluna benziyordu, fakat bir yarış parkuru gibi başladığı noktaya dönen bir daire idi aslında. Bu insanlar muhtemelen bir balığın akvaryumu turlaması gibi aslında bir yere gittiklerini filan sanıyorlar, fakat sadece daireler çiziyor olduklarını fark etmiyorlardı. Acıdım. Durup bir tanesine söyleyecek gibi oldum. Sonra vazgeçtim. Aptal insanlara hiç tahammülüm yoktu.
 
 <table border="0" width="100%">
   <tr>
@@ -141,7 +139,7 @@ Karşıya geçmekle dertlerimin sona erdiğini sanıyorsanız aldanıyorsunuz. N
   </tr>
 </table>
 
-O sırada korktuğum başıma geldi ve İspanyol yosunlarından birisi boğazıma dolandı. Önce biraz karşı koydum. Fakat artık enerjim kalmamıştı, zaten yaşamın da pek bir anlamı yoktu. Tünelin sonundan beyaz bir ışık geliyordu. Ona doğru gitmek istiyordum, fakat ona bile enerjim yoktu. Tam her şey bitti derken Naruto gibi kendimi toparlamayı başardım ve fotoğraf makinem ile vura vura boğazıma dolanmış olan o işgalci İspanyol yosununa dersini verdim. Bir sonraki sefere bu kadar şanslı olabilir miyim, bilemiyorum&#8230; Arabayla giderken hiç böyle dertleri olmuyor insanın.
+O sırada korktuğum başıma geldi ve İspanyol yosunlarından birisi boğazıma dolandı. Önce biraz karşı koydum. Fakat artık enerjim kalmamıştı, zaten yaşamın da pek bir anlamı yoktu. Tünelin sonundan beyaz bir ışık geliyordu. Ona doğru gitmek istiyordum, fakat ona bile enerjim yoktu. Tam her şey bitti derken Naruto gibi kendimi toparlamayı başardım ve fotoğraf makinem ile vura vura boğazıma dolanmış olan o işgalci İspanyol yosununa dersini verdim. Bir sonraki sefere bu kadar şanslı olabilir miyim, bilemiyorum... Arabayla giderken hiç böyle dertleri olmuyor insanın.
 
 <table border="0" width="100%">
   <tr>
@@ -151,7 +149,7 @@ O sırada korktuğum başıma geldi ve İspanyol yosunlarından birisi boğazım
   </tr>
 </table>
 
-Artık yol kenarından gitmem en doğrusu olacaktı. Fakat yol kenarından gitmenin de kendi riskleri vardı. Bisiklet üstünde insan iki dakika huzurlu hissedemiyordu. Çok hayati bir manevra esnasında sırf o anı belgelemek adına büyük bir risk alarak çektiğim aşağıdaki fotoğrafa bakmanızı istiyorum. Kırmızı pikapı görüyor musunuz? Korkmayın. İyiyim. Kıl payı ile kurtardım ve korkunç bir hızla yanımdan geçip gitti (emin değilim ama bana direksiyonunda kimse yokmuş gibi geldi)&#8230;
+Artık yol kenarından gitmem en doğrusu olacaktı. Fakat yol kenarından gitmenin de kendi riskleri vardı. Bisiklet üstünde insan iki dakika huzurlu hissedemiyordu. Çok hayati bir manevra esnasında sırf o anı belgelemek adına büyük bir risk alarak çektiğim aşağıdaki fotoğrafa bakmanızı istiyorum. Kırmızı pikapı görüyor musunuz? Korkmayın. İyiyim. Kıl payı ile kurtardım ve korkunç bir hızla yanımdan geçip gitti (emin değilim ama bana direksiyonunda kimse yokmuş gibi geldi)...
 
 <table border="0" width="100%">
   <tr>
@@ -181,7 +179,7 @@ Muhteşem bir zamanlama ile ağaca vardım. Yukarıdaki fotoğraf ile aşağıda
   </tr>
 </table>
 
-Bununla beraber ağacın altında bir katman haline gelmiş yapraklar kim bilir ne tür korkunçluklara ev sahipliği yapıyor, altında kim bilir neleri saklıyordu. Bu yüzden kendimi korumaya almak için ağacın bir dalına çıkıp orada saklanmaya karar verdim. Fakat tam içimden &#8220;_Güneş kaybolana kadar burada dinlenebilirim_&#8221; diye geçirirken bisikletimin devrildiğini duydum. Moralim çok bozulmuştu. Bu hem çok yorgun hem de çok moralsiz olan benim:
+Bununla beraber ağacın altında bir katman haline gelmiş yapraklar kim bilir ne tür korkunçluklara ev sahipliği yapıyor, altında kim bilir neleri saklıyordu. Bu yüzden kendimi korumaya almak için ağacın bir dalına çıkıp orada saklanmaya karar verdim. Fakat tam içimden "_Güneş kaybolana kadar burada dinlenebilirim_" diye geçirirken bisikletimin devrildiğini duydum. Moralim çok bozulmuştu. Bu hem çok yorgun hem de çok moralsiz olan benim:
 
 <table border="0" width="100%">
   <tr>
@@ -191,7 +189,7 @@ Bununla beraber ağacın altında bir katman haline gelmiş yapraklar kim bilir 
   </tr>
 </table>
 
-Kalan yol sağlıklı bir insan için çok fazla bir şey sayılmazdı. Fakat yorgunluk ve Güneş katlanılır gibi değildi. Hayatın vücudumdan çekilmeye başladığını hissedebiliyordum. Hastanenin otoparkına girdiğim zaman &#8220;_medeniyet, nihayet_&#8221; dedim. O an bisikletten inip asfaltı öpesim geldi, fakat tekrar binecek güç bulamam diyerek bunu başka bir zamana erteledim. Enerji konusunda dikkatli davranmalıydım.
+Kalan yol sağlıklı bir insan için çok fazla bir şey sayılmazdı. Fakat yorgunluk ve Güneş katlanılır gibi değildi. Hayatın vücudumdan çekilmeye başladığını hissedebiliyordum. Hastanenin otoparkına girdiğim zaman "_medeniyet, nihayet_" dedim. O an bisikletten inip asfaltı öpesim geldi, fakat tekrar binecek güç bulamam diyerek bunu başka bir zamana erteledim. Enerji konusunda dikkatli davranmalıydım.
 
 <table border="0" width="100%">
   <tr>
@@ -221,7 +219,7 @@ Muazzam yorgunluğun sebebi ile yavaş yavaş transparan olmaya başladığımı
   </tr>
 </table>
 
-Laboratuvara sonunda varmıştım. Başta buna inanmakta güçlük çektiğimi itiraf etmeliyim (acaba halâ o ağaç dalında uzanıyor olabilir miydim?!). Yanılmadığımı çalışmaya başladığımda anladım. Çünkü kainat &#8220;_Meren bunca yolu bisikletle geldi, çok yorulmuş olabilir_&#8221; diyerek müsamaha göstermiyor, karşıma yüz türlü engel çıkarıyordu. [Necrotizing enterocolitis](http://en.wikipedia.org/wiki/Necrotizing_enterocolitis) monitörümden bana bakıyor, toplanan örnekler içerisindeki bakteriyel kompozisyonundan yola çıkarak neler döndüğünü anlayabilelim diye geliştirdiğim uygulamayı bitiremeyeyim istiyordu.
+Laboratuvara sonunda varmıştım. Başta buna inanmakta güçlük çektiğimi itiraf etmeliyim (acaba halâ o ağaç dalında uzanıyor olabilir miydim?!). Yanılmadığımı çalışmaya başladığımda anladım. Çünkü kainat "_Meren bunca yolu bisikletle geldi, çok yorulmuş olabilir_" diyerek müsamaha göstermiyor, karşıma yüz türlü engel çıkarıyordu. [Necrotizing enterocolitis](http://en.wikipedia.org/wiki/Necrotizing_enterocolitis) monitörümden bana bakıyor, toplanan örnekler içerisindeki bakteriyel kompozisyonundan yola çıkarak neler döndüğünü anlayabilelim diye geliştirdiğim uygulamayı bitiremeyeyim istiyordu.
 
 <table border="0" width="100%">
   <tr>
@@ -251,13 +249,13 @@ Yolcular çığlıklarıyla kendime geldiğimde her şey için çok geç olduğu
   </tr>
 </table>
 
-Evet. Daha sonra ilk hatırladığım ise evde olduğum&#8230;
+Evet. Daha sonra ilk hatırladığım ise evde olduğum...
 
 Başımdan geçen her şeye rağmen burada oluşumun, tamamen tehlikelerle başa çıkmaktaki üstün yeteneğimin bir sunucu olduğunu, benim yaptıklarımı başkalarının da yapmasını beklemenin büyük bir haksızlık olacağını düşündüğümü bilmenizi istiyorum.
 
 Lütfen tüm bunlardan bir ders çıkarın; çıkarın ki çektiğim acılar boşa gitmesin:
 
-  * Araba varken bisiklete binerek ya da bir yerlere yürüyerek hayatınızı tehlikeye atmayın ve sevdiklerinize &#8220;_bisikletle gitsene, hiç spor yapmıyorsun_&#8221; filan diye baskı yapmayın.
+  * Araba varken bisiklete binerek ya da bir yerlere yürüyerek hayatınızı tehlikeye atmayın ve sevdiklerinize "_bisikletle gitsene, hiç spor yapmıyorsun_" filan diye baskı yapmayın.
   * Başladığı yere geri dönen parkurlarda koşturup duran zavallı tanıdıklarınıza kendilerini ne kadar aptal duruma düşürdüklerin anlatıp onlara ilgi gösterin.
   * Sebze ve meyvenin sağlıklı filan oluşu açıkta kalmak istemeyen manavların bir uydurmasıdır, tüm sevdiklerinize sadece Nutella yedirin ve diet kola içirin.
   * İspanyol yosununun bana nasıl saldırdığını hatırlayın ve doğadan, özellikle de ağaçlardan uzak durun.

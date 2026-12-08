@@ -13,7 +13,7 @@ categories:
   - Ben Bugün Bunu Çektim
   - Ben, Meren Bey Nasılım
 ---
-Eğer &#8220;_ah, [Leica M8](http://en.wikipedia.org/wiki/Leica_M8) çıkmış, meren&#8217;e hemen bir tane hediye alalım_&#8221; filan derseniz diye söylemek istedim: lütfen zahmet etmeyin ama eğer illa ki alacaksanız da Leica M3&#8217;ü M8&#8217;e tercih ederim. Çok naziksiniz, çok teşekkürler.
+Eğer "_ah, [Leica M8](http://en.wikipedia.org/wiki/Leica_M8) çıkmış, meren'e hemen bir tane hediye alalım_" filan derseniz diye söylemek istedim: lütfen zahmet etmeyin ama eğer illa ki alacaksanız da Leica M3'ü M8'e tercih ederim. Çok naziksiniz, çok teşekkürler.
 
 <table border="0" width="100%">
   <tr>

@@ -16,9 +16,7 @@ categories:
   - blogpost
   - Ben Bugün Bunu Çektim
 ---
-<p style="text-align: left;">
-  Wikipedia <a href="http://en.wikipedia.org/wiki/Gay_Pride">says</a>: &#8220;The gay pride or simply pride campaign of the gay rights movement has three main premises: that people should be proud of what they are, that sexual diversity is a gift, and that sexual orientation and gender identity are inherent and cannot be intentionally altered. Marches celebrating Pride (pride parades) are celebrated worldwide&#8221;.
-</p>
+Wikipedia [says](http://en.wikipedia.org/wiki/Gay_Pride): "The gay pride or simply pride campaign of the gay rights movement has three main premises: that people should be proud of what they are, that sexual diversity is a gift, and that sexual orientation and gender identity are inherent and cannot be intentionally altered. Marches celebrating Pride (pride parades) are celebrated worldwide".
 
 <table border="0" width="100%">
   <tr>

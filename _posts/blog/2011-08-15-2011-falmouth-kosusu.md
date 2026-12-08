@@ -21,15 +21,13 @@ tags:
   - sağlık/spor
   - woods hole
 ---
-Bugün nüufusu 900 kişi olan [Woods Hole](http://meren.org/blog/2011/06/woods-holeda-yasam/) köyümüzde 30.000&#8217;den fazla kişi vardı. Bunca muhteremin sebeb-i ziyareti ise, [Falmouth Koşusu](http://en.wikipedia.org/wiki/Falmouth_Road_Race) olarak bilinen ve her yıl tekrarlanan meşhur 11.5 kilometrelik yarış. Çok büyük bir ödül filan yok aslında, birinci olan 10.000 dolar alıyor, fakat prestijli bir yarış olacak ki dünyanın dört bir yanından koşucular geliyormuş.
+Bugün nüufusu 900 kişi olan [Woods Hole](http://meren.org/blog/2011/06/woods-holeda-yasam/) köyümüzde 30.000'den fazla kişi vardı. Bunca muhteremin sebeb-i ziyareti ise, [Falmouth Koşusu](http://en.wikipedia.org/wiki/Falmouth_Road_Race) olarak bilinen ve her yıl tekrarlanan meşhur 11.5 kilometrelik yarış. Çok büyük bir ödül filan yok aslında, birinci olan 10.000 dolar alıyor, fakat prestijli bir yarış olacak ki dünyanın dört bir yanından koşucular geliyormuş.
 
-Neyse. Normalde bu tip etkinliklere dair halet-i ruhiyem &#8220;_ses etmesinler başka ihsan istemem_&#8221; mukabilinden olduğu için bu Pazar gününü de bilgisayar başında geçirmeyi düşünüyordum. Fakat aynen [2010 yılındaki Superbowl hadisesi](http://meren.org/blog/2010/02/super-bowl-esnasinda-french-quarter-new-orleans/)nde olduğu gibi, son anda yarışın yapılacağı yere gitmeye ve fotoğraf çekerek etkinliğin bir parçası olmaya karar verdim. Çektiğim 200&#8217;e yakın fotoğrafı koşu organizasyonuna bağışlayacağım. Fotoğrafların büyük bir kısmı sadece fotoğraftaki kişiler için kıymet arz eden fotoğraflar (adamlar, kadınlar pata pata koşuyor işte, görecek pek bir şey yok). Fakat içlerinden birkaç tanesini de buraya koyayım, arşiv olsun dedim.
+Neyse. Normalde bu tip etkinliklere dair halet-i ruhiyem "_ses etmesinler başka ihsan istemem_" mukabilinden olduğu için bu Pazar gününü de bilgisayar başında geçirmeyi düşünüyordum. Fakat aynen [2010 yılındaki Superbowl hadisesi](http://meren.org/blog/2010/02/super-bowl-esnasinda-french-quarter-new-orleans/)nde olduğu gibi, son anda yarışın yapılacağı yere gitmeye ve fotoğraf çekerek etkinliğin bir parçası olmaya karar verdim. Çektiğim 200'e yakın fotoğrafı koşu organizasyonuna bağışlayacağım. Fotoğrafların büyük bir kısmı sadece fotoğraftaki kişiler için kıymet arz eden fotoğraflar (adamlar, kadınlar pata pata koşuyor işte, görecek pek bir şey yok). Fakat içlerinden birkaç tanesini de buraya koyayım, arşiv olsun dedim.
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
-Aşağıdaki bina MBL&#8217;in benim de içinde çalıştığım Lillie Laboratuvarı binası. Fotoğraf makinemi Cuma günü lab&#8217;da bıraktığım için, fotoğraf çekmem ancak binaya girip makinemi aldıktan sonra mümkün olacaktı. Bisikletle evden MBL&#8217;e doğru giderken kendi kendime &#8220;_ne olacak, iki dakika bisikleti aşağıda bırakır, yukarıdan makineyi alır gelirim_&#8221; diyordum. Girişte bunca insanı görünce yaşadığım şoku unutmayayım diye, uzun bir sürüncemenin ardından makinemi almayı başardıktan sonra geri dönüp bu kalabalığın bir fotoğrafını çekmek istedim. Bu kalabalık geriye doğru neredeyse bir kilometre boyunca gidiyor böyle. Anormal. Fotoğraf makinesine ulaşır ulaşmaz orayı olanca hızımla terk etmem gerktiğini anladım. Yoksa onlar koşmaya başlayınca ben de koşmaya başlamış sayılacaktım.
+Aşağıdaki bina MBL'in benim de içinde çalıştığım Lillie Laboratuvarı binası. Fotoğraf makinemi Cuma günü lab'da bıraktığım için, fotoğraf çekmem ancak binaya girip makinemi aldıktan sonra mümkün olacaktı. Bisikletle evden MBL'e doğru giderken kendi kendime "_ne olacak, iki dakika bisikleti aşağıda bırakır, yukarıdan makineyi alır gelirim_" diyordum. Girişte bunca insanı görünce yaşadığım şoku unutmayayım diye, uzun bir sürüncemenin ardından makinemi almayı başardıktan sonra geri dönüp bu kalabalığın bir fotoğrafını çekmek istedim. Bu kalabalık geriye doğru neredeyse bir kilometre boyunca gidiyor böyle. Anormal. Fotoğraf makinesine ulaşır ulaşmaz orayı olanca hızımla terk etmem gerktiğini anladım. Yoksa onlar koşmaya başlayınca ben de koşmaya başlamış sayılacaktım.
 
 <table border="0" width="100%">
   <tr>
@@ -39,7 +37,7 @@ Aşağıdaki bina MBL&#8217;in benim de içinde çalıştığım Lillie Laboratu
   </tr>
 </table>
 
-Koşu fotoğraflamak son derece ciddi bir lojistik planlama gerektiren bir hadise imiş. &#8220;_Basın konvoyu_&#8221; içerisinde olmayan bir fotoğrafçının bu kalabalıkta olması gereken yere ulaşması filan gerçekten zor.
+Koşu fotoğraflamak son derece ciddi bir lojistik planlama gerektiren bir hadise imiş. "_Basın konvoyu_" içerisinde olmayan bir fotoğrafçının bu kalabalıkta olması gereken yere ulaşması filan gerçekten zor.
 
 Mesela aşağıdaki fotoğrafı çektiğim noktada kendimi bisikletim ile beraber START yazan başlangıç noktasının öbür tarafına geçirmem gerekli idi. Çünkü yarış başlayacak, fotoğraflar çekeceğim, sonra bisikletle birkaç kilometre gidip yorulmaya başladıkları yerde pusu kurup bir daha çekeceğim filan. Çok çakalım (ama lojistiğim zayıf). Bir şekilde üstesinden geldim, fakat detaylar ayrı bir günlük yazısını hak ediyor yani, o derece. Bu yüzden hiç girmeyeceğim.
 
@@ -51,7 +49,7 @@ Mesela aşağıdaki fotoğrafı çektiğim noktada kendimi bisikletim ile berabe
   </tr>
 </table>
 
-Amerika&#8217;da fiziksel engellilere gösterilen saygı ve nezaketin hastasıyım gerçekten. Bununla beraber engellilere gösterilen ilginin bir toplumun her şeyinden çok refah seviyesi ile ilgili olduğuna dair inancım Amerikalılara buradan bir paye verip vermeme konusunda tereddüt etmeme sebep oluyor. Fakat her koşulda aferin yani. Misal, bu yarışın da bir fiziksel engelliler ayağı vardı, ve herkesin ardından başlamak ya da saçma sapan tali bir parkurda yarışmak yerine fiziksel engelliler ana yarıştan 20 dakika önce başladılar.
+Amerika'da fiziksel engellilere gösterilen saygı ve nezaketin hastasıyım gerçekten. Bununla beraber engellilere gösterilen ilginin bir toplumun her şeyinden çok refah seviyesi ile ilgili olduğuna dair inancım Amerikalılara buradan bir paye verip vermeme konusunda tereddüt etmeme sebep oluyor. Fakat her koşulda aferin yani. Misal, bu yarışın da bir fiziksel engelliler ayağı vardı, ve herkesin ardından başlamak ya da saçma sapan tali bir parkurda yarışmak yerine fiziksel engelliler ana yarıştan 20 dakika önce başladılar.
 
 <table border="0" width="100%">
   <tr>
@@ -81,11 +79,9 @@ Bu noktada ana yarışmanın başlamasına henüz 20 dakika olduğu için, bu ek
   </tr>
 </table>
 
-<p style="text-align: center;">
-  ***
-</p>
+* * *
 
-Geri döndüğümde asıl yarışın son hazırlıkları yapılıyordu ve ön saflar olay yerine Amerikalı abilerimiz ve ablalarımızın beyaz kıçlarını tekmelemek için iştirak etmiş olan Kenyalı ve Etiyopyalı &#8220;_elit koşucu_&#8221; kardeşlerimiz tarafından tutulmaya başlamıştı.
+Geri döndüğümde asıl yarışın son hazırlıkları yapılıyordu ve ön saflar olay yerine Amerikalı abilerimiz ve ablalarımızın beyaz kıçlarını tekmelemek için iştirak etmiş olan Kenyalı ve Etiyopyalı "_elit koşucu_" kardeşlerimiz tarafından tutulmaya başlamıştı.
 
 <table border="0" width="100%">
   <tr>
@@ -95,7 +91,7 @@ Geri döndüğümde asıl yarışın son hazırlıkları yapılıyordu ve ön sa
   </tr>
 </table>
 
-Hakemlerin işareti ile ilk grup saat 10:10&#8217;da koşmaya başladı.
+Hakemlerin işareti ile ilk grup saat 10:10'da koşmaya başladı.
 
 <table border="0" width="100%">
   <tr>
@@ -105,7 +101,7 @@ Hakemlerin işareti ile ilk grup saat 10:10&#8217;da koşmaya başladı.
   </tr>
 </table>
 
-Cılız bir ıslık sesi duyup arkama dönmemle fark ettiğim bir grup izleyiciyinin bana &#8220;_fotoğrafçı olacaksın bir de, hale bak_&#8221; der gibi baktıklarını görünce halimden hicap duydum. Aile babası gibi yol kenarlarından fotoğraf çekmek bana yakışmazdı. Fakat otellerin, barların balkonlarından fotoğraf çekmek için izin alma konusunda [talihsiz](http://meren.org/blog/2009/01/biscuit-palace-clover-grill/) olduğumu bildiğim için gidip de kimselerden izin almaya niyetim yoktu (zaten vakit de yoktu, ikinci grup birkaç dakikaya koşmaya başlayacaktı).
+Cılız bir ıslık sesi duyup arkama dönmemle fark ettiğim bir grup izleyiciyinin bana "_fotoğrafçı olacaksın bir de, hale bak_" der gibi baktıklarını görünce halimden hicap duydum. Aile babası gibi yol kenarlarından fotoğraf çekmek bana yakışmazdı. Fakat otellerin, barların balkonlarından fotoğraf çekmek için izin alma konusunda [talihsiz](http://meren.org/blog/2009/01/biscuit-palace-clover-grill/) olduğumu bildiğim için gidip de kimselerden izin almaya niyetim yoktu (zaten vakit de yoktu, ikinci grup birkaç dakikaya koşmaya başlayacaktı).
 
 <table border="0" width="100%">
   <tr>
@@ -115,7 +111,7 @@ Cılız bir ıslık sesi duyup arkama dönmemle fark ettiğim bir grup izleyiciy
   </tr>
 </table>
 
-Az ilerde yol kenarındaki motele ıslık çala çala girip, sanki ne yaptığımı çok iyi biliyormuşum gibi üst kata çıkıp, bulduğum ilk boşluktan belime kadar dışarı eğildiğimde &#8220;_tamam yahu, perspektif budur, ikinci grup koşucular başlayıp buraya kadar geldiklerinde manzara harika olacak_&#8221; diye düşündüm.
+Az ilerde yol kenarındaki motele ıslık çala çala girip, sanki ne yaptığımı çok iyi biliyormuşum gibi üst kata çıkıp, bulduğum ilk boşluktan belime kadar dışarı eğildiğimde "_tamam yahu, perspektif budur, ikinci grup koşucular başlayıp buraya kadar geldiklerinde manzara harika olacak_" diye düşündüm.
 
 <table border="0" width="100%">
   <tr>
@@ -147,7 +143,7 @@ Bisikletimle arka yollardan bisiklet yoluna çıkıp var gücümle pedal çevird
   </tr>
 </table>
 
-Bu arada önden giden koşucuların çok büyük bir kısmı adımlarını atarlarken ayaklarının yere ilk değen kısmı topuk kısımları değil, ön kısımları idi. Belki bir kısmınızın bildiği gibi, son yıllarda yapılan araştırmalar, kullandığımız ayakkabı teknolojisini, insan vücudunun optimum koşu performansı ve esnekliği için uygun olmadığını gösteriyorlar. Normalde koşarken ayağın yere ilk temas etmesi gereken kısmı onlarca kemik ve kas ile yer ile ayağın buluşması esnasındaki darbeyi sübvanse edebilecek kapasite ve esnekliğe sahip olan &#8216;ön kısmı&#8217;. Topuk değil. Aşağıdaki gibi koşan insanları gördükçe &#8220;_ben bunları Arpat&#8217;a göstermez miyim_&#8221; diye çok söylendim (Arpat &#8216;doğru koşu&#8217; metodunun ateşli bir icracısı ve beni her gördüğünde koşarken topuğumu kullanamayayım diye bana altı kağıttan yapılmış ayakkabılardan aldırmaya çalışıyor):
+Bu arada önden giden koşucuların çok büyük bir kısmı adımlarını atarlarken ayaklarının yere ilk değen kısmı topuk kısımları değil, ön kısımları idi. Belki bir kısmınızın bildiği gibi, son yıllarda yapılan araştırmalar, kullandığımız ayakkabı teknolojisini, insan vücudunun optimum koşu performansı ve esnekliği için uygun olmadığını gösteriyorlar. Normalde koşarken ayağın yere ilk temas etmesi gereken kısmı onlarca kemik ve kas ile yer ile ayağın buluşması esnasındaki darbeyi sübvanse edebilecek kapasite ve esnekliğe sahip olan 'ön kısmı'. Topuk değil. Aşağıdaki gibi koşan insanları gördükçe "_ben bunları Arpat'a göstermez miyim_" diye çok söylendim (Arpat 'doğru koşu' metodunun ateşli bir icracısı ve beni her gördüğünde koşarken topuğumu kullanamayayım diye bana altı kağıttan yapılmış ayakkabılardan aldırmaya çalışıyor):
 
 <table border="0" width="100%">
   <tr>
@@ -157,7 +153,7 @@ Bu arada önden giden koşucuların çok büyük bir kısmı adımlarını atarl
   </tr>
 </table>
 
-Bu koşu esnasında hep olimpiyatlarda filan gördüğümüz sporcu kardeşlerimizin &#8220;_geçerayak su alıp yarısını içip yarısını yerlere dökme_&#8221; seremonisine de şahit olmayı başardım. Gönüllüler yol kenarında kurulmuş masalar üzerine konan su bardaklarını alıp koşucuların kolayca alabilecekleri şekilde  uzatıyorlar. _Ya ne olacağıdı_. Tamam be. Allalla. Ama beni çok şaşırtan bir şey de oldu, böyle ukalalık yapacaksanız söylemeyeyim. _Söyleme_. Tamam söylüyorum. _Söylem.._Her geçen sporcu su uzatanlara &#8220;_teşekkürler_&#8221; diyordu böyle. Fakat her an onlarcası geçtiği için teşekkürlerin ardı arkası kesilmiyordu. Bir an çok duygulandım. _Bör ön çök döygölöndöm_. Pfft.
+Bu koşu esnasında hep olimpiyatlarda filan gördüğümüz sporcu kardeşlerimizin "_geçerayak su alıp yarısını içip yarısını yerlere dökme_" seremonisine de şahit olmayı başardım. Gönüllüler yol kenarında kurulmuş masalar üzerine konan su bardaklarını alıp koşucuların kolayca alabilecekleri şekilde  uzatıyorlar. _Ya ne olacağıdı_. Tamam be. Allalla. Ama beni çok şaşırtan bir şey de oldu, böyle ukalalık yapacaksanız söylemeyeyim. _Söyleme_. Tamam söylüyorum. _Söylem.._Her geçen sporcu su uzatanlara "_teşekkürler_" diyordu böyle. Fakat her an onlarcası geçtiği için teşekkürlerin ardı arkası kesilmiyordu. Bir an çok duygulandım. _Bör ön çök döygölöndöm_. Pfft.
 
 <table border="0" width="100%">
   <tr>
@@ -177,7 +173,7 @@ Ben olsam bardağımı da yanımda götürürdüm. İnsanlar çok vefasız.
   </tr>
 </table>
 
-Kilometrelerce uzunluktaki parkurun hemen her noktasında koşanları alkışlayan, onlara moral veren insanlar vardı. Bir ara &#8220;_hadi dostum, harikasın, çok az kaldı_&#8221; filan diye koşanlara tezahürat edenlerin yanında dikilip &#8220;_hey, evet sen, yarım saattir buradayım ve senden önce bir 5.000 kişi filan geçti :(_&#8221; diyerek merenlik yapmak istemedim değil.
+Kilometrelerce uzunluktaki parkurun hemen her noktasında koşanları alkışlayan, onlara moral veren insanlar vardı. Bir ara "_hadi dostum, harikasın, çok az kaldı_" filan diye koşanlara tezahürat edenlerin yanında dikilip "_hey, evet sen, yarım saattir buradayım ve senden önce bir 5.000 kişi filan geçti :(_" diyerek merenlik yapmak istemedim değil.
 
 <table border="0" width="100%">
   <tr>
@@ -189,7 +185,7 @@ Kilometrelerce uzunluktaki parkurun hemen her noktasında koşanları alkışlay
 
 Bu arada ALS ve kanser gibi hastalıklarla savaş için koşan çok fazla insan gördüm (bunlar ya bizzat bu hastalıklarla savaşan, ya bu hastalıklar konusunda bilinç oluşturmaya çalışan ya da insanları bu hastalıklara karşı mücadele eden enstitüleri desteklemeye çağıran insanlardı). İnsanların azminden etkilenmedim değil.
 
-Bir ara aşağıdaki fotoğrafçıyı görüp fotoğrafını çektim, sonra kendisine &#8220;_e-posta adresini ver, fotoğrafını göndereyim_&#8221; dedim, pek sevindi:
+Bir ara aşağıdaki fotoğrafçıyı görüp fotoğrafını çektim, sonra kendisine "_e-posta adresini ver, fotoğrafını göndereyim_" dedim, pek sevindi:
 
 <table border="0" width="100%">
   <tr>
