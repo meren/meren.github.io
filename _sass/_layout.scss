@@ -177,3 +177,30 @@
     .post-body hr::after {
         content: "***";
     }
+
+    /* photos: a paragraph that starts with an image is centered, and the
+       text that follows the image in that paragraph is its caption */
+    .post-body p:has(> img:first-child),
+    .post-body p:has(> a:first-child > img) {
+        text-align: center;
+        font-size: $small-font-size;
+    }
+
+    .post-body p:has(> img:first-child) > img:only-of-type,
+    .post-body p:has(> a:first-child > img) > a:only-of-type > img {
+        display: block;
+        margin: 0 auto 5px;
+        padding-bottom: 0;
+    }
+
+    /* photos shown side by side share the row */
+    .post-body p:has(> img:nth-of-type(2)) > img,
+    .post-body p:has(> a:nth-of-type(2) > img) > a > img {
+        max-width: calc(50% - 1.5em);
+        padding-bottom: 5px;
+    }
+
+    .post-body p:has(> img:nth-of-type(3)) > img,
+    .post-body p:has(> a:nth-of-type(3) > img) > a > img {
+        max-width: calc(33.3% - 1em);
+    }
