@@ -3,8 +3,9 @@
 @charset "utf-8";
 
 // Our variables
-$base-font-family: 'Literata', Georgia, 'Times New Roman', serif;
-$ui-font-family:   'Open Sans', Helvetica, Arial, sans-serif;
+// one family everywhere: its italic is clearly distinct from the roman, which the stories rely on
+$base-font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+$ui-font-family:   $base-font-family;
 $base-font-size:   19px;
 $small-font-size:  $base-font-size * 0.895;
 $large-font-size:  $base-font-size * 1.40;

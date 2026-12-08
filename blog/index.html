@@ -25,3 +25,35 @@ layout: default
   {% endfor %}
   </ul>
 </div>
+
+<script>
+  // Tint each post's title panel with the average color of the visible (center
+  // square) part of its photo; the 15% opacity is in _layout.scss. Photos from
+  // other sites can't be read by a canvas: their panels simply stay white.
+  (function () {
+    var N = 24, canvas = document.createElement('canvas');
+    canvas.width = canvas.height = N;
+    var ctx = canvas.getContext('2d', { willReadFrequently: true });
+
+    function tint(img) {
+      try {
+        var w = img.naturalWidth, h = img.naturalHeight, s = Math.min(w, h);
+        if (!s) return;
+        ctx.clearRect(0, 0, N, N);
+        ctx.drawImage(img, (w - s) / 2, (h - s) / 2, s, s, 0, 0, N, N);
+        var d = ctx.getImageData(0, 0, N, N).data, r = 0, g = 0, b = 0, n = 0;
+        for (var i = 0; i < d.length; i += 4) {
+          if (d[i + 3] < 128) continue;
+          r += d[i]; g += d[i + 1]; b += d[i + 2]; n++;
+        }
+        if (n) img.closest('li').style.setProperty('--tint',
+          Math.round(r / n) + ', ' + Math.round(g / n) + ', ' + Math.round(b / n));
+      } catch (e) { /* cross-origin photo */ }
+    }
+
+    document.querySelectorAll('.post-thumb img').forEach(function (img) {
+      if (img.complete) tint(img);
+      else img.addEventListener('load', function () { tint(img); });
+    });
+  })();
+</script>
