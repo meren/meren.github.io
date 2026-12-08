@@ -26,25 +26,25 @@ tags:
 ---
 _Kaptanın seyir defteri, 7 Kasım 2012: Seçeneklerim ve ümidim hızla tükeniyor. Artık dışarıdan bir yardım gelmeyeceğini kabullendim._
 
-_Kaptanın seyir defteri, 8 Kasım 2012: _Büyük ümitlerle hazırlandığım taarruzlarım da netice vermeyince geçtiğimiz bir haftalık süreçte evin geri kalanındaki kontrolümü tamamen yitirdim. Kimseye dargın değilim, fakat i_şin bu noktaya varacağını öngöremediğim_ için zaman zaman kendime dargın hissediyorum. Öte yandan ödediğim bedeli düşündüğümde kendimi karşıma almak, başını omuzuma koyup 'boşver, affediyorum seni' diyesim geliyor._
+_Kaptanın seyir defteri, 8 Kasım 2012: Büyük ümitlerle hazırlandığım taarruzlarım da netice vermeyince geçtiğimiz bir haftalık süreçte evin geri kalanındaki kontrolümü tamamen yitirdim. Kimseye dargın değilim, fakat işin bu noktaya varacağını öngöremediğim için zaman zaman kendime dargın hissediyorum. Öte yandan ödediğim bedeli düşündüğümde kendimi karşıma almak, başını omuzuma koyup 'boşver, affediyorum seni' diyesim geliyor._
 
-_Kaptanın seyir defteri, 9 Kasım 2012: _Tüm evin bana ait olduğu günlerin solgun hatıralar her geçen gün daha da ihtişamlı görünüyor gözüme. Tüm evden geriye bir tek odam kaldı. Odam son kalem. Ve odam için sonuna kadar mücadele etmeye kararlıyım._
+_Kaptanın seyir defteri, 9 Kasım 2012: Tüm evin bana ait olduğu günlerin solgun hatıralar her geçen gün daha da ihtişamlı görünüyor gözüme. Tüm evden geriye bir tek odam kaldı. Odam son kalem. Ve odam için sonuna kadar mücadele etmeye kararlıyım._
 
-_Kaptanın seyir defteri, 10 Kasım 2012: _Geçen günlerde şiddeti iyiden iyiye artan çarpışmalar, ve düşmanın taarruz san'atındaki yaratıcılığı, bana 'alan savunmasının' kalan tek alternatifim olduğunu gösterdi. Şu an daha fazla yazamayacağım._
+_Kaptanın seyir defteri, 10 Kasım 2012: Geçen günlerde şiddeti iyiden iyiye artan çarpışmalar, ve düşmanın taarruz san'atındaki yaratıcılığı, bana 'alan savunmasının' kalan tek alternatifim olduğunu gösterdi. Şu an daha fazla yazamayacağım._
 
-_Kaptanın seyir defteri, 11 Kasım 2012: _Gurur yapacak lüksüm yok, evin geri kalanı da artık umurumda değil. Bugün elimde kalan son materyalleri ve enerji kırıntılarını kullanarak savunma odaklı hazin bir bariyer inşa ettim. Elbette düşmanın durumu fark etmesi hiç zaman almadı. Artık gözlerinin içine bakmaktan korkmuyorum._
+_Kaptanın seyir defteri, 11 Kasım 2012: Gurur yapacak lüksüm yok, evin geri kalanı da artık umurumda değil. Bugün elimde kalan son materyalleri ve enerji kırıntılarını kullanarak savunma odaklı hazin bir bariyer inşa ettim. Elbette düşmanın durumu fark etmesi hiç zaman almadı. Artık gözlerinin içine bakmaktan korkmuyorum._
 
 ![]({{ site.baseurl }}/images/milwaukee-bilim-woods-hole-kedi-water-1.jpg)
 
-_Acınası bariyerim beni ne kadar koruyabilir bilemiyorum. Fakat düşmanın son zamanlarda sık sık başvurduğu "gece saat 4'te odaya girip bardakta ıslattığı patilerini Meren'in yüzüne koyma" saldırısı kadar yaratıcı yeni bir şeyler bulup bariyerimi alt edeceğinden hiç şüphem yok. B_ariyerin arkası şimdilik sakin. Bununla beraber galibi belli olan bir mücadele içinde çaresizce çırpınıyor olduğumun, günlerimin sayılı olduğunun da farkındayım. _Pozitif düşüncelere yoğunlaşmaya çalışıyorum. _Eğer bir daha yazma şansım olmazsa şunu hatırlayın ne olur: ben de sizleri çok sevdim. Dilerseniz benim için Pink Floyd'dan "[Hey You](http://www.youtube.com/watch?v=QuR5KukeCus)" çalıp, mezar taşıma da şöyle yazın:_
+_Acınası bariyerim beni ne kadar koruyabilir bilemiyorum. Fakat düşmanın son zamanlarda sık sık başvurduğu "gece saat 4'te odaya girip bardakta ıslattığı patilerini Meren'in yüzüne koyma" saldırısı kadar yaratıcı yeni bir şeyler bulup bariyerimi alt edeceğinden hiç şüphem yok. Bariyerin arkası şimdilik sakin. Bununla beraber galibi belli olan bir mücadele içinde çaresizce çırpınıyor olduğumun, günlerimin sayılı olduğunun da farkındayım. Pozitif düşüncelere yoğunlaşmaya çalışıyorum. Eğer bir daha yazma şansım olmazsa şunu hatırlayın ne olur: ben de sizleri çok sevdim. Dilerseniz benim için Pink Floyd'dan "[Hey You](http://www.youtube.com/watch?v=QuR5KukeCus)" çalıp, mezar taşıma da şöyle yazın:_
 
 > _Everything was beautiful and nothing hurt (except the cat)._
 
 _Elveda,_
 
-_Meren kaptan,
+_Meren kaptan,_
 
-Woods Hole_".
+_Woods Hole_".
 
 * * *
 

@@ -13,7 +13,7 @@ categories:
   - Ben Bugün Bunu Çektim
   - Ben, Meren Bey Nasılım
 ---
-Dün sabah uzun süredir sürdürdüğü savaşı yitirmekte olduğunu artık kabullenmesi gerektiğini idrak etmiş bir komutanın vakurluğu ile açtım gözlerimi. "_21 Şubat:  Sevgili günlük. Ü__ç haftadır sürdürdüğümüz kahramanca direniş temiz giysi erzakımızın nihayet tamamen tükenmesi sonucu son buluyor. Tarih kitapları yenilgimizi değil, mücadelemizi yazsın (...)_", Başkomutan Meren ve Destansı Savaşları, yıl bilmemkaç (tarih kitapları).
+Dün sabah uzun süredir sürdürdüğü savaşı yitirmekte olduğunu artık kabullenmesi gerektiğini idrak etmiş bir komutanın vakurluğu ile açtım gözlerimi. "_21 Şubat:  Sevgili günlük. Üç haftadır sürdürdüğümüz kahramanca direniş temiz giysi erzakımızın nihayet tamamen tükenmesi sonucu son buluyor. Tarih kitapları yenilgimizi değil, mücadelemizi yazsın (...)_", Başkomutan Meren ve Destansı Savaşları, yıl bilmemkaç (tarih kitapları).
 
 Şaka değil. Cumartesi sabahı itibarı ile kelimenin tam anlamı ile temiz hiçbir kıyafetim kalmamıştı. Beni bu noktaya getiren yolculuk epey çetrefilli idi. Özellikle son birkaç gün çok yorucu ve stresli idi misal. Son demlerinin yaşandığı aşikâr bir savaşta sıkışıp kaldığını hisseden bir askerin arada bir çamurlu tekerlekleri ile barakaların yanında sıra sıra dizilmiş jiplere bakıp "_şunlardan birini çalıp kaçsam mı buralardan_" deyişi gibi kirli çamaşırlar sepetine seyiriyiyordu ikidebir gözüm. _Şu sepetten bi' tişört giysen kim farkedecek?_ Sen karışma, bu bir prensip meselesi. _Sahip olduğu hayatı değil, istediği hayatı yaşadı._ Hehe.
 
@@ -33,7 +33,7 @@ Ben liseye giderken bi' kız vardı aynı serviste okula gidip geldiğim. _Hayda
 
 > – Sevgili Zeynep. 15 yaşındayım ve sana çok aşığım. Benimle 12 gün sonra ne olduğunu unutacağımız bir şeye başlamak ister misin?
 
-> – \___ \___\___\__ _\____ , ama yapamam. \___ \_____ seni arkadaş olarak \___\___\_\\_\_. \_\_\___\___\_ __ \__ _\___\___ \___ \_\\_\_, \_\___ sorun sende değil, bende.
+> – \_\_\_ \_\_\_\_\_\_\_\_ \_\_\_\_\_ , ama yapamam. \_\_\_ \_\_\_\_\_ seni arkadaş olarak \_\_\_\_\_\_\_\_\_. \_\_\_\_\_\_\_\_\_ \_\_ \_\_ \_\_\_\_\_\_\_ \_\_\_ \_\_\_, \_\_\_\_ sorun sende değil, bende.
 
 Ankara'nın bir ümitle oturup kalp kırığı ile kalktığımız çimenleri. _Kelimeler albayım._ "Bazı anlamlara gelmiyorlar canım", Meren Albayın Destansı Yenilgileri, yıl bilmemkaç (öbür tarafın tarih kitapları).
 

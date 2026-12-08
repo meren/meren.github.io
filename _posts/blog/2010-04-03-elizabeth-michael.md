@@ -33,7 +33,7 @@ Köpekleri de benim gibi ne yapacağını bilemiyor olacak bir süre benim peşi
 
 ![]({{ site.baseurl }}/images/elizabeth-michael-liz-michael-06.jpg)
 
-Bu merasimi en çok eldivenleri ile hatırlayacak olabilirim. Her merasimde nedime ve sağdıç daha önceden gelin ve damat tarafından belirlenen elbiseleri giyiyorlar. Bu sefer birileri menüye eldivenleri de eklemişti belli ki. Sağdıç ve dadaşlar sürekli bu eldivenleri takıyor, daha sonra dayanamayıp çıkarıyorlardı. Havaya, eldivensiz huzursuz_,_ eldivenlerle ise rahatsız hissetmenin ikilemi hakimdi dostlar. Evet. Hava kurşun gibi ağır. Ben diyorum ki ona: takayım şu eldiveni layığıyla. O diyor ki bana: takarsan kül olursun, yana yana. Eh ama. Sen takmazsan ... ben takmazsam ... aah ah.
+Bu merasimi en çok eldivenleri ile hatırlayacak olabilirim. Her merasimde nedime ve sağdıç daha önceden gelin ve damat tarafından belirlenen elbiseleri giyiyorlar. Bu sefer birileri menüye eldivenleri de eklemişti belli ki. Sağdıç ve dadaşlar sürekli bu eldivenleri takıyor, daha sonra dayanamayıp çıkarıyorlardı. Havaya, eldivensiz huzursuz*,* eldivenlerle ise rahatsız hissetmenin ikilemi hakimdi dostlar. Evet. Hava kurşun gibi ağır. Ben diyorum ki ona: takayım şu eldiveni layığıyla. O diyor ki bana: takarsan kül olursun, yana yana. Eh ama. Sen takmazsan ... ben takmazsam ... aah ah.
 
 ![]({{ site.baseurl }}/images/elizabeth-michael-liz-michael-12.jpg)
 

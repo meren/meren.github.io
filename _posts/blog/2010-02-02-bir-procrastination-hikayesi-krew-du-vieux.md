@@ -50,4 +50,4 @@ Bu deneyim bana siyah/beyaz fotoğraf çekmeyi, belgesel çalışmalar yapmayı 
 
 Şimdi müsaade ederseniz sunum üzerinde çalışmak yerine yapacak başka bir şeyler bulmaya gidiyorum :(
 
-_* Procrastination: İngilizce geciktirme, ağırdan alma, sürüncemede bırakma, erteleme anlamına gelen, anlamının dışına taşıp popüler kültürün bir parçası haline de gelmiş olan bir kelime. "__Her şey son 3 güne bakar felsefesi" olarka da adlandırılabilir. Ama sonra adlandırırız, dursun şimdi._
+_* Procrastination: İngilizce geciktirme, ağırdan alma, sürüncemede bırakma, erteleme anlamına gelen, anlamının dışına taşıp popüler kültürün bir parçası haline de gelmiş olan bir kelime. "Her şey son 3 güne bakar felsefesi" olarka da adlandırılabilir. Ama sonra adlandırırız, dursun şimdi._

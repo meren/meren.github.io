@@ -140,7 +140,7 @@ Watchmen'deki Dr. Manhattan'ın ağzından dökülen şu cümleler hislerime bir
 
 Lego şirketi sattığı setler ile oynayan bir çocuğun eserlerini ne kadar umursuyorsa, kainat da yıldızlarının ürettiği karbon, azot, fosfor, oksijen gibi karmaşık elementler ve onların çeşitli kombinasyonları üzerine inşa edilen yaşam oyuncakları ile o kadar ilgileniyor olsa gerek. Bu biraz kalbimi kırıyor (çünkü öleceğim), ama kalbimi kırdığından daha çok içimi ferahlatıyor (çünkü aradığınız ilahi adalet işte tam olarak burada).
 
-Evet. Yaşam muhteşem bir şey. Siz de onun bir uzantısı olduğunuz için muhteşemsiniz. Ama belki abartmamalı ve kendinizi matah bulmayı bir kenara bırakmalısınız. _Belki bunu yapmaya kendinle başlamalısın. _Çok doğru.
+Evet. Yaşam muhteşem bir şey. Siz de onun bir uzantısı olduğunuz için muhteşemsiniz. Ama belki abartmamalı ve kendinizi matah bulmayı bir kenara bırakmalısınız. _Belki bunu yapmaya kendinle başlamalısın._ Çok doğru.
 
 * * *
 

@@ -51,6 +51,4 @@ Söz evrimden açılmışken, içinde bulunduğumuz yılın, ortaya attığı te
 
 Lütfen en büyük cahilliklerimizin çoğunlukla bildiğimize inandığımız konuların içerisinde saklı olduğunu unutmayın.
 
-_
-
 _* Bahsi geçen araçlar pre-acheulean ve late acheulean dönemlerine ait. Bu kavramlara yabancı okuyuculara bir anlam ifade etmesi için yaklaşık tarihleri (pre-acheulean için 300.000 yıl, late acheulean 120.000 yıl) Wikipedia'daki bir tablodan aldım._

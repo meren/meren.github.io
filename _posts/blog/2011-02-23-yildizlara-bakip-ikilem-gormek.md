@@ -42,7 +42,7 @@ Ne zaman kampa gitsem ateş yakmak için çalı çırpı toplamak vaktimin büy�
 
 ![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-7.jpg "03")
 
-Kendimin "k_ampa gidiyorsun, biraz insaflı ol_" serzenişlerine aldırmadan kampa 7-8 adet makale getirmiş olmam bence inekliğimin vahametini gözler önüne seriyordu. Planlarım son derece vasattı: ormanın sükûneti eşliğinde kendilerini ateşin karşısında okuyacak, belki çok nazik birisi olduğum için hayali arkadaşımın ayaklarıma masaj yapmasına müsaade edecektim.
+Kendimin "_kampa gidiyorsun, biraz insaflı ol_" serzenişlerine aldırmadan kampa 7-8 adet makale getirmiş olmam bence inekliğimin vahametini gözler önüne seriyordu. Planlarım son derece vasattı: ormanın sükûneti eşliğinde kendilerini ateşin karşısında okuyacak, belki çok nazik birisi olduğum için hayali arkadaşımın ayaklarıma masaj yapmasına müsaade edecektim.
 
 ![]({{ site.baseurl }}/images/yildizlara-bakip-ikilem-gormek-kincaid-26.jpg "04")
 

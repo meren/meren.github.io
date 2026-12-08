@@ -21,7 +21,7 @@ Belki gelişini uzaktan görürüm ümidi ile arabadan indi. Kaldırımda etrafa
 
 Arabanın birkaç metre ilerisindeki bir direğe gidip, direğin yerden yarım metre kadar yükselen bombesinin üzerine çıktı. Bir eliyle tutunduğu direğin etrafında yavaş yavaş dönerken, direk etrafındaki her tam turunu arabada bıraktığı kadına bakarak tamamlıyordu.
 
-Tanışalı sadece günler olmuştu. Fakat orada, arabanın içinde oturuyordu işte. _Seninle tanışmadan önce çıkmayı planlamış olduğum bir seyahat var, Washington D.C.'de çok uzun zamandır görüşmediğim eski bir dostumu ziyaret edip geri döneceğim, haftasonu işin yoksa gelmek ister misin? _Neden istesin evladım? Seninki de soru. _İsterim_. İstermiş!
+Tanışalı sadece günler olmuştu. Fakat orada, arabanın içinde oturuyordu işte. _Seninle tanışmadan önce çıkmayı planlamış olduğum bir seyahat var, Washington D.C.'de çok uzun zamandır görüşmediğim eski bir dostumu ziyaret edip geri döneceğim, haftasonu işin yoksa gelmek ister misin?_ Neden istesin evladım? Seninki de soru. _İsterim_. İstermiş!
 
 Hayat bazen ne kadar sevimli.
 
@@ -31,7 +31,7 @@ _2 dakika sonra._
 
 Direğin etrafında istikrarla dönerken göz ucuyla arabanın kapısının açıldığını gördü. Bozuntuya vermedi. Her açılan kapı için duracak olsaydı bu askerlik biter miydi. _Direk elimi boyuyor mu acaba_. _Shrödinger'in elleri. Gözlemleyene kadar hem kirli hem temiz._ Streste kuantum esintileri. Böyle bir adamdı işte yazık; kafasının bir kısmı mütemadiyen rahatsız. Ne var? Yıkarsın geçer. Dönmeye devam etti. Dönüşün arabayı görüş alanının dışında bıraktığı bir noktasında az önce açıldığını gördüğü kapının kapandığını duydu. _Shrödinger'in kadını. Gözlemleyene kadar hem arabanın içinde hem arabanın dışında_. Bir sebeple bu düşünce içini ısıttı. _Yok canım, direğin boyası bu kadar kolay çıkacak olsa şimdiye kadar boya mı kalırdı_. Hay senin boyana. Bir kere de anı yaşa. Bir kere de bırak kirlensin o narin ellerin. Araba görüş alanına tekrar girdiğinde elleri cebinde, sakin adımlarla direğe doğru yaklaşan kadınla göz göze geldi. _Shrödinger'in kadını arabanın dışında._
 
-__Dönmeyi durdurdu. Direkten aşağı inmeden bir işyeri sahibi ciddiyetine bürünüp artık yanına gelmiş olan kadına ilgi ile sordu:
+Dönmeyi durdurdu. Direkten aşağı inmeden bir işyeri sahibi ciddiyetine bürünüp artık yanına gelmiş olan kadına ilgi ile sordu:
 
 > _– Merhaba. Nasıl yardımcı olabilirim size?_\\
 > _– Bilmem. Ne satıyorsun?_
@@ -78,7 +78,7 @@ _2 gün sonra._
 
 _2 hafta sonra._
 
-Loş salonun penceresi önünde kararmakta olan sokağa bakarken bakışlarını kâh arkasında yanan şöminenin camda titreyen sarılığına, kâh dışarıdaki ağaçların rüzgârla kıpırdanan çelimsiz dallarına odaklıyordu. _Ne zamandır burada bekliyorum? _Bekliyor olma eylemi katiyen pasif, mustakil bir hadise değildi. Bekleyenle beklenen arasında bir kuantum dolanıklığı filan söz konusu olmalıydı. Parçacık fiziği henüz o noktaya gelmemişti, ama biz yıllar içinde öğrenmiştik: bir bekleyen olunca erken geleceği olanlar bile geç kalıyor, kesin gelecekler bile tutuyor gelemiyordu filan. Hatta ne kadar ısrarla beklersen o kadar geç, ne kadar uzun süre beklersen o kadar hiç gelemiyordu gelecekler. _Ne zamandır burada bekliyorum?_ Çok uzun süreden beri beklediğini hissetti. Halbuki çok uzun süreden beri beklemiyordu. Hâlâ umut vardı yani. Annesinin babasını beklediği geceler geldi aklına. _Erkekler yaşlandıkça anneleri olurlarmış efendim._ Yaşlandıkça olmadığımız şey kalmıyor ki kızım.
+Loş salonun penceresi önünde kararmakta olan sokağa bakarken bakışlarını kâh arkasında yanan şöminenin camda titreyen sarılığına, kâh dışarıdaki ağaçların rüzgârla kıpırdanan çelimsiz dallarına odaklıyordu. _Ne zamandır burada bekliyorum?_ Bekliyor olma eylemi katiyen pasif, mustakil bir hadise değildi. Bekleyenle beklenen arasında bir kuantum dolanıklığı filan söz konusu olmalıydı. Parçacık fiziği henüz o noktaya gelmemişti, ama biz yıllar içinde öğrenmiştik: bir bekleyen olunca erken geleceği olanlar bile geç kalıyor, kesin gelecekler bile tutuyor gelemiyordu filan. Hatta ne kadar ısrarla beklersen o kadar geç, ne kadar uzun süre beklersen o kadar hiç gelemiyordu gelecekler. _Ne zamandır burada bekliyorum?_ Çok uzun süreden beri beklediğini hissetti. Halbuki çok uzun süreden beri beklemiyordu. Hâlâ umut vardı yani. Annesinin babasını beklediği geceler geldi aklına. _Erkekler yaşlandıkça anneleri olurlarmış efendim._ Yaşlandıkça olmadığımız şey kalmıyor ki kızım.
 
 Arkasında yanan şöminenin camda titreyen sarılığına odaklandı. Dışarıdaki kış manzarası buğulandı. _Örüntüler, örüntüler._ Şöminede fitilini kendisinin ateşlediği eksotermik bir reaksiyonun yakıtı olarak vazife gören odunların karbon ağırlıklı yapıtaşları su ve karbondioksit gibi daha basit moleküllere dönüşmek üzere parçalanırken ortaya bir süper star edası ile çıkan ısı herkesin gözlerini kamaştırıyor, odunun yolculuğunun gerçek kahramanları olan kalsiyum, potasyum ve çeşitli mineraller ise sessizce şöminenin mazgallarında birikiyorlardı.
 

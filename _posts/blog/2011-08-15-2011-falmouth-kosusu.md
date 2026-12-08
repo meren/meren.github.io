@@ -81,7 +81,7 @@ Bu arada önden giden koşucuların çok büyük bir kısmı adımlarını atarl
 
 ![]({{ site.baseurl }}/images/2011-falmouth-kosusu-frace-49.jpg)
 
-Bu koşu esnasında hep olimpiyatlarda filan gördüğümüz sporcu kardeşlerimizin "_geçerayak su alıp yarısını içip yarısını yerlere dökme_" seremonisine de şahit olmayı başardım. Gönüllüler yol kenarında kurulmuş masalar üzerine konan su bardaklarını alıp koşucuların kolayca alabilecekleri şekilde  uzatıyorlar. _Ya ne olacağıdı_. Tamam be. Allalla. Ama beni çok şaşırtan bir şey de oldu, böyle ukalalık yapacaksanız söylemeyeyim. _Söyleme_. Tamam söylüyorum. _Söylem.._Her geçen sporcu su uzatanlara "_teşekkürler_" diyordu böyle. Fakat her an onlarcası geçtiği için teşekkürlerin ardı arkası kesilmiyordu. Bir an çok duygulandım. _Bör ön çök döygölöndöm_. Pfft.
+Bu koşu esnasında hep olimpiyatlarda filan gördüğümüz sporcu kardeşlerimizin "_geçerayak su alıp yarısını içip yarısını yerlere dökme_" seremonisine de şahit olmayı başardım. Gönüllüler yol kenarında kurulmuş masalar üzerine konan su bardaklarını alıp koşucuların kolayca alabilecekleri şekilde  uzatıyorlar. _Ya ne olacağıdı_. Tamam be. Allalla. Ama beni çok şaşırtan bir şey de oldu, böyle ukalalık yapacaksanız söylemeyeyim. _Söyleme_. Tamam söylüyorum. *Söylem..*Her geçen sporcu su uzatanlara "_teşekkürler_" diyordu böyle. Fakat her an onlarcası geçtiği için teşekkürlerin ardı arkası kesilmiyordu. Bir an çok duygulandım. _Bör ön çök döygölöndöm_. Pfft.
 
 ![]({{ site.baseurl }}/images/2011-falmouth-kosusu-frace-60.jpg)
 

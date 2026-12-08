@@ -37,7 +37,7 @@ New Orleans'tan kalkıp geldiğim Woods Hole, ABD'nin Massachusetts isimli eyale
 
 Bendeniz kişisi hayatı bir kurabiye canavarı ciddiyetinde yaşayan bir şahsiyet olduğu için yolculuk vakti gelip çattığında "_amaaan, bulunur bir şey yea_" diyerek bavulunu kaptığı gibi Woods Hole'a doğru yola düşmüş, hem çok turistik, hem çok küçük, hem de çok pahalı bir yere vardığını, dolayısıyla yaz aylarında ev bulmanın çok uzun sürebileceğini ise acı bir şekilde öğrenmişti.
 
-Evet. Woods Hole'a vardıktan sonra anladığım ilk şey maddi külfetinin altından kalkabileceğim seviyede kiralık bir ev bulmamın neredeyse imkansız olduğu gerçeği olmuştu ("k_eşke gelmeden önce İnternet'ten filan biraz bakınsaymışım_" diye üzülüp biraz olsun akıllanma fırsatını ise, çadırımı yakınlardaki bir kamp alanına kurup günümü gün etmeye karar vererek geri teptim). MBL'de işe başlamama birkaç gün kala ev konusunda halen bir gelişme yoktu.
+Evet. Woods Hole'a vardıktan sonra anladığım ilk şey maddi külfetinin altından kalkabileceğim seviyede kiralık bir ev bulmamın neredeyse imkansız olduğu gerçeği olmuştu ("_keşke gelmeden önce İnternet'ten filan biraz bakınsaymışım_" diye üzülüp biraz olsun akıllanma fırsatını ise, çadırımı yakınlardaki bir kamp alanına kurup günümü gün etmeye karar vererek geri teptim). MBL'de işe başlamama birkaç gün kala ev konusunda halen bir gelişme yoktu.
 
 Bununla beraber şansım sürpriz bir şekilde yaver gidince istesem de ayarlayamayacağım bir şey oldu: çok tatlı birisi bana bir grup insanın komün yaşantısı sürdüğü büyük bir evde bir "_oda_" bulmuştu. Gidip eve bakma, ev sahibi ile tanışma, taşınmaya karar verme ve taşınma işleri sadece birkaç saat sürdü.
 
