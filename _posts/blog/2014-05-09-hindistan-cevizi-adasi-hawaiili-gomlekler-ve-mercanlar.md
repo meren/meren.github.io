@@ -156,4 +156,7 @@ Tom ile zirvede bir süre oyalandıktan sonra aynı t-shirt'leri giymiş olduğu
 
 Bu seyahat esnasında genel olarak fotoğraf makinelerinden korkmayan Tom'un, fotoğraf makinesinin video özelliğinden acayip derecede korktuğunu keşfettim. Arkadaşlarının korkularına çok az saygısı olan yaşlı bir mendebur olarak Hawai'i seyahati boyunca rasgele zamanlarda Tom'u çaktırmadan videoya çekmek gibi saçma sapan bir alışkanlık geliştirdim. Bu yazıyı Tom'a yaptığım işkencelerden bir bukle ile bitirmek istiyorum:
 
+
+<iframe class="video" src="https://youtube.com/embed/ZJ2bsAwfOAk" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 Bu da böyle bir anımızmış meğer.
