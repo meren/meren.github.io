@@ -3,7 +3,7 @@
 Each file in `en/` is the English translation of one post in `_posts/blog/`,
 with the same file name. The Turkish post is never changed; its page shows
 both languages with a Türkçe | English switch (`_layouts/post.html`), and the
-blog index shows the English title and an "EN" badge.
+blog index shows the English title and a "TR / EN" badge with flags.
 
 Front matter:
 

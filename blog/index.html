@@ -17,7 +17,7 @@ layout: default
             <img src="{{ thumb }}" alt="" loading="lazy" decoding="async">
           {% endif %}
           <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-          {% if tr %}<span class="post-lang" title="In Turkish and in English"><img src="{{ site.baseurl }}/images/flags/tr.svg" alt="">TR / <img src="{{ site.baseurl }}/images/flags/en.svg" alt="">EN</span>{% endif %}
+          {% if tr %}<span class="post-lang" title="In Turkish and in English">TR / EN</span>{% endif %}
         </a>
         <div class="post-summary">
           {% if tr %}
