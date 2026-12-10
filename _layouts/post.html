@@ -1,15 +1,32 @@
 ---
 layout: default
 ---
-<div class="post">
+{% comment %} An English translation, if there is one, lives in _translations/en/ and names this post's slug in its `original` field {% endcomment %}
+{% assign tr = site.translations | where: "original", page.slug | first %}
+<div class="post{% if tr %} bilingual{% endif %}"{% if tr %} data-title-tr="{{ page.title | escape }}" data-title-en="{{ tr.title | escape }}"{% endif %}>
 
   <header class="post-header">
-     <h1 class="post-title">{{ page.title }}</h1>
+     <h1 class="post-title">{% if tr %}<span class="only-tr" lang="tr">{{ page.title }}</span><span class="only-en" lang="en">{{ tr.title }}</span>{% else %}{{ page.title }}{% endif %}</h1>
      <p class="post-meta">Posted on {{ page.date | date: "%b %-d, %Y" }}{% if page.author %} • {{ page.author }}{% endif %}{% if page.meta %} • {{ page.meta }}{% endif %}</p>
+     {% if tr %}
+     <p class="lang-choice">
+       <a href="?lang=tr" data-set-lang="tr" lang="tr">Türkçe</a><a href="?lang=en" data-set-lang="en" lang="en">English</a>
+     </p>
+     {% endif %}
   </header>
 
   <article class="post-content post-body">
+    {% if tr %}
+    <div class="only-tr" lang="tr">
     {{ content }}
+    </div>
+    <div class="only-en" lang="en">
+    {{ tr.content | markdownify }}
+    </div>
+    {% else %}
+    <p class="only-en no-translation" lang="en">This post has not been translated into English yet. Below is the Turkish original.</p>
+    {{ content }}
+    {% endif %}
 
     <section id="disqus_thread"></section>
   </article>

@@ -8,3 +8,9 @@ github_username: meren
 
 markdown:    kramdown
 markdown_ext:  markdown,mkdown,mkdn,mkd,md
+
+# English translations of the Turkish blog posts: _translations/en/<post file name>,
+# shown on the post's own page with a Türkçe | English switch (see _translations/README.md)
+collections:
+  translations:
+    output: false

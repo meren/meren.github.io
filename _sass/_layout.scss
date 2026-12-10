@@ -268,3 +268,112 @@
     .post-body p:has(> a:nth-of-type(3) > img) > a > img {
         max-width: calc(33.3% - 1em);
     }
+
+/* Turkish / English
+ * (the language is html[data-lang], set by _includes/lang-head.html)
+ * ============================================== */
+    html[data-lang="en"] .only-tr,
+    html:not([data-lang="en"]) .only-en {
+        display: none !important;
+    }
+
+    /* the Türkçe | English switch under a translated post's title */
+    .lang-choice {
+        margin: 0.6em 0 0;
+        font-family: $ui-font-family;
+        font-size: $small-font-size;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+
+        a {
+            display: inline-block;
+            padding: 4px 14px;
+            border: 1px solid $grey-color-light;
+            color: $grey-color;
+            text-decoration: none;
+
+            & + a { border-left: 0; }
+        }
+    }
+    html:not([data-lang="en"]) .lang-choice a[data-set-lang="tr"],
+    html[data-lang="en"] .lang-choice a[data-set-lang="en"] {
+        background: #3A3A3A;
+        border-color: #3A3A3A;
+        color: #FFF;
+    }
+
+    .no-translation {
+        font-family: $ui-font-family;
+        font-size: $small-font-size;
+        color: $grey-color;
+        font-style: italic;
+    }
+
+    /* translator's notes (kramdown footnotes) */
+    .post-body .footnotes {
+        margin-top: $spacing-unit;
+        font-size: 0.85em;
+        color: $grey-color;
+    }
+
+    /* "TR / EN" badge (top right) on the thumbnails of translated posts in the blog index */
+    .post-lang {
+        position: absolute;
+        right: 0;
+        top: 0;
+        padding: 8px 16px;
+        background: rgba(0, 0, 0, 0.55);
+        color: #FFF;
+        font-family: $ui-font-family;
+        font-size: 25px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        line-height: 1.4;
+        white-space: nowrap;
+    }
+    .post-thumb .post-lang img {
+        display: inline-block;
+        object-fit: fill;
+        height: 0.75em;
+        width: auto;
+        margin: 0 0.3em 0.1em 0;
+        vertical-align: middle;
+        box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.4);
+    }
+
+    /* embedded videos fill the column at 16:9 */
+    .post-body iframe.video {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        border: 0;
+        margin-bottom: $spacing-unit / 2;
+    }
+
+    /* footnotes open as a bubble (_includes/footnotes.html) */
+    .post-body .footnotes.as-bubbles {
+        display: none;
+    }
+    .post-body a.footnote {
+        cursor: help;
+        padding: 0 2px;
+    }
+    .fn-tip {
+        display: none;
+        position: absolute;
+        z-index: 1000;
+        max-width: min(420px, calc(100vw - 16px));
+        padding: 0.7em 1em;
+        background: #3A3A3A;
+        color: #F4F4F4;
+        font-size: 0.85em;
+        line-height: 1.5;
+        border-radius: 4px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+
+        &.show { display: block; }
+        p { margin: 0; }
+        p + p { margin-top: 0.5em; }
+        a { color: #9AD7F0; }
+    }

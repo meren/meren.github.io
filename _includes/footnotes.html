@@ -1,0 +1,56 @@
+<script>
+  // Footnotes ([^name] in markdown) open as a small bubble next to their
+  // number: on hover, on keyboard focus, or on tap. The list kramdown puts at
+  // the end of the post is then hidden (it stays for readers without JS).
+  (function () {
+    var links = document.querySelectorAll('.post-body a.footnote');
+    if (!links.length) return;
+
+    var tip = document.createElement('div'), owner = null, timer = null, shownAt = 0;
+    tip.className = 'fn-tip';
+    tip.setAttribute('role', 'tooltip');
+    document.body.appendChild(tip);
+
+    function show(a) {
+      clearTimeout(timer);
+      if (owner === a) return;
+      var note = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+      if (!note) return;
+      tip.innerHTML = note.innerHTML;
+      tip.querySelectorAll('.reversefootnote').forEach(function (b) { b.remove(); });
+      var lang = a.closest('[lang]');
+      tip.lang = lang ? lang.lang : '';
+      tip.classList.add('show');
+      owner = a;
+      shownAt = Date.now();
+
+      // below the number if it fits, above otherwise; never off the sides
+      var r = a.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+      var left = Math.min(Math.max(8, r.left - 24), document.documentElement.clientWidth - w - 8);
+      var top = r.bottom + 8 + h > window.innerHeight && r.top - 8 - h > 0 ? r.top - 8 - h : r.bottom + 8;
+      tip.style.left = (left + window.scrollX) + 'px';
+      tip.style.top = (top + window.scrollY) + 'px';
+    }
+    function hide() { tip.classList.remove('show'); owner = null; }
+    function hideSoon() { clearTimeout(timer); timer = setTimeout(hide, 250); }
+
+    links.forEach(function (a) {
+      a.addEventListener('mouseenter', function () { show(a); });
+      a.addEventListener('mouseleave', hideSoon);
+      a.addEventListener('focus', function () { show(a); });
+      a.addEventListener('blur', hideSoon);
+      a.addEventListener('click', function (e) {   // a tap opens it; a second tap closes it
+        e.preventDefault();
+        if (owner === a && Date.now() - shownAt > 400) hide(); else show(a);
+      });
+    });
+    tip.addEventListener('mouseenter', function () { clearTimeout(timer); });
+    tip.addEventListener('mouseleave', hideSoon);
+    document.addEventListener('click', function (e) {
+      if (owner && !tip.contains(e.target) && !owner.contains(e.target)) hide();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+
+    document.querySelectorAll('.post-body .footnotes').forEach(function (f) { f.classList.add('as-bubbles'); });
+  })();
+</script>

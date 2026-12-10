@@ -1,0 +1,16 @@
+  <script>
+    // Reading language (tr or en): `?lang=` in the URL wins and is remembered,
+    // otherwise the last choice, otherwise Turkish. Set before the page paints,
+    // so the wrong language never flashes. See _includes/lang.html.
+    (function () {
+      var lang = null;
+      try {
+        var m = location.search.match(/[?&]lang=(en|tr)\b/);
+        lang = m ? m[1] : localStorage.getItem('lang');
+        if (m) localStorage.setItem('lang', lang);
+      } catch (e) {}
+      lang = lang === 'en' ? 'en' : 'tr';
+      document.documentElement.setAttribute('data-lang', lang);
+      document.documentElement.lang = lang;
+    })();
+  </script>

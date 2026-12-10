@@ -1,0 +1,67 @@
+<script>
+  // Switches between Turkish and English without reloading. Every element
+  // with data-set-lang="tr|en|toggle" is a switch. On a post, the reader stays
+  // at the same place: the translation keeps the original's paragraphs one to
+  // one, so the paragraph at the top of the screen maps to its counterpart.
+  (function () {
+    var root = document.documentElement;
+    function current() { return root.getAttribute('data-lang') === 'en' ? 'en' : 'tr'; }
+    function body(lang) { return document.querySelector('.bilingual .post-body > .only-' + lang); }
+    function blocks(el) {  // a post's paragraphs, quotes, images..., without translator's notes
+      return Array.prototype.filter.call(el.children, function (c) { return !c.matches('.footnotes'); });
+    }
+
+    function syncTitle() {
+      var post = document.querySelector('.post.bilingual');
+      if (post) document.title = post.getAttribute('data-title-' + current());
+    }
+
+    function setLang(lang) {
+      if (lang === 'toggle') lang = current() === 'en' ? 'tr' : 'en';
+      if (lang === current()) return;
+
+      // where is the reader now?
+      var from = body(current()), to = body(lang), anchor = null;
+      if (from && to) {
+        var kids = blocks(from);
+        for (var i = 0; i < kids.length; i++) {
+          var r = kids[i].getBoundingClientRect();
+          if (r.bottom > 0) {
+            var frac = r.top < 0 ? -r.top / Math.max(1, r.height) : 0;
+            anchor = { i: i, frac: frac, y: r.top + frac * r.height,
+                       same: kids.length === blocks(to).length,
+                       ratio: window.scrollY / Math.max(1, document.body.scrollHeight) };
+            break;
+          }
+        }
+      }
+
+      root.setAttribute('data-lang', lang);
+      root.lang = lang;
+      try { localStorage.setItem('lang', lang); } catch (e) {}
+      try {
+        var url = new URL(location.href);
+        url.searchParams.set('lang', lang);
+        history.replaceState(null, '', url);
+      } catch (e) {}
+      syncTitle();
+
+      if (anchor && window.scrollY > 0) {
+        if (anchor.same) {
+          var r2 = blocks(to)[anchor.i].getBoundingClientRect();
+          window.scrollBy(0, r2.top + anchor.frac * r2.height - anchor.y);
+        } else {
+          window.scrollTo(0, anchor.ratio * document.body.scrollHeight);
+        }
+      }
+    }
+
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest('[data-set-lang]');
+      if (!t) return;
+      e.preventDefault();
+      setLang(t.getAttribute('data-set-lang'));
+    });
+    syncTitle();
+  })();
+</script>

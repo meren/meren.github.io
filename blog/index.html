@@ -7,6 +7,7 @@ layout: default
   <ul class="post-list">
   {% for post in site.posts %}
     {% if post.categories contains "blogpost" %}
+      {% assign tr = site.translations | where: "original", post.slug | first %}
       {% comment %} the post's first image, shown as a 400x400 center crop by CSS (no copies are made) {% endcomment %}
       {% assign img_parts = post.content | split: '<img src="' %}
       <li>
@@ -16,9 +17,14 @@ layout: default
             <img src="{{ thumb }}" alt="" loading="lazy" decoding="async">
           {% endif %}
           <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+          {% if tr %}<span class="post-lang" title="In Turkish and in English"><img src="{{ site.baseurl }}/images/flags/tr.svg" alt="">TR / <img src="{{ site.baseurl }}/images/flags/en.svg" alt="">EN</span>{% endif %}
         </a>
         <div class="post-summary">
+          {% if tr %}
+          <a class="post-link" href="{{ post.url | prepend: site.baseurl }}"><span class="only-tr" lang="tr">{{ post.title }}</span><span class="only-en" lang="en">{{ tr.title }}</span></a>
+          {% else %}
           <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+          {% endif %}
         </div>
       </li>
     {% endif %}
