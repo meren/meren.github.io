@@ -2,7 +2,7 @@
 id: 68
 title: Snow in New Orleans
 date: 2009-07-30T23:22:41+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://www.meren.org/anasayfa/?p=68
 permalink: /2009/07/snow-in-new-orleans/
