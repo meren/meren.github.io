@@ -58,6 +58,8 @@ Arabanın arka koltuğuna sığdı gerçekten, hatta bu da ispatı:
 
 Arada bir gelen e-postalar sağolsun, günlük hep aklımın bir köşesindeydi geçen aylar zarfında. Hatta Şikago'ya doğru araba sürerken sizler için bir karışık kaset bile yapmıştım, ama yazmaya fırsat olmadı bir türlü işte. Bugüneymiş! Şuraya iliştirivereyim onu da:
 
+<iframe class="video" src="https://www.youtube.com/embed/a4Oun1tkTE8" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 Velhasılı yarışmaya biraz da Şikago'dan katılacağım.
 
 Yolunuz düşerse gelin işte, lab'ın tam karşısında bir kafe var, ne bileyim, kahve filan içeriz.
