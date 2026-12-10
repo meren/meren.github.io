@@ -2,7 +2,7 @@
 id: 52
 title: Dreamcatcher
 date: 2009-07-30T22:27:12+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://www.meren.org/anasayfa/?p=52
 permalink: /2009/07/dreamcatcher/

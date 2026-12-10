@@ -2,7 +2,7 @@
 id: 57
 title: Metairie Cemetery
 date: 2009-07-30T22:42:48+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://www.meren.org/anasayfa/?p=57
 permalink: /2009/07/metairie-cemetery/

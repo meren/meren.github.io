@@ -2,7 +2,7 @@
 id: 296
 title: Occupy Wall Street
 date: 2011-10-05T22:17:51+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://meren.org/?p=296
 permalink: /2011/10/occupy-wall-street/

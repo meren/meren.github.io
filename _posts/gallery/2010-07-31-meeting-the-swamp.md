@@ -2,7 +2,7 @@
 id: 255
 title: Meeting the Swamp
 date: 2010-07-31T22:41:54+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://meren.org/?p=255
 permalink: /2010/07/meeting-the-swamp/

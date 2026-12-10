@@ -2,7 +2,7 @@
 id: 81
 title: 7 Days in Artvin
 date: 2009-07-30T23:56:53+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://www.meren.org/anasayfa/?p=81
 permalink: /2009/07/7-days-in-artvin/

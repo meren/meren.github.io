@@ -2,7 +2,7 @@
 id: 180
 title: Super Bowl Night, French Quarter
 date: 2010-02-08T03:00:06+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://meren.org/?p=180
 permalink: /2010/02/super-bowl-night-french-quarter/

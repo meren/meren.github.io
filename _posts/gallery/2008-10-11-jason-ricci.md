@@ -2,7 +2,7 @@
 id: 139
 title: Jason Ricci
 date: 2008-10-11T16:22:52+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://meren.org/?p=139
 permalink: /2008/10/jason-ricci/

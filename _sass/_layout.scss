@@ -1,76 +1,105 @@
 /* Site Header
+ * (images/header.jpg, the old "Meren'in Fotoğraf Günlüğü" banner, is no longer shown)
  * ============================================== */
     .site-header {
-        position: relative;
-        width: 100%;
-        aspect-ratio: 1920 / 300;
-        min-height: 300px;
-        background: #CDE8F6 url(/images/header.jpg) no-repeat left bottom;
-        background-size: cover;
+        border-bottom: 1px solid #ECECEC;
+        background: $background-color;
     }
 
-    .site-header a {color: $brand-color};
-
-    .site-nav {
-        padding-top: 16px;
-        float: right;
-        margin-right: 25px;
-        text-transform: uppercase;
-
-        .menu-icon {
-            display: none;
-        }
+    .site-header-inner {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px $spacing-unit;
+        max-width: calc(#{$content-width} - (#{$spacing-unit} * 2));
+        margin: 0 auto;
+        padding: 26px $spacing-unit 22px;
 
         @include media-query($on-palm) {
-            position: absolute;
-            top: 3px;
-            right: 3px;
-            background-color: $background-color;
-            border: 1px solid $grey-color-light;
-            border-radius: 5px;
-            text-align: right;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 8px;
+            padding: 18px $spacing-unit / 2 14px;
+        }
+    }
 
-            .menu-icon {
-                display: block;
-                float: right;
-                width: 50px;
-                height: 30px;
-                line-height: 0;
-                text-align: center;
-            }
+    .site-title {
+        font-size: 1.55em;
+        font-weight: 400;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+        color: #2B2B2B;
+        white-space: nowrap;
 
-            .trigger {
-                clear: both;
-                display: none;
-            }
+        &:hover {
+            color: #2B2B2B;
+            text-decoration: none;
+        }
 
-            &:hover .trigger {
-                display: block;
-                padding-bottom: 5px;
-            }
+        .site-title-nick {
+            font-style: italic;
+            color: $grey-color;
+            margin-left: 0.15em;
+        }
+    }
 
-            .page-link {
-                display: block;
-                padding: 5px 10px;
-            }
+    .site-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 26px;
+
+        @include media-query($on-palm) {
+            gap: 2px 18px;
         }
 
         .page-link {
-            font-family: $ui-font-family;
-            font-weight: 700 !important;
-            line-height: $base-line-height;
-            letter-spacing: 0.05em;
+            position: relative;
+            font-size: 0.78em;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            line-height: 1.6;
+            color: #6B6B6B;
+            white-space: nowrap;
+            transition: color 0.2s ease;
 
-
-            &:not(:first-child) {
-                    margin-left: 20px;
+            /* a thin underline that grows in on hover, and marks the current section */
+            &::after {
+                content: "";
+                position: absolute;
+                left: 0;
+                right: 0;
+                bottom: -3px;
+                height: 1px;
+                background: currentColor;
+                transform: scaleX(0);
+                transform-origin: left;
+                transition: transform 0.25s ease;
             }
 
-            &:hover {
-                opacity: 0.8
-            };
+            &:hover,
+            &.current {
+                color: #1F1F1F;
+                text-decoration: none;
+
+                &::after {
+                    transform: scaleX(1);
+                }
+            }
         }
-}
+
+        /* flags on the "Blog in Turkish / English" links */
+        .flag {
+            height: 0.85em;
+            width: auto;
+            margin: 0 0.45em 0.15em 0;
+            padding: 0;
+            vertical-align: middle;
+            border-radius: 1px;
+            box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
+        }
+    }
 
 /* Site Footer
  * ============================================== */
@@ -114,8 +143,7 @@
         padding-bottom: 20px;
     }
 
-    .post-meta,
-    .site-nav {
+    .post-meta {
         font-family: $ui-font-family;
     }
 
@@ -207,6 +235,20 @@
 
         @include media-query($on-palm) {
             font-size: 2em !important;
+        }
+    }
+
+    /* section headings on the home page (index.md): the post title's look, a bit smaller */
+    .about .post-body h2 {
+        font-weight: 400;
+        font-size: 2.2em !important;
+        letter-spacing: -0.02em;
+        color: #3A3A3A;
+        line-height: 1.15;
+        margin: $spacing-unit * 1.5 0 $spacing-unit / 2;
+
+        @include media-query($on-palm) {
+            font-size: 1.6em !important;
         }
     }
 
@@ -331,15 +373,6 @@
         line-height: 1.4;
         white-space: nowrap;
     }
-    /* flags on the "Blog in Turkish / English" links in the header */
-    .site-nav .flag {
-        height: 0.8em;
-        width: auto;
-        margin: 0 0.35em 0.12em 0;
-        vertical-align: middle;
-        box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
-    }
-
     /* embedded videos fill the column at 16:9 */
     .post-body iframe.video {
         display: block;

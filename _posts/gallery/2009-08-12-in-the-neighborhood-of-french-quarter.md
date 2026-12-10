@@ -2,7 +2,7 @@
 id: 119
 title: In the Neighborhood of French Quarter
 date: 2009-08-12T15:35:56+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://meren.org/?p=119
 permalink: /2009/08/in-the-neighborhood-of-french-quarter/

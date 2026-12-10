@@ -2,7 +2,7 @@
 id: 27
 title: Childhood Memories
 date: 2009-07-30T17:10:38+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://www.meren.org/anasayfa/?p=27
 permalink: /2009/07/childhood-memories/

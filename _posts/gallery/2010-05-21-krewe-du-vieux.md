@@ -2,7 +2,7 @@
 id: 214
 title: Krewe Du Vieux
 date: 2010-05-21T16:00:21+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://meren.org/?p=214
 permalink: /2010/05/krewe-du-vieux/

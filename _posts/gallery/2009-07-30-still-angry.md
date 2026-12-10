@@ -2,7 +2,7 @@
 id: 42
 title: Still Angry
 date: 2009-07-30T17:49:49+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://www.meren.org/anasayfa/?p=42
 permalink: /2009/07/still-angry/

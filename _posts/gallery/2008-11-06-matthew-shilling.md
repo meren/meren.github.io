@@ -2,7 +2,7 @@
 id: 156
 title: Matthew Shilling
 date: 2008-11-06T01:10:05+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://meren.org/?p=156
 permalink: /2008/11/matthew-shilling/

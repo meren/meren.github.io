@@ -2,7 +2,7 @@
 id: 63
 title: Lake Pontchartrain
 date: 2009-07-30T23:07:59+00:00
-author: admin
+author: A. Murat Eren
 layout: post
 guid: http://www.meren.org/anasayfa/?p=63
 permalink: /2009/07/lake-pontchartrain/

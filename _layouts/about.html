@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% comment %} The home page (index.md): a page without comments, under the heading named by `heading` in its front matter {% endcomment %}
+<div class="post about">
+
+  <header class="post-header">
+    <h1 class="post-title">{{ page.heading | default: page.title }}</h1>
+  </header>
+
+  <article class="post-content post-body">
+    {{ content }}
+  </article>
+
+</div>
