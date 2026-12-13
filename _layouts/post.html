@@ -12,6 +12,9 @@ layout: default
      <p class="lang-choice">
        <a href="?lang=tr" data-set-lang="tr" lang="tr">Türkçe</a><a href="?lang=en" data-set-lang="en" lang="en">English</a>
      </p>
+     {% if tr.translated %}
+     <p class="only-en translation-note" lang="en">This is yet another blog post I wrote ages ago in Turkish, and what you are reading is an English translation of it by Claude. A frontier model translates far better than your browser plugin would, but you will still run into sentences that are hard to read: Turkish is not an easy language to translate.</p>
+     {% endif %}
      {% endif %}
   </header>
 
