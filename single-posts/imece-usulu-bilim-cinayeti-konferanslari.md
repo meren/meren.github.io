@@ -76,7 +76,7 @@ Makale burada: <http://www.icgst.com/GVIP05/papers/P1150549103.pdf>.
 Oturdum okudum. Hasbelkader görüntü işleme, yapay sinir ağları konularına ucundan da olsa bulaştı iseniz, ya da daha önce bilimsel bir yayın yaptı iseniz lütfen siz de okuyun. Makale ne yazık ki son derece içeriksiz. Şaka değil. Bir profesörün bu tip bir makalede isminin olmasına göz yumması ve daha sonra onu CV'sinde listelemesi herhangi bir birinci dünya ülkesinde istifa ettirecek bir utanç olurdu. O derece içeriksiz.
 
 > _**Güncelleme** (03/02/2011): Karlık'ın yukarıdaki makalesinin bir analizi: <http://to.ly/9wRk> (kendiliğinden insiyatif alarak bu resmi olmayan incelemeyi gerçekleştiren ve bana ulaştıran anonim hakeme çok teşekkür ediyorum, dilerim kendisinin bu tutumu bir örnek oluşturur)._
-
+>
 > _**Güncelleme** (04/02/2011): Turkish Journal'de yer alan Işıl Öz imzalı haber'de Boğaziçi Üniversitesi Bilgisayar Mühendisliği Bölümü'nden Profesör Dr. Lale Akarun ve Boğaziçi Üniversitesi Elektrik Elektronik Bölümü'nde Öğretim Görevlisi olan Dr. Ceyhun Burak Karlık'ın yayını ile ilgili görüşlerini paylaşıyorlar: <http://to.ly/9x49>._
 
 Fakat bu yayının "_var olmasının_" suçlusu Bekir Karlık ya da yayın içerisinde ismi geçen diğer kişiler değil. Onlar da neticede bu makale ile tatmin olup onun yayınlanmasında sakınca görmeyen akademik komitelere güvenmişler muhtemelen. Makalenin nerede yayınlandığına bakmalı.

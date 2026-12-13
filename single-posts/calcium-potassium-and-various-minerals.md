@@ -66,7 +66,7 @@ _2 days later._
 > 3 nights I went to sleep next to a beautiful person. 3 mornings I woke up next to her.
 >
 > Life was complete. I lived that life. And sold my soul.
-
+>
 > I've read your words over and over.
 >
 > I can't quite articulate much right now, so forgive me.
