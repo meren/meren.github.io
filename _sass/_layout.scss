@@ -344,6 +344,19 @@
         color: #FFF;
     }
 
+    /* the note on translated posts, under the switch (English only) */
+    .translation-note {
+        max-width: 34em;
+        margin: 1em 0 0;
+        padding-left: 12px;
+        border-left: 2px solid $grey-color-light;
+        font-family: $ui-font-family;
+        font-size: $small-font-size;
+        line-height: 1.5;
+        color: $grey-color;
+        font-style: italic;
+    }
+
     .no-translation {
         font-family: $ui-font-family;
         font-size: $small-font-size;
