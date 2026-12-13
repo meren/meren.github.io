@@ -42,9 +42,9 @@ Teyzemin sertliği, eniştemin yumuşaklığı ve çocuklara olan aşkı bu şek
 İşte bu Arif Enişte bir gün beni sürekli söz verdiği hayvanat bahçesine götürmüştü İzmir'de. 5 yaşında filandım sanırım. Belki herkesle sizli bizli, formal bir şekilde konuşan bir çocuk olduğumdan ötürü bana duyulan sempati yüzünden, belki de sık sık kaybolma konusunda gösterdiğim başarılara artık bir dur denmesi gerektiğine dair inancı yüzünden, şampiyon olmuş takımın teknik direktörü edası ile Arif Eniştenin omuzlarında hayvan kardeşlerimizi tek tek ziyaret ediyorduk o sıcak İzmir günü. Derken aslanların kafesinin önüne geldik. Hayvanlar gergin bir şekilde kafesin içinde dört dönüyorlardı. Aslanların olduğu kafesin önünde yaşanan şu monolog, yıllar boyunca adımın hemen ardından hatırlanan bir monolog'um olarak anılmıştır anneannem ve teyzelerim arasında:
 
 > – Arif Enişte, beni hayvanat bahçesine getirdiğiniz için çok teşekkür ederim. Çok güzel çünkü.
-
+>
 > – (O sırada aslandan bir kükreme sesi gelir)
-
+>
 > – Peki artık eve dönebilir miyiz lütfen? Anneannem merak ediyordur eminim.
 
 Evet. Hayvanat bahçelerini sevemeyişimin ardında "hayvan sevgisi", "her canlının özgürlüğüne olan inanç" gibi felsefik temeller dışında böylesine güçlü bir pratik sebebin yatıyor oluşu ilerde beni bir Panter Emel yapar mı bilemiyorum (yapmasın).

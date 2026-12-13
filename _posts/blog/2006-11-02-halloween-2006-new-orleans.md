@@ -32,23 +32,23 @@ Bununla beraber geriye kalan "günlük yaşam" zamanlarında herkes o kadar tedi
 Aklıma geldi, bir keresinde bir taksici ile tartışırken konu şimdi nedenini tam olarak hatırlamadığım bir şekilde 35 ile 3'ün çarpımına gelip dayanmış ve taksici beni şu şekilde azarlamıştı:
 
 > (...)
-
+>
 > – Sizin gibiler yüzünden 100 lirayı bile bir araya getiremiyoruz işte. İlla sıkışık yoldan götüreceksiniz beni.
-
+>
 > – İyi de 100 lirayı geçiyor işte senin söylediğin şekilde hesaplayınca?
-
+>
 > – Nasıl geçiyor be, nasıl geçiyor?
-
+>
 > – E 35 ile 3'ü çarparsan 105 ediyor abi..
-
+>
 > – 105 ediyor öyle mi?
-
+>
 > – Evet?
-
+>
 > – Sizin gibi mühendisler yüzünden bu ülke bu hale geliyor işte. Sen matematiği kimden öğrendiysen ona selam söyle!
-
+>
 > – Haydaa..
-
+>
 > (...)
 
 Taksici amca -yaptığım alıntı kısmı da dahil olmak üzere- o tartışmada sonuna kadar haksızdı ve beni kızdırmayı başarmıştı. Fakat şimdi düşününce bu samimiyetin, bu cesaretin ve bu açıksözlülüğün bir nimet olduğuna ve kaybolmaması gerektiğine inanıyorum. Bir yerlerde adını koyamadığı bir sorun olduğunun farkında olan, iletişemeyen, doğal ve samimi olmayı unutmuş ve bu açığı kapatmak için türlü yapmacıklıklar ile herkesin birbirini kandırdığı bir tüketim toplumunu görünce insan bazı şeylerin kayboluşuna daha çok üzülüyor. Amerikalıların çok ciddi bir kısmı birilerinin daha fazla kazanması ve istediklerini daha pürüzsüz bir şekilde yapabilmesi için hazırlanması yıllar almış bir sera ortamına doğuyor, orada yaşıyor ve orada ölüyor. Burada üzülünecek ve hisse çıkarılacak bir şey var mı? Bilemiyorum.

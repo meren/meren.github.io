@@ -43,11 +43,11 @@ Dün gece Vonnegut'ın _Slaughterhouse Five_ isimli romanını okuyordum. Bir ye
 > Bir keresinde bunu film yapımcısı olan Harrison Starr'a söyeldiğimde, kaşlarını kaldırıp sordu: "bu savaş karşıtı bir kitap mı?"
 >
 > "Evet", dedim, "sanırım".
-
+>
 > "İnsanların savaş karşıtı kitaplar yazdıklarını duyunca onlara ne diyorum biliyor musun?"
-
+>
 > "Bilmiyorum. Ne diyorsun Harrison Starr?"
-
+>
 > "Diyorum ki, 'neden bunun yerine tektonik hareket* karşıtı bir kitap yazmıyorsun?'".
 >
 > Elbette kast ettiği şey savaşların her zaman olacağı, onları durdurmanın olsa olsa tektonik hareketi durdurmak kadar kolay olduğu idi. Buna ben de inanıyorum.

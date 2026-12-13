@@ -34,7 +34,7 @@ Beklemediğim diğer şey ise fotoğrafımla 3. sayfada karşılaşmak idi, uğr
 Fotoğrafın üzerinde derginin bu sayısını şekillendiren motivasyon yazıyordu:
 
 > Anyone can observe that the world is desperate for change. We can see it, hear it, smell it, taste it and feel it.
-
+>
 > _Dünyanın değişime ne kadar ihtiyacı olduğunu hepimiz farkedebiliriz. Bu ihtiyacı görüyor, duyuyor, hissediyor ve onun kokusunu alıyoruz_.
 
 Derginin içeriğine hasta oldum ve çok özendim. Bir konu belirleyip derginin başından sonuna kadar çizimler, fotoğraflar, yazılar, resimler, vintage grafikler ile onu desteklemek, "o şekilde anlamayan bir de bu şekilde baksın", "onu beğenmeyen bir de bunu denesin", "buna kafası basmayan bir de şuna şans versin" tadında, bir konu etrafında yer yer geniş, yer yer dar kavisler çizerek dönüp dolaşmak fikri çok etkileyici geldi..

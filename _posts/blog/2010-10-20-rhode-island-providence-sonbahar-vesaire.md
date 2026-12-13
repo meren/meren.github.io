@@ -36,15 +36,15 @@ Fakat hayat sürprizlerle dolu olduğu için bir anda kendimi kalkıp Providence
 Neden? Şöyle: [Arpat](http://www.arpat.net/blog/)'ın Maça isimli bir kedisi var. Geçenlerde bir gece İnternet üzerinden sohbet ederken, inanmazsınız, Maça, birden benim kedim oluverdi. Aramızda geçen kısa fakat ziyadesiyle öz diyaloğu paylaşayım ki mevzu daha bi' aydınlansın:
 
 > Meren: ARPAD
-
+>
 > Arpat: MEREM
-
+>
 > Meren: ben sana hiç [Remi Gaillard](http://www.nimportequi.com/)'dan bahsettim mi?
-
+>
 > Arpat: o adamin izlemedigim vidyosunu getirene kedimi veriyorum be
-
+>
 > Meren: hahahaha al o zaman: <http://www.youtube.com/watch?v=HObFRvk5loM>
-
+>
 > Arpat: ahahaa. valla gormedim billa. Maça senin artik :)
 
 "_Maça senin artık_". Bileğimin hakkı ile kedi sahibi olmuştum ben. Çok mutluydum.

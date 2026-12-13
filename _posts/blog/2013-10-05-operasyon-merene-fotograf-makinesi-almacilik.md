@@ -55,29 +55,29 @@ Biraz yürüdükten sonra çadır için makul bir yer buluyorum. _Şehre biraz u
 Çadırı kurduktan sonra ellerim cebimde sığınak alanına geri dönüyorum. Eski defterler açılmış, Anoush 2009 yılı maceralarından daha önce dinlemediğim birisini anlatıyor:
 
 > – (...) neyse işte, o gün bunlar gene beni bırakıp "_biz devam edeceğiz, seninle bir sonraki barınakta buluşuruz_" diye yola devam ettiler iyi mi.
-
+>
 > – Eee?
-
+>
 > – E ben böyle tek başıma kaldım. Hava yine böyle yağmurlu. Neyse. Makarna yapmak için dereye su almaya indim. Geri kamp yerine doğru yürüyorum böyle
-
+>
 > – Ayı gelmiş deme!
-
+>
 > – Ayı gelmiş adamım! Eleman bildiğin oturmuş benim yiyecek çantasını açmaya çalışıyor orada...
-
+>
 > – Ohaaa!! Kaçsaydın direk dereye?
-
+>
 > – Ne kaçacağım ayol. Ben bağırdım çağırdım buna önce. Uzaktan el kol hareketleri filan. Ayı şöyle arkasını dönüp bana bir baktı, sonra hiçbir şey yok gibi işine döndü.
-
+>
 > – Taş attım deme!
-
+>
 > – Yok ya, keşke. O sinirle çıkarıp ayakkabımı fırlattım ben buna.
-
+>
 > – (gülüşmeler)
-
+>
 > – Ayı ayakkabıyı kaptığı gibi yiyecek torbamla beraber kaçmaya başlasın mı.
-
+>
 > – (gülüşmelere devam)
-
+>
 > – Yapayalnız, yemeksiz ve tek ayakkabı ile kaldım. Ertesi gün bizimkilere yetişince canlarına okudum tabi.
 
 Patika hikaye dolu. Benim patikaya dair anlatacağım bir şey olmadığı için olaylara dinleyici olarak iştirak etmeyi yeğliyorum.

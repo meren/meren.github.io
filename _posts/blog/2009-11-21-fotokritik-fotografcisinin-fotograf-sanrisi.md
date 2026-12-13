@@ -65,13 +65,13 @@ Ben halâ Fotokritik'e fotoğraf gönderiyorum ve bu gün bütün bunları düş
 Fotoğrafa gelen tenkitler şöyle:
 
 > (...) **kol**u çıkan bey **crop**lansa daha iyi olurdu (...)
-
+>
 > (...) harika bir **model** bulnussuuz. **kadraj** biraz **sorunlu**, sagdaki **kol**u **crop**lasiniz bile soldaki insanlar fotografin disinda kaliyor. onun haricinde cok net ve renkli bir fotograf (...)
-
+>
 > (...) **kadraj** biraz daha düzgün olyadı harika olurdu. **Model**in doğal hali çok hoş (...)
-
+>
 > (...) horon tepenler **kesik çıkmış** (...) sağında solunda duran kişiler **yarım çıkmış** (...)
-
+>
 > (...) iyi bir konu tercihi yapmışsınız. ama **kadraj** biraz **sorunlu** (...)
 
 Sanki bütün yorumları aynı kişi farklı fotoğraflara yapmış gibi geldi mi size de?

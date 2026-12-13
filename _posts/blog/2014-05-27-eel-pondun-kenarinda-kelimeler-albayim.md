@@ -55,7 +55,7 @@ Dünyayı ele geçirdiğim zaman görev vereceğim kurumlardan birisi doğum gü
 > Eğer dayanamasaydınız kimsenin sizi suçlamaya hakkı olmazdı, fakat tüm ihtimalleri utandırıp bir yılı daha çok güzel yaşadınız. Lütfen kendinizi geçen bir yıl boyunca yaptığınıza inandığınız hataların utançlarından azad edin, ve kendinizi samimiyetle affedin. Geriye kalan her tür kızgınlık ve dargınlıklarınızı bize yöneltebilirsiniz. her şey bizim suçumuzdu, ve her şey için özür dileriz.
 >
 > Her koşulda sevgiler,
-
+>
 > Pelin.
 
 Herkesin ihtiyacı olan bu kadar basit bir hizmetin bile benim dünyayı ele geçirmeme kalmış olması utanç verici tabi. Ama biraz daha sabır.

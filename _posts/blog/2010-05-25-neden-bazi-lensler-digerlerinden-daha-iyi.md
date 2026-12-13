@@ -32,15 +32,15 @@ Başlamadan evvel yazı boyunca lenslerin içinde varlık gösterdiğimiz ve ü�
 Optik şakaya gelecek bir konu değil. Zira optik ve lensler ile ilgili bilgilerimiz fotoğraf makinelerinin ortaya çıkışından çok daha önceye dayanıyor.
 
 > Neden çok daha önceye dayanıyor?
-
+>
 > Çünkü fotoğraftan çok önce de optik düzenekler yoğun olarak kullanılıyordu.
-
+>
 > Kim kullanıyordu?
-
+>
 > Kafamızı her konuda şişiren mendebur fizikçiler kullanıyordu.
-
+>
 > Ne için kullanıyorlardı?
-
+>
 > Elbette yaptıkları teleskoplar ile fezaya bakıp insanların kafasını allak bullak etmek, zaman zaman da din adamlarını çileden çıkarmak için kullanıyorlardı :(
 
 Düşünecek olursanız bir teleskobun yaptığı şey ile bir lensin yaptığı şey arasında çok ciddi bir fark yok: ikisi de ışığı optik bileşenler yardımı ile bir noktada toplamaya çalışıyorlar. Ve ne yazık ki ikisi de bunu sadece belirli bir isabet ile başarabiliyorlar. Dolayısıyla bu günün fotoğraf makineleri için üretilen lenslerinin karşılaştığı problemler uzun zaman evvel araştırılmış, varlığı tespit edilmiş problemler. Bu yazı içerisinde çok çok yüzeysel bir şekilde o problemlerin nereden geldiğinden, neden var olduğundan bahsetmeye çalışacağım.

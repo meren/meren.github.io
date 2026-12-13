@@ -77,7 +77,7 @@ Bunu idrak etmekte çok zorlandım, fakat bu hayatta raslantılar dışında ner
 Kurt Vonnegut şöyle demiş zamanında:
 
 > "We are here on Earth to fart around. Don't let anybody tell you differently"
-
+>
 > ("Sersem sersem dolaşalım diye buradayız. Kimsenin size farklı bir şeye inandırmasına izin vermeyin")
 
 Adam büyük olasılıkla haklı.

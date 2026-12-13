@@ -63,25 +63,25 @@ Kendilerinin neden son derece muntazam bir şekilde ve sabit bir hız ile aynı 
 Erkekler kimi zaman bir dişi uğruna kavgaya tutuşup büyük kıskaçlarını dövüştürebiliyorlarmış (gördüğünüz gibi erkekler her yerde aynı). Bazı bilek güreşleri sırasında erkekler kollarının tamamını kaybedebiliyorlarmış. Fakat kemancı yengecinin anormal bir rejenerasyon yetisi olduğu için kopan kıskacın yerine yenisi aynen uzuyormuş. Fakat yenisi uzayana kadar eskiden küçük olan kıskaç hızla büyüyerek büyük kıskacın yerini alıyormuş (böylece büyük kıskacı solda olan bir yengeç kavgada kıskacını kaybederse, bir süre sonra büyük kıskacı sağda olan bir yengeç olarak hayatına devam ediyormuş). [Rejenerasyon](http://www.biyolokum.com/2008/11/kopan-kollari-yeniden-uzatabilmek/) açısından ne kadar enteresan olursa olsun sosyal olarak çok sıkıcı bir durum olmalı.
 
 > – Aa Halil abi! Hangi rüzgâr attı? :) Vallahi Nurten yenge ile bir evlendin bizi filan hep unuttun ha! :)
-
+>
 > – ...
-
+>
 > – Aaa hem sen solak değil miydin abi yahu? :) Görüyorum ki Halil abimiz sağlak olmuş hehe. İyidir iyidir. Ee, Nurten yenge ne diyor bu değişikliğe? Hehehe
-
+>
 > – ... Serdarcığım ... rica ediyorum.
-
+>
 > – Rica?
-
+>
 > – ...
-
+>
 > – Ayyy. Dilim kopsun benim ya :( Neyse. Üzülme abi. Zaten yakışmıyordunuz :(
-
+>
 > – ...
-
+>
 > – Bak ne diyeceğim. Gel Onur'u dövüp sana Gülçin'i alalım abicim. Ne dersin abim? :(
-
+>
 > – Serdar!
-
+>
 > – Peki abi. Tamam. İyi. Anlaşıldı. Destek olalım dedik, azar işitiyoruz. Suçlusu da biziz yani sanki herhalde. O zaman [çok iyi de oldu çok güzel iyi oldu tamam mı](http://www.youtube.com/watch?v=voltBLnHox0).
 
 * * *

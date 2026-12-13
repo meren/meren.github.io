@@ -35,13 +35,13 @@ Elbette fotoğrafı bastırmam, sergi alanındaki görevlilere vaktinde ulaşmas
 > İlk günün satılan fotoğrafları...
 >
 > A. Murat Eren
-
+>
 > Rotha Karatay
-
+>
 > Yasemin Turan
-
+>
 > Yaban Türk
-
+>
 > Ahmet Berber
 >
 > Devamı yarın... :)

@@ -51,11 +51,11 @@ Yine de bir tavsiye istiyorsanız, buyurun: yeni başlıyorsanız, bir yaşında
 Peki. Yazar bu kompozisyonda ne anlatmak istemiş, lütfen yanıtlayınız*:
 
 > a. "Gelip bana bunları sormayın arkadaşım, ben işi gücü olan, insanların bana soru sormasından filan hiç hazzetmeyen ıssız bir adamım, vallahi kalbinizi kırarım, sonra söylemedi demeyin".
-
+>
 > b. "Bana sağladığınız bilgiler o kadar yetersiz oluyor ki, ne almanızın doğru olacağı hakkında zerre kadar fikrim olmuyor ve doğrudan sallıyorum, ama bu sizi sevmediğim anlamına gelmiyor".
-
+>
 > c. "Einstein filan gibi bir adam olduğumu düşünüyorum".
-
+>
 > d. "Bu günlük sayesinde bir milyon fotoğraf makinesi otuz bin de lens satıldı, rep'leri bekliyorum".
 
 Evet. Özetle, ne kadar harcamak istediğinize karar verin, o fiyata ne alınabildiğini araştırın, eğer iterseniz belki sonra bana "_şu kadar paraya şu fotoğraf makinesini almaya karar verdim, yapmak istediklerim de şunlar şunlar, sence iyi midir?_" diye sorun. Ben de birileri size $500 dolara su geçirmez bir kullan at fotoğraf makinesi satmaya çalışıyorsa araya girip "_onu alma bence_" diyerek yardımcı olmaya çalışayım.

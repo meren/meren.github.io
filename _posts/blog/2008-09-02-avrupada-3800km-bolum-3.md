@@ -22,21 +22,21 @@ Barcelona'ya varıp yaklaşık 50 dakikalık bir kaybolma macerasının ardında
 Saat gece 1'e yaklaşırken yorgunluk etkisini iyice göstermeye başlamış ve kara kara sabah saat 8'de geri vermemiz gereken kiralık arabamızı vaktinde götüremezsek neler olacağını düşünmeye başlamıştık. Google'ın harita servisinden bize yakın gibi görünen bir Hertz bayisinin adresini aldık ve MFSC'den ayrılarak arabamıza döndük. Artık saat 2 idi, artık uyumak istiyorduk fakat uyuyup sabah da yeni uyanmışlığın getireceği sersemlik ile Hertz'i bulmaya çalışma ve sonunda da başarısız olma riskini göze alamazdık. Bu yüzden tüm yorgunluğumuza rağmen önce Hertz'i bulmaya karar verdik. Sonra rahat rahat uyur, uyandığımızda da arabayı geri verirdik. İyi ki de öyle yapmışız, nitekim elimizdeki adresi saat 3 gibi bulduğumuzda Google'daki haritanın yeterine güncel olmadığını ve o adreste artık Hertz filan olmadığını öğrendik ve yıkıldık. Çünkü artık felaket derecede yorgunduk (öyle ki defalarca ters yöne filan girmiştim), elimizde harita yoktu, adres sormak için arayabileceğimiz kimse yoktu, nerede olduğumuzdan bile tam olarak emin değildik ve İspanyol misafirperverliğinden eser kalmamıştı (otoyolda bizi yanlız birakmayan yüzlerce araç tamamen ortadan kaybolmuştu). Son çare olarak arabadan indim ve bir taksi durdurdum. Kendisinden bizi bir Hertz bayisine götürmesini isteyecektim; bir çok kişiden İspanya'da pek fazla İngilizce bilen insan olmadığını duymuş olduğumdan biraz tedirgindim (ne de olsa adamlar dünyanın en çok kullanılan dilini biliyorlardı, neden İngilizce öğrensinlerdi ki, eşeklik İspanyolca bilmediğimiz için bizdeydi). Sonunda bir taksi görüp durdurdum ve aramızda _aynen_ şu konuşma geçti:
 
 > – Merhaba. Biz bir Hertz bayii arıyoruz, burada var sanıyorduk ama yok.
-
+>
 > – Aa buradaki kapanalı yıl oluyor hocam.
-
+>
 > – Peki nerede bulabiliriz? En yakını nerededir?
-
+>
 > – Hmm hava alanında var ama orası çok uzak. Otobüs terminalini deneyin, orada olması lazım.
-
+>
 > – Orada olduğuna yüzde yüz emin misin?
-
+>
 > – Eminim eminim. Kesin var orada.
-
+>
 > – Peki, bizi oraya götürmeni istiyoruz o zaman. Eşim gelip seninle seyahat edecek, ben de takip edeceğim tamam mı?
-
+>
 > – Aman olur mu, hiç gereği yok. Siz beni direk takip edin. 5€'nuzu alırım ama.
-
+>
 > – 5 mi? Olur tabi, anlaştık. Çok teşekkürler.
 
 Ve bu taksici bizi gecenin 4'ünde, sadece 5€'ya, gerçekten de içinde Hertz olan otobüs terminaline kadar götürdü (ki en az 30€ ödemeye hazır bir mağduriyette olduğum her halimden belli idi) ([Türk esnafı](http://www.itusozluk.com/goster.php/rtl+nin+ara%FEt%FDrmas%FD+ve+rezil+olan+t%FCrkiye)na duyurulur). Bunu yapmakla kalmadı, ayrıca İspanyolcayı sökmeme de yardımcı oldu, zira bu konuşma ile ilgili şöyle bir ayrıntıyı da dile getirmekte fayda görüyorum: yukarıdaki kişiler bu konuşmayı gerçekleştirirlerken Meren "Hola" ve "Gracias" dışında İspanyolca, taksici ise "Yes" dışında İngilizce kelime kullanmamıştır (insan çaresiz kalınca her dili konuşuyormuş efendim, çok acayip). Hertz'i bulduktan sonra arabamız içinde uyuyup sabah da tam vaktinde, sağ salim teslim etmeyi başardık.

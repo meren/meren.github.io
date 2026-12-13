@@ -69,7 +69,7 @@ _2 gün sonra._
 > 3 gece harika birisinin yanında uykuya daldım. 3 güne aynı kişinin yanında uyandım.
 >
 > Hayat eksiksiz idi. Ben o hayatı yaşadım. Ve ruhumu sattım.
-
+>
 > Yazdıklarını tekrar tekrar okudum.
 >
 > Kelimeleri istediğim şekilde bir araya getiremiyorum, beni affet.

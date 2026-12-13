@@ -135,23 +135,23 @@ Böyle söyleyince çok naif duyulacak ama, bundan sonra yukarıdaki çizgide ha
 **Sonradan gelen ekleme**: Hosts dosyanıza aşağıdaki girdileri eklemek, Google yasağını aşmak için geçici bir çözüm olarak kullanılabilir:
 
 > 74.125.43.103   www.youtube.com
-
+>
 > 74.125.43.103   www.google-analytics.com
-
+>
 > 74.125.43.103   google-analytics.com
-
+>
 > 74.125.43.103   code.google.com
-
+>
 > 74.125.43.103   translate.google.com
-
+>
 > 74.125.43.103   investor.google.com
-
+>
 > 74.125.43.103   groups.google.com
 
 Ekrem Seren başka bir platformda yaptığı yorumda aşağıdaki adresleri eklemenin de docs ve spreadsheat için yardımcı olduğunu yazmış:
 
 > 74.125.43.103 docs.google.com
-
+>
 > 74.125.43.103 spreadsheets.google.com
 
 Bilgilerinize.

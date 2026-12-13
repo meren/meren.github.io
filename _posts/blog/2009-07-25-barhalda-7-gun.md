@@ -71,7 +71,7 @@ Bendeniz aşağıdaki afacanların amcası sayılırım (Havva ve Emre). Normald
 Bu arada bu ziyaretimizin en büyük sürprizlerinden birisi Gülinaz Büyükanne idi (aşağıda, solda). 80'li yaşlarında olan bu büyükannemiz ninja emeklilerine taş çıkaracak atikliği ve 12 kuzu sevimliliği ile kalbimize taht kurdu (kendisi gözümüzün önünde bir engeli duvara doğru zıplayıp, tek ayağı ile duvardan destek alarak tekrar zıplamak sureti ile aşarak ağzımızı bir karış açık bıraktı). Duygu ile daha dönüş yolundayken Gülinaz büyükanneyi ne kadar özlediğimizden bahsediyorduk. Hikayelerde geçen, hep özlü sözler söyleyip manidar şiirler okuyan yaşlı bilgelerin sevgi dolu olan, sarılan, öpen sürümü idi Gülinaz büyükanne. Şimdi ben söyleyince hiç bir anlamı olmayacak ama o kocaman, nasırlı elini savura savura söylediğinde çok etkileyici idi şu sözler:
 
 > Gençlik bir kuş imiş, uçurdum tutamadım,
-
+>
 > Yaşlılık bir top kumaş, gezdirdim satamadım.
 
 ..

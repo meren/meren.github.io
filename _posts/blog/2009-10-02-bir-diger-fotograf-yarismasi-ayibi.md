@@ -27,19 +27,19 @@ Yukarıdaki amaçlara ne kadar yaklaşabildiklerinin taktirini olayın kısa ve 
 Finale kalan isimler şöyledir:
 
 > – **Serap Şahan Sokol (iki porftolyosu ile)**
-
+>
 > – Savaş Boyraz (iki porftolyosu ile)
-
+>
 > – Şinasi Göktürkler
-
+>
 > – **Mustafa Bilge Saktın**
-
+>
 > – **Coşkun Aşar**
-
+>
 > – **Berk Bilgin**
-
+>
 > – Ebru Çınar
-
+>
 > – Ali Fuat Altın
 
 Sonuçlar açıklandıktan sonra yarışmaya katılan fotoğrafçılardan birisi olan [Gökhan Bedir](http://magzed.deviantart.com/) yarışmada finale kalanların çok büyük bir kısmının Fotografevi'nde seminer ve eğitim veren kişiler olduğunu fark eder ve bu konuda şikayette bulunur ve durumu protesto eder (çünkü tahmin edebileceğiniz gibi yarışmayı düzenleyen kurumda faaliyet gösterenlerin ve yakınlarının yarışmaya katılmasının yasak olduğu yarışma kurallarından birisidir hem de yasak olmasa bile fena halde etikten uzak bir davranıştır).
@@ -63,11 +63,11 @@ Ardından şikayet ve protestolara yanıt vermekte ikinci aşamaya geçer ve bu 
 Geriye kalan isimler şu hale gelir (önceki listede yer alan koyu isimler gitmiştir), mevzu kendilerince kapanır:
 
 > – Savaş Boyraz (iki porftolyosu ile)
-
+>
 > – Şinasi Göktürkler
-
+>
 > – Ebru Çınar
-
+>
 > – Ali Fuat Altın
 
 ...
@@ -135,11 +135,11 @@ Yarısı Fotografevi propagandası ve boş laf olan açıklamalarının dikkate 
   * Jüri'nin yeniden toplanıp, yeniden değerlendirme yaparak seçtiği son finalistler şunlar:
 
     > – Savaş Boyraz (iki porftolyosu ile)
-
+>
     > – Şinasi Göktürkler
-
+>
     > – Ebru Çınar
-
+>
     > – Ali Fuat Altın
 
     dikkat ederseniz açıkladıkları ikinci liste ile aynı. Yani Fotografevi diyor ki, "jüri bir daha bir araya geldi, herkesi yeniden değerlendirdi, 10 kişilik kontenjan için aynı 4 kişiyi bir daha seçti". Bu Hamaney'in "_oyları bir daha saydık_" demesi kadar inandırıcı, fakat spekülasyon yapmanın alemi yok. Eğer bir günah varsa bu jürinin boynunda.

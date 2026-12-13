@@ -25,7 +25,7 @@ _"Portrait of Sarah, age 27" © Joshua Monaghan_
 Jürinin üyelerinden iki tanesi bu fotoğraf için şöyle demiş:
 
 > Bu gizemli fotoğraf ebedi ve nihayetsiz -sahtelikten, gösterişten uzak basit bir güzelliği var –Monica Corcoran, National Geographic fotoğraf yönetmeni.
-
+>
 > Fotoğrafa bakmaya devam ediyor ve bu kadını merak ediyorum. Muğlak ve gizemli çekim izleyiciyi ne zaman ya da hangi zaman aralığında çekildiği bilgisine sahip olmaktan kurtarıyor. Yoksa bir resim mi bu? Tüm bilinmeyenler izleyiciyi hakikatlerden azat ediyor ve yorum yapmaya yüreklendiriyor" –Tyrone Turner, bağımsız fotojuralist.
 
 "Yer" kategorisi birinciliğinin sahibi ise Hindistan'dan Subhrajit Basu:

@@ -26,7 +26,7 @@ Büyük bir rastlantı eseri çok iyiyim, fakat dün küçük bir trafik kazası
 Kamyona arkam dönük de olsa, vücudumun hiç bir noktasının yere temas etmediği o kısa ve büyülü anda bana bir şeyin çarptığını anlamıştım. Aklımdan sırası ile iki şey geçti:
 
 > – Dostum, Duygu bunu duyduğu zaman çoooook üzülecek.
-
+>
 > – Fotoğraf makinem! (tam da bu esnada meren arabanın momentumundan ödünç alarak elde ettiği potansiyel farkı kinetik enerji cinsinden kaldırıma iade etmek üzere yüzükoyun yere kapaklanmak üzeredir)
 
 Beynin böyle panik anlarında girdiği alarm durumu inanılmaz. Arabanın bana çarpması ve benim kaldırıma kapaklanmam arasında geçen sürede eylemsizliğin bir oyunu ile elimden uçup gitmeye çalışan fotoğraf makinesini sıkı sıkı tutmayı akıl edip yere makul sayılabilecek bir pozisyonda iniş yapmakla kalmadım, Duygu için üzülmeyi bile başardım.

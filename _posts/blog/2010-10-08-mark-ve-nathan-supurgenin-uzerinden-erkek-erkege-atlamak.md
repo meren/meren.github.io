@@ -105,23 +105,23 @@ Bütün davetliler ve cadı teyze kendilerini bekliyordu. Aynen yüzüklerde old
 Cadı teyze Mark ile Nathan'ın ellerini bağladı ve ikisini de -ruhların önünde yanıt verdiklerini hatırlatarak- sorguya çekmeye başladı. Her soru silsilesinin sonunda bir düğümü açıyordu. Sordukları şeyler ve aldığı yanıtlar yaklaşık olarak şöyle idi:
 
 > – Nathan, Mark'ın kalbini kıracak mısın?
-
+>
 > – Evet. Çok yüksek olasılıkla.
-
+>
 > – Bunu isteyerek mi yapacaksın?
-
+>
 > – Hayır. Çok büyük olasılıkla hayır.
-
+>
 > – Bunu düzeltme yolunda elinden geleni yapacak mısın?
-
+>
 > – Evet.
-
+>
 > – Mark'ın, buradaki insanların ve şu anda aramızda olan ve göremediğimiz her şeyin önünde söz veriyor musun?
-
+>
 > – Evet, veriyorum.
-
+>
 > – Mark, her ihtiyacı olduğunu hissettiğinde Nathan'a destek olacak mısın?
-
+>
 > vesaire, vesaire.
 
 Uzun bir sorgunun ve makul soruların ardından bütün düğümler açıldı. Cadı teyze bu ip ile vudu bebeklerini bağlayacağını söyleyerek ipi kenara koydu.

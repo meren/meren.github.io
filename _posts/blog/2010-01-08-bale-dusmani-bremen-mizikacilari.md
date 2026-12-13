@@ -42,21 +42,21 @@ Okuma bayramı hazırlıkları. Bremen'in Almanya'nın Kuzey-Batısındaki bir �
 Bizden önce sona eren gösterinin aktörlerinin sahneyi boşaltışını perdenin kenarından izlerken komutanının son emirleri zihninde yankılanan bir asker gibi tedirgin ve heyecanlı idim (komutanım kalabalık seyirci ordusunu içinde tek bir mermi bile olmayan tüfeğime taktığı bir süngü ile yenmemi bekliyordu (sanki kendisi bana savaşmayı değil de ölmeyi emrediyordu)). Fakat aslında her şey yolundaydı ve heyecanlanacak bir şey yoktu. Veliler, öğretmenler, hademeler her tür rezilliğe karşı hazırlıklılardı (onlar neler neler görmüştü, rezil olacağımızı düşünüp korkmak bacak kadar boyumuzla bize mi kalmıştı). Eşeğin nerede duracağını bilemeyip heyecandan altına çiş yapması bile birlik ve beraberlik havasını, okuma bayramının coşkusunu gölgeleyemezdi. Yalnız bu noktada sahneye ilk çıkacak kişi olarak bana çok mühim bir görev düşüyordu, bütün oyunun kaderi sanki benim ellerimde idi:
 
 > – Meren, sahneye adım attıktan sonra seyircilere dönüp onlara şaşkın şaşkın bakmalısın. Sanki onların orada olmasını beklemiyormuşsun da onları görünce çok şaşırmışsın gibi. Bu çok önemli.
-
+>
 > – Ama onların orada olduğunu biliyorum? Zaten onlar orada olduğu için yapmıyor muyuz bunların hepsini?
-
+>
 > – Evet ama bilmiyormuş gibi yapacaksın işte. Çok komik olacak. Böyle şaşkın bir yüz ifadesi ile bir sağa bir sola dolaşacaksın sahnede.
-
+>
 > – Bana hiç de komik olurmuş gibi gelmiyor :(
-
+>
 > – Tiyatro bu, sana nasıl duyulduğu önemli değil, sen benim dediğimi yap.
-
+>
 > – Bence tiyatro çok saçma bir şeymiş o zaman :( Ben yapmasam olu-
-
+>
 > – İstersen bu dediğini önce Leyla öğretmene söyleyelim, bu sohbetimize o kafanı kırdıktan sonra devam edelim merenciğim?
-
+>
 > – Pff :( Bari ilk eşek çıksa?
-
+>
 > – Yek yeee! Ben heyecanlanınca çişim geliyo hem!
 
 Sahneye çıktığım zaman "şaşırmış gibi yapmak" kısmında çok zorlandım. Veliler belki bu ilk deneyimin zorluğunu anlamış olduklarından belki de benim bu hallere düşmemde kendilerinin de payı olduğunu bildiklerinden alkışları ile destek olmaya çalıştılar. Bir süre, sahnede olan şey tam olarak şuydu: ben onlara şaşkın şaşkın bakıyordum, onlar da beni alkışlıyorlardı (ne ben ne de seyirciler ne yapacağımızı bilmiyor gibiydik). Alkışlar durulmaya başlayınca köpek, eşek ve kedi de sahneye girdi.

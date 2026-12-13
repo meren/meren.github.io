@@ -30,11 +30,11 @@ Tabi o sırada henüz Tunç Fındık'ın, Nasuh Mahruki'nin ardından Everest'e 
 Yazının ortalarına geldiğimde ise yelkenleri suya indirmiş, zevkle okuduğum yazı ile ilgili ayrıntıları aktarmak üzere zırt pırt [Duygu](http://biyolokum.com)'yu rahatsız edecek kadar içine düşmüştüm. Duygu da o sırada hiç ilgisini çekmeyen bu ayrıntıları "_rahat bırak da ben de kendi dergimi okuyayım_" bakışları ve ve gergin "_hı hı. tamam_."lar eşliğinde dinliyor fakat ben bu durumu itina ile görmezden geliyordum:
 
 > Şşt. Tunç Fındık diye bi adamın yazısını okuyorum da, Nepal'de zirveye çıkmak için bir ton bürokrasi gerekiyormuş. Adamın eşyalarını birinci kampa 90 hamal taşımış. Hehe amma da komik di mi. Bence çok komik.
-
+>
 > Düygü. Düygü! Bak bi. Şşş. 8000 metreye çıkınca oksijen seviyesi deniz seviyesinin üçte birine düşüyormuş ve bizimkisi de oksijen tüpsüz çıkmış. Diyafram mı kalır insanda be. Hehe. Bi de hava -35 derece imiş. Ne soğuk di mi.
-
+>
 > Şşt bak bi. O yükseklikte adamlar çok su kaybettikleri için neredeyse tüm vakitleri kar suyu eritip içmekle geçiyormuş. Bi de bir dağcı burada donarak ölmüş, cesedini kimse almamış. Bak fotoğrafı da var. Burada. Şşş.
-
+>
 > Düygü! Bu okuduğum şey çok güzel, bence elindekini bırakmalı ve bunu okumalısın. Ama ben daha bitirmedim. Ben bitirince okursun, acele etmek yok. Bence bunu kesinlikle okumalısın Düygü'cüğüm. Bunu okumamış birisi ile konuşacak hiç bir şeyim olamaz benim bence. Evet. Şimdi müsaade edersen yazıyı okumaya dönmek istiyorum. Anlayışın için tşk. (...)
 
 Yazı alışageldiğimiz ve benim artık okumaktan hiç keyif almadığım klişe gezi yazılarından birisi değildi. Yazar müthiş bir iş yapmıştı, bunu da harika bir dille yazmıştı. Hepsinin ötesinde yanında götürdüğü fotoğraf makinesi ile çektiği fotoğraflar da ziyadesiyle kalbur üstü idi. Örneğin 7600 metre dolaylarında zirve yolunda kurdukları son kampın fotoğrafı içinde bulundukları koşulları çok güzel anlatıyor:

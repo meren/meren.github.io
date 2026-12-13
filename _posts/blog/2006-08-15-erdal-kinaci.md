@@ -28,7 +28,7 @@ Ayrıca yine Meren kulunuz, bu günlüğün sahibi olan ve bu satırları yazan 
 ![]({{ site.baseurl }}/images/still-angry-81-Still_Angry_by_evreniz.jpg)
 
 > Merhaba;
-
+>
 > inbox unda fotokritik ile ilgili bir takım yazılar,yorumlar görmekten hoşlanmadığını biliyorum :) Bu siteye üye olduktan sonra garip davranış biçimleri sergiler olduğumu farkettim, bu nedenle belki de en doğrusunu yapıyorsun...
 >
 > Seninle "yok yere" talihsiz yazışmalarımız oldu. Bir yandan sitede fotoğraflarını en beğendiğim kullanıcı sen iken öte yandan sana karşı tavır alıp kırıcı laflar etmek (karşılıklı :)) yukarıda bahsettiğim garip davranışlar için bir örnek...
@@ -38,7 +38,7 @@ Ayrıca yine Meren kulunuz, bu günlüğün sahibi olan ve bu satırları yazan 
 > Gerek klinikte gerek evde "fotoğraf nedir" sorusuna gösterdiğim ve "işte budur" dediğim bir fotoğrafı çeken insana bunları iletmek gerektiğini düşündüğümden bu satırları yazmak gereğini hissettim...
 >
 > Selamlar
-
+>
 > Erdal Kınacı
 
 Elbette samimiyetinden hiç şüphe etmesem de kendisinin bu nazik sözlerini sadece birer iltifat olarak addediyorum. Fakat Erdal Kınacı'nın onca fotoğrafı dururken insanların "fotoğraf nedir" sorularına bir başkasının fotoğrafını göstererek yanıt verdiğini ulu-orta söyleyecek kadar mütevazi olması, onun ne yazık ki hiç bir zaman hak ettiklerinin tamamını alamayacak kadar büyük bir insan olduğunun ispatıdır benim nazarımda.

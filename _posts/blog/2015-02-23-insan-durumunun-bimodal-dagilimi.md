@@ -32,7 +32,7 @@ Gündelik hayatımın her hafta sorgulamadan icra ettiğim bir rutini ile neden 
 Ben liseye giderken bi' kız vardı aynı serviste okula gidip geldiğim. _Haydaa_. Dur bak. İsmi belki Zeynep, belki Yeliz, belki de Ayça bu kızın. Hatırlamıyorum. Yıl 1922. Lise günlerini çok unutalı çok oluyor. Zeynep olsun hadi. Doğal olarak ben çok aşığım bu Zeynep'e işte. Haftalarca kafamda kurduktan sonra birgün servisten Zeynep'in indiği yerde iniyorum. _Şurada biraz konuşabilir miyiz?_. Konuşuruz tabi, neden konuşmayalım. Yolun kenarındaki çimenlere oturuyoruz. Esasında Zeynep'in benimle ilgili kararı net. Daha ilk saniyeden itibaren ikimiz de bu konunun nereden gelip nereye varacağını biliyoruz. Ama bir kez çimenlere oturduktan sonra o konuşmayı yapmamak mümkün değil işte:
 
 > – Sevgili Zeynep. 15 yaşındayım ve sana çok aşığım. Benimle 12 gün sonra ne olduğunu unutacağımız bir şeye başlamak ister misin?
-
+>
 > – \_\_\_ \_\_\_\_\_\_\_\_ \_\_\_\_\_ , ama yapamam. \_\_\_ \_\_\_\_\_ seni arkadaş olarak \_\_\_\_\_\_\_\_\_. \_\_\_\_\_\_\_\_\_ \_\_ \_\_ \_\_\_\_\_\_\_ \_\_\_ \_\_\_, \_\_\_\_ sorun sende değil, bende.
 
 Ankara'nın bir ümitle oturup kalp kırığı ile kalktığımız çimenleri. _Kelimeler albayım._ "Bazı anlamlara gelmiyorlar canım", Meren Albayın Destansı Yenilgileri, yıl bilmemkaç (öbür tarafın tarih kitapları).

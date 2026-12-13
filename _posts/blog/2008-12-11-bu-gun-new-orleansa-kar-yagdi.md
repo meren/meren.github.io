@@ -37,23 +37,23 @@ Türkiye'de, çocukken -hatta bir kaç kez artık çocuk filan değilken de- kar
 Bu arada New Orleans'ın en büyük haber portalındaki kar yağışı ile ilgili habere gelen yorumlardan bazıları da şöyle idi:
 
 > Well THAT'S a WTF moment to awaken to in the morning.
-
+>
 > Nagin (belediye başkanı olan abimiz) wants chocolate snow. White snow is racist.
-
+>
 > Just saw a chocolate SNOWNMAN in front of city hall! Very kool!
-
+>
 > Stacy Head:"Looks like a White Christmas".
-
+>
 > Ray Nagin:"This race baiting needs to stop".
-
+>
 > Black President
-
+>
 > Indian Governor
-
+>
 > Vietnamese Congressman
-
+>
 > Snow in New Orleans
-
+>
 > ...what a wonderful world.
 
 Bu da enteresan bir gözlem, araştırdım, gerçekten doğru:
@@ -61,7 +61,7 @@ Bu da enteresan bir gözlem, araştırdım, gerçekten doğru:
 > Snow is a bad omen
 >
 > Snowed in New Orleans: Andrew
-
+>
 > Snowed in New Orleans: Ivan
-
+>
 > Snowed in New Orleans: Katrina

@@ -41,15 +41,15 @@ Leo da en az Hores kadar renkli bir kişilik (aşağıdaki fotoğrafta sol alt k
 Leo ile Hores'ın pek iyi anlaştıkları söylenemez. Leo ilk geldiğinde Hores bir süre onun yüzüne dahi bakmamış. Birbirlerine alışmaları ve konuşmaya başlamaları biraz sürmüş, şimdi konuşuyorlar fakat kimi zaman aynen küçük çocuklar gibi tartışmaktan geri kalmıyorlar. Craig bu tartışmalar ile ilgili olarak, Leo üstündekileri çıkartıp Hores'ı düelloya davet etmediği sürece sorun olmadığını düşünüyor. Yandaki fotoğrafı çektikten hemen sonra ikisi arasında şöyle bir diyaloğun geçtiğine şahit oldum olay mahalinden uzaklaşırken:
 
 > **Leo**: Hey Hores, bu _Turkey_ ne çekip duruyor, biliyor musun?
-
+>
 > **Hores**: Bir bildiği vardır herhalde değil mi? Adam süper bir fotoğrafçı, herkes görebilir bunu değil mi? Bir bildiği vardır onun. Tabi.
-
+>
 > **Leo**: Nereden biliyorsun? Nereden biliyorsun yani? Söyler misin Hores (Horse der gibi, sinirle söylüyor)? _Turkey_ sana fotoğraflarını filan mı gösterdi?
-
+>
 > **Hores**: "_Turkey_ sana fotoğraflarını filan mı gösterdi?". S**tir git Leo. Böyle bir yerde, bu toz toprağın içinde fotoğraf çekmeye çalışan birisi kesin öyledir. Süper olmalı. Fotoğraf hakkında ne biliyorsun ki Leo? Bu işlere hiç kafan basmıyor değil mi?
-
+>
 > **Leo**: Hores sen bir maymunsun biliyor musun? Hores hey duydun mu?
-
+>
 > ...
 
 Kendi aralarındaki tartışmalar genellikle bu seviyede olsa da arada bir ciddi tartışmalara ve kavgaya evrilebilecek noktaya gelme ihtimalleri olduğunu da çekinmeden gösteriyorlar. Özellikle mevzu din olduğunda, Tanrıya inanan fakat dinlerin hiç birisine inanmayan Hores ile kendisini "_safkan bir katolik_" olarak tanıtan Leo arasında şiddetli tartışmalar yaşanıyor. Özellikle Leo neredeyse her an yoğun bir uyuşturucu etkisinde olduğu için Hores'ın sorularına yeterince hızla yanıt veremiyor, mantıken tartışmayı kaybettiğini anladığında çeşitli küfürleri mütemadiyen tekrar edip Hores'ı sinirlendirmeye çalışmaya karar veriyor. Bazen işe yarıyor, bazen yaramıyor.

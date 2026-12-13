@@ -92,7 +92,7 @@ Dilerim bu yazı bu şekilde düşünen kişiler için bahsettiğim mevzu üzeri
 Bir ara Fotokritik'te "_bu fotoğrafı çekmek için 45 dakika doğru ışığı bekledim, ben sizler gibi Photoshop başında fotoğrafın orasını burasını değiştirmiyorum_" diyen birileri ve onları fena halde destekleyen mazoşist bir kitle vardı. Bu kişiler insanları paylayıp durulardı.
 
 > – Siz Photoshop başında kontrast ayarlayıp renk doygunluğunu değiştirirken ben şu fotoğrafı çekmek için 27 saat uykusuz kaldım, öbür fotoğrafı çekmek için -19 derecede yalnızca bir gömlek ile dolaştım, diğer fotoğrafı çekmek için ise şeytana iki yavru kedi bağışladım, ciğerim yandı.
-
+>
 > – Bambaşkaymışsınız, saygılar.
 
 Bu şekilde düşünen başkaları da olduğuna eminim.
