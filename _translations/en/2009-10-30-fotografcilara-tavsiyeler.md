@@ -1,0 +1,49 @@
+---
+lang: en
+original: fotografcilara-tavsiyeler
+title: "Advice to Photographers"
+translated: 2026-12-10
+---
+If I sat someone down, I could talk for hours about the sorry relationship between humans and nature, about what the pollution we cause does to wildlife, and try to describe how everything "_shouldn't be_", even if I don't know how to fix it. But words are mostly weak, and can't carry much. And dull, on top of that. Whereas which of the thoughts I'd want to share about 'humans and the environment' could Chris Jordan's photo below possibly fail to convey, all on its own:
+
+![](/images/fotografcilara-tavsiyeler-chrisjordan.jpg)
+_© Chris Jordan_
+
+In the photo, an albatross chick lies dead.
+
+This is exactly why I love photography.
+
+_Photography: the luxury of being able to package an idea, a story, so that it can be understood more deeply and takes up less space, using the universal language of the everyday objects of life..._
+
+I'm no Chris Jordan, but I know this is what excites me most about photography. Yet this exciting side of photography usually seems so out of reach, so exhausting. I don't let anyone see it, but whenever I look at my own photos, I keep thinking what failures they are. As the person who lived through the scene and photographed it, I know how much more powerful a photo I could have taken, and that, after shooting and shooting, this is all I managed, and so on. I also know I'm not the only one who feels this way. But there's no end to criticizing yourself, to finding yourself inadequate, unproductive, to being dissatisfied and frustrated. I'm not the only person who thinks like this, and people who think like this don't need curing. I know that too.
+
+So in this post I decided to share a list that I think might help those of you who feel the way I do.
+
+Since I feel I'm still at the point of needing advice rather than giving it, I'd held back from putting together a list like this for a long time. Yesterday, when I stumbled on [Cheryl Jacobs Nicolai](http://photodino.wordpress.com/)'s list, I realized how right I'd been. Drawing on deep experience and a broad philosophy of photography, Cheryl has put together a wise list. I've taken what I needed from the advice below, and if you can take something from it too, I'll be very happy (I've added my own thoughts in parentheses):
+
+  * "Style" isn't a crutch or a gimmick; it's a form of expression. Anything you can buy, borrow, download or steal isn't "style". To find your style, you have to look inward, not outward.
+  * Know what you have. Luck is nice, but terrible to count on. Because luck, like money, is something you only have enough of when you don't need it.
+  * Never apologize for your own sense of beauty. Nobody can tell you what you should love. Do what you do shamelessly, without worrying what anyone thinks. You can't build your aesthetic on a guilty conscience.
+  * Say no. And say it often. It may be hard, but you owe it to yourself and to the people you photograph. Don't take jobs you feel aren't right for you, and don't cram too much into your schedule. Because a stressed, anxious you is no good to anyone.
+  * You can't specialize in everything.
+  * Figure out your style before you hang out your shingle. If you don't, your clients will dictate your style. You'll lose all your quality and originality. To change your style later, you may have to start all over again, and that's really hard.
+  * Accept criticism, but don't apply it blindly. Just because someone said something doesn't mean it's right. Weigh the advice, weigh the perspective of the person giving it, weigh your own style, and figure out which parts of what you've been told you can work into what you do. Only take the parts of the advice that work for you. That doesn't make you disrespectful or ungrateful; it makes you independent (_meren: you shouldn't take negative criticism too seriously, and sometimes even reading positive criticism is dangerous, because over time you might start believing it :) hard as it is to accept, there's really no formal difference between "a perfect photo" and "a terrible photo"; both are useless, both are baseless, both are opinions that bind no one but the person who holds them. the reason we see "a perfect photo" and the like so much more often is that, from the photographer's side of the window, there is a difference between the two. for some reason everyone is more than ready to hear the first, while the second is treated as an insult. it's funny, but I think the reason is this: the first is what the photographer already assumes, so hearing it feels normal, while the second is a disagreement, an opposition, and calls for a response. and what brings the photographer to this absurd point, I think, is taking positive criticism too seriously and never having really understood what photography is about_).
+  * Leave yourself room to evolve and grow. Don't box yourself in with labels that will limit you later (_meren: reading this, I thought of people who decided it was a brilliant idea to work on just one concept and make a name for themselves with it, who made ferries, or seagulls, or old people, or children, or the streets of Balat their whole style, and then, when they got bored and wanted to change, felt nobody cared and quickly drifted away from photography; some of them I knew personally, others I followed online; back then I tried to explain this to them, but couldn't get it across_).
+  * Little photographic tricks and shopping sprees come and go; honest photography never goes out of style.
+  * Fixating on buying your next piece of gear is much easier than accepting that you should be able to do wonderful work with what you already have. Buying things is a convenient, and expensive, consolation. You shouldn't spend a single penny until you've learned to use the tools you have consistently and well. Only spend money on new gear when you've "outgrown" what you have and it starts holding you back (_meren: really, a lens or camera that you buy and suddenly start doing all the wonderful things you couldn't do before -in most cases- simply doesn't exist (in fact, sometimes buying a new camera can even mean you can no longer do the wonderful things you used to (in the end, I think this urge to keep buying is about as healthy as adding another floor to a building whose foundation hasn't settled yet)))_.
+  * Great portraits come from a strong human connection (_meren: I don't see this only as a connection between people; a great photo can just as well come from a connection between a person and an object. I don't know how reasonable it is to expect a great photo when there's no communication, no connection, between the photographer and what's in front of the lens. Take another look at Chris Jordan's photo above_).
+  * Never forget why you started taking pictures. Flawless technique is a wonderful tool, but a terrible end product. The best thing your technique can do is not draw attention to itself. Never let technique overshadow content (_meren: I think what pushes technique to the fore in a photo has to do with weak content, and what pushes content to the fore has to do with a strong photographer)_ (_meren: you may not remember why you started taking pictures, you may even have started for no reason at all, but it's never too late to decide why you take them; maybe then you'll give up on HDR photos, which no one ever remembers who took and which give no one anything beyond a "wow" (think about it, is there a single HDR photo whose photographer you remember or care about? honestly, I can't remember_ _a single HDR photo that moved me deeply and stuck in my mind_  _(no, I'm definitely not saying don't shoot them, and I'm pretty sure Cheryl wouldn't say that either; it's just that I think people who chase every new technique, every new effect, every new lens do it because of some other void in their photography that they can't fill (of course, it's nobody's place to prescribe how anyone should fill which void, but I think it could be useful to ask yourself about this and give it some thought))))._
+  * Never compare your journey to anyone else's. This is a marathon with no finish line. Someone may get off to a faster start, may seem to be improving faster than you, but every runner has their own pace. Your journey is your journey, not a race. You'll never "arrive". Nobody does.
+  * Embrace your disappointment and frustration with yourself. It pushes you to learn and grow, broadens your horizons, and lights a fire under you when your work starts to get ordinary. For an artist, nothing is more dangerous than contentment.
+
+![](/images/fotografcilara-tavsiyeler-chrisjordan2.jpg)
+_© Chris Jordan_
+
+As an albatross at the end of its short life comes apart piece by piece in nature's cycle, its guests remain perfectly intact.
+
+All of Chris Jordan's albatross photos are [here](http://www.chrisjordan.com/current_set2.php?id=11). You very likely know Jordan from earlier work; if not, you should visit the [home page](http://www.chrisjordan.com/) as well.
+
+From the comments:
+
+> [Sinan AYHAN](http://okunak.blogspot.com/)\\
+> October 31st, 2009I'm just an amateur. Even if I get familiar with the technical terms and how they're applied, even if I can apply some of them, I'll stay an amateur all my life. That's what I love about taking photos anyway, the excitement of it. Discovering the camera, the subject and myself.I agree with a lot of the advice, especially what's said about "style". As with everything, it's really the heart of the post, and once a person learns to look inward, they can arrive at almost all the other advice on their own.But before that, you want to try photographing just about everything. Then, little by little, you stop shooting everything. You learn how to peel the shell off what you live through and photograph the kernel.
